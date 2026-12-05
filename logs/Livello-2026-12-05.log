@@ -1,0 +1,946 @@
+[2026-12-05 18:48:26] [INFO] APP START
+[2026-12-05 18:48:26] [INFO] BaseDirectory: C:\Users\fasjola\Desktop\LocalBackup3\publish\
+[2026-12-05 18:48:26] [INFO] CurrentDirectory: C:\Users\fasjola\Desktop\LocalBackup3\publish
+[2026-12-05 18:48:26] [INFO] OS: Microsoft Windows NT 10.0.19045.0
+[2026-12-05 18:48:26] [INFO] PHP path: C:\Users\fasjola\Desktop\LocalBackup3\publish\php\php.exe
+[2026-12-05 18:48:26] [INFO] PHP exists: True
+[2026-12-05 18:48:26] [INFO] WWW path: C:\Users\fasjola\Desktop\LocalBackup3\publish\www
+[2026-12-05 18:48:26] [INFO] WWW exists: True
+[2026-12-05 18:48:26] [INFO] Selected port: 8899
+[2026-12-05 18:48:26] [INFO] Server URL: http://127.0.0.1:8899/
+[2026-12-05 18:48:26] [INFO] Starting PHP server...
+[2026-12-05 18:48:26] [INFO] PHP arguments: -S 127.0.0.1:8899 -t "C:\Users\fasjola\Desktop\LocalBackup3\publish\www"
+[2026-12-05 18:48:26] [INFO] PHP process started. PID: 13564
+[2026-12-05 18:48:26] [INFO] Waiting for PHP server...
+[2026-12-05 18:48:26] [INFO] Server check attempt 1: http://127.0.0.1:8899/
+[2026-12-05 18:48:28] [ERROR] Server check failed attempt 1.
+System.Threading.Tasks.TaskCanceledException: The request was canceled due to the configured HttpClient.Timeout of 1 seconds elapsing.
+ ---> System.TimeoutException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Livello.Program.WaitForServer(String url, Int32 timeoutMs) in C:\Users\fasjola\Desktop\LocalBackup3\Program.cs:line 373
+[2026-12-05 18:48:28] [INFO] Server check attempt 2: http://127.0.0.1:8899/
+[2026-12-05 18:48:29] [ERROR] Server check failed attempt 2.
+System.Threading.Tasks.TaskCanceledException: The request was canceled due to the configured HttpClient.Timeout of 1 seconds elapsing.
+ ---> System.TimeoutException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Livello.Program.WaitForServer(String url, Int32 timeoutMs) in C:\Users\fasjola\Desktop\LocalBackup3\Program.cs:line 373
+[2026-12-05 18:48:29] [ERROR] [PHP ERR] [Sat Dec  5 18:48:29 2026] PHP 8.5.5 Development Server (http://127.0.0.1:8899) started
+[2026-12-05 18:48:30] [INFO] Server check attempt 3: http://127.0.0.1:8899/
+[2026-12-05 18:48:30] [ERROR] [PHP ERR] [Sat Dec  5 18:48:30 2026] 127.0.0.1:63663 Accepted
+[2026-12-05 18:48:30] [ERROR] [PHP ERR] [Sat Dec  5 18:48:30 2026] 127.0.0.1:63663 [200]: GET /
+[2026-12-05 18:48:30] [ERROR] [PHP ERR] [Sat Dec  5 18:48:30 2026] 127.0.0.1:63663 Closing
+[2026-12-05 18:48:30] [INFO] Server response: 200 OK
+[2026-12-05 18:48:30] [INFO] PHP server responded OK.
+[2026-12-05 18:48:38] [ERROR] [PHP ERR] [Sat Dec  5 18:48:38 2026] 127.0.0.1:63664 Accepted
+[2026-12-05 18:48:38] [ERROR] [PHP ERR] [Sat Dec  5 18:48:38 2026] 127.0.0.1:63665 Accepted
+[2026-12-05 18:48:38] [ERROR] [PHP ERR] [Sat Dec  5 18:48:38 2026] 127.0.0.1:63664 [200]: GET /
+[2026-12-05 18:48:38] [ERROR] [PHP ERR] [Sat Dec  5 18:48:38 2026] 127.0.0.1:63664 Closing
+[2026-12-05 18:48:38] [ERROR] [PHP ERR] [Sat Dec  5 18:48:38 2026] 127.0.0.1:63666 Accepted
+[2026-12-05 18:48:38] [ERROR] [PHP ERR] [Sat Dec  5 18:48:38 2026] 127.0.0.1:63665 [200]: GET /assets/index-CH_5jSPr.js
+[2026-12-05 18:48:38] [ERROR] [PHP ERR] [Sat Dec  5 18:48:38 2026] 127.0.0.1:63666 [200]: GET /assets/index-BQIGZqq3.css
+[2026-12-05 18:48:38] [ERROR] [PHP ERR] [Sat Dec  5 18:48:38 2026] 127.0.0.1:63665 Closing
+[2026-12-05 18:48:38] [ERROR] [PHP ERR] [Sat Dec  5 18:48:38 2026] 127.0.0.1:63666 Closing
+[2026-12-05 18:48:38] [ERROR] [PHP ERR] [Sat Dec  5 18:48:38 2026] 127.0.0.1:63668 Accepted
+[2026-12-05 18:48:38] [ERROR] [PHP ERR] [Sat Dec  5 18:48:38 2026] 127.0.0.1:63668 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-12-05 18:48:38] [ERROR] [PHP ERR] [Sat Dec  5 18:48:38 2026] 127.0.0.1:63668 Closing
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63669 Accepted
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63669 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63669 Closing
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63670 Accepted
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63670 [200]: GET /api/data/cursor-1.png
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63670 Closing
+[2026-12-05 18:48:39] [INFO] Livello tick: navigation-completed
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63671 Accepted
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63672 Accepted
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63672 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63672 Closing
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63671 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63671 Closing
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63673 Accepted
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63673 [200]: GET /api/data/fast-backup.php
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63673 Closing
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63674 Accepted
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63674 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63674 Closing
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63675 Accepted
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63675 [200]: GET /api/data/fast-backup.php
+[2026-12-05 18:48:39] [ERROR] [PHP ERR] [Sat Dec  5 18:48:39 2026] 127.0.0.1:63675 Closing
+[2026-12-05 18:48:54] [ERROR] [PHP ERR] [Sat Dec  5 18:48:54 2026] 127.0.0.1:63681 Accepted
+[2026-12-05 18:48:54] [ERROR] [PHP ERR] [Sat Dec  5 18:48:54 2026] 127.0.0.1:63681 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:48:54] [ERROR] [PHP ERR] [Sat Dec  5 18:48:54 2026] 127.0.0.1:63681 Closing
+[2026-12-05 18:49:09] [ERROR] [PHP ERR] [Sat Dec  5 18:49:09 2026] 127.0.0.1:63682 Accepted
+[2026-12-05 18:49:09] [ERROR] [PHP ERR] [Sat Dec  5 18:49:09 2026] 127.0.0.1:63682 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:49:09] [ERROR] [PHP ERR] [Sat Dec  5 18:49:09 2026] 127.0.0.1:63682 Closing
+[2026-12-05 18:49:24] [ERROR] [PHP ERR] [Sat Dec  5 18:49:24 2026] 127.0.0.1:63683 Accepted
+[2026-12-05 18:49:24] [ERROR] [PHP ERR] [Sat Dec  5 18:49:24 2026] 127.0.0.1:63683 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:49:24] [ERROR] [PHP ERR] [Sat Dec  5 18:49:24 2026] 127.0.0.1:63683 Closing
+[2026-12-05 18:49:39] [ERROR] [PHP ERR] [Sat Dec  5 18:49:39 2026] 127.0.0.1:63685 Accepted
+[2026-12-05 18:49:39] [ERROR] [PHP ERR] [Sat Dec  5 18:49:39 2026] 127.0.0.1:63685 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:49:39] [ERROR] [PHP ERR] [Sat Dec  5 18:49:39 2026] 127.0.0.1:63685 Closing
+[2026-12-05 18:49:54] [ERROR] [PHP ERR] [Sat Dec  5 18:49:54 2026] 127.0.0.1:63688 Accepted
+[2026-12-05 18:49:54] [ERROR] [PHP ERR] [Sat Dec  5 18:49:54 2026] 127.0.0.1:63688 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:49:54] [ERROR] [PHP ERR] [Sat Dec  5 18:49:54 2026] 127.0.0.1:63688 Closing
+[2026-12-05 18:50:09] [ERROR] [PHP ERR] [Sat Dec  5 18:50:09 2026] 127.0.0.1:63689 Accepted
+[2026-12-05 18:50:09] [ERROR] [PHP ERR] [Sat Dec  5 18:50:09 2026] 127.0.0.1:63689 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:50:09] [ERROR] [PHP ERR] [Sat Dec  5 18:50:09 2026] 127.0.0.1:63689 Closing
+[2026-12-05 18:50:24] [ERROR] [PHP ERR] [Sat Dec  5 18:50:24 2026] 127.0.0.1:63690 Accepted
+[2026-12-05 18:50:24] [ERROR] [PHP ERR] [Sat Dec  5 18:50:24 2026] 127.0.0.1:63690 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:50:24] [ERROR] [PHP ERR] [Sat Dec  5 18:50:24 2026] 127.0.0.1:63690 Closing
+[2026-12-05 18:50:39] [ERROR] [PHP ERR] [Sat Dec  5 18:50:39 2026] 127.0.0.1:63691 Accepted
+[2026-12-05 18:50:39] [ERROR] [PHP ERR] [Sat Dec  5 18:50:39 2026] 127.0.0.1:63691 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:50:39] [ERROR] [PHP ERR] [Sat Dec  5 18:50:39 2026] 127.0.0.1:63691 Closing
+[2026-12-05 18:50:54] [ERROR] [PHP ERR] [Sat Dec  5 18:50:54 2026] 127.0.0.1:63694 Accepted
+[2026-12-05 18:50:54] [ERROR] [PHP ERR] [Sat Dec  5 18:50:54 2026] 127.0.0.1:63694 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:50:54] [ERROR] [PHP ERR] [Sat Dec  5 18:50:54 2026] 127.0.0.1:63694 Closing
+[2026-12-05 18:51:00] [INFO] Budzik: przywrócono okno Livello.
+[2026-12-05 18:51:09] [ERROR] [PHP ERR] [Sat Dec  5 18:51:09 2026] 127.0.0.1:63695 Accepted
+[2026-12-05 18:51:09] [ERROR] [PHP ERR] [Sat Dec  5 18:51:09 2026] 127.0.0.1:63695 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:51:09] [ERROR] [PHP ERR] [Sat Dec  5 18:51:09 2026] 127.0.0.1:63695 Closing
+[2026-12-05 18:51:24] [ERROR] [PHP ERR] [Sat Dec  5 18:51:24 2026] 127.0.0.1:63696 Accepted
+[2026-12-05 18:51:24] [ERROR] [PHP ERR] [Sat Dec  5 18:51:24 2026] 127.0.0.1:63696 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:51:24] [ERROR] [PHP ERR] [Sat Dec  5 18:51:24 2026] 127.0.0.1:63696 Closing
+[2026-12-05 18:51:39] [ERROR] [PHP ERR] [Sat Dec  5 18:51:39 2026] 127.0.0.1:63697 Accepted
+[2026-12-05 18:51:39] [ERROR] [PHP ERR] [Sat Dec  5 18:51:39 2026] 127.0.0.1:63697 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:51:39] [ERROR] [PHP ERR] [Sat Dec  5 18:51:39 2026] 127.0.0.1:63697 Closing
+[2026-12-05 18:51:54] [ERROR] [PHP ERR] [Sat Dec  5 18:51:54 2026] 127.0.0.1:63700 Accepted
+[2026-12-05 18:51:54] [ERROR] [PHP ERR] [Sat Dec  5 18:51:54 2026] 127.0.0.1:63700 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:51:54] [ERROR] [PHP ERR] [Sat Dec  5 18:51:54 2026] 127.0.0.1:63700 Closing
+[2026-12-05 18:52:09] [ERROR] [PHP ERR] [Sat Dec  5 18:52:09 2026] 127.0.0.1:63701 Accepted
+[2026-12-05 18:52:09] [ERROR] [PHP ERR] [Sat Dec  5 18:52:09 2026] 127.0.0.1:63701 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:52:09] [ERROR] [PHP ERR] [Sat Dec  5 18:52:09 2026] 127.0.0.1:63701 Closing
+[2026-12-05 18:52:24] [ERROR] [PHP ERR] [Sat Dec  5 18:52:24 2026] 127.0.0.1:63703 Accepted
+[2026-12-05 18:52:24] [ERROR] [PHP ERR] [Sat Dec  5 18:52:24 2026] 127.0.0.1:63703 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:52:24] [ERROR] [PHP ERR] [Sat Dec  5 18:52:24 2026] 127.0.0.1:63703 Closing
+[2026-12-05 18:52:39] [ERROR] [PHP ERR] [Sat Dec  5 18:52:39 2026] 127.0.0.1:63705 Accepted
+[2026-12-05 18:52:39] [ERROR] [PHP ERR] [Sat Dec  5 18:52:39 2026] 127.0.0.1:63705 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:52:39] [ERROR] [PHP ERR] [Sat Dec  5 18:52:39 2026] 127.0.0.1:63705 Closing
+[2026-12-05 18:52:54] [ERROR] [PHP ERR] [Sat Dec  5 18:52:54 2026] 127.0.0.1:63708 Accepted
+[2026-12-05 18:52:54] [ERROR] [PHP ERR] [Sat Dec  5 18:52:54 2026] 127.0.0.1:63708 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:52:54] [ERROR] [PHP ERR] [Sat Dec  5 18:52:54 2026] 127.0.0.1:63708 Closing
+[2026-12-05 18:53:09] [ERROR] [PHP ERR] [Sat Dec  5 18:53:09 2026] 127.0.0.1:63710 Accepted
+[2026-12-05 18:53:09] [ERROR] [PHP ERR] [Sat Dec  5 18:53:09 2026] 127.0.0.1:63710 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:53:09] [ERROR] [PHP ERR] [Sat Dec  5 18:53:09 2026] 127.0.0.1:63710 Closing
+[2026-12-05 18:53:24] [ERROR] [PHP ERR] [Sat Dec  5 18:53:24 2026] 127.0.0.1:63711 Accepted
+[2026-12-05 18:53:24] [ERROR] [PHP ERR] [Sat Dec  5 18:53:24 2026] 127.0.0.1:63711 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:53:24] [ERROR] [PHP ERR] [Sat Dec  5 18:53:24 2026] 127.0.0.1:63711 Closing
+[2026-12-05 18:53:38] [INFO] Livello tick: timer
+[2026-12-05 18:53:38] [ERROR] [PHP ERR] [Sat Dec  5 18:53:38 2026] 127.0.0.1:63712 Accepted
+[2026-12-05 18:53:38] [ERROR] [PHP ERR] [Sat Dec  5 18:53:38 2026] 127.0.0.1:63712 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 18:53:38] [ERROR] [PHP ERR] [Sat Dec  5 18:53:38 2026] 127.0.0.1:63712 Closing
+[2026-12-05 18:53:38] [ERROR] [PHP ERR] [Sat Dec  5 18:53:38 2026] 127.0.0.1:63713 Accepted
+[2026-12-05 18:53:38] [ERROR] [PHP ERR] [Sat Dec  5 18:53:38 2026] 127.0.0.1:63713 [200]: GET /api/data/fast-backup.php
+[2026-12-05 18:53:38] [ERROR] [PHP ERR] [Sat Dec  5 18:53:38 2026] 127.0.0.1:63713 Closing
+[2026-12-05 18:53:39] [ERROR] [PHP ERR] [Sat Dec  5 18:53:39 2026] 127.0.0.1:63714 Accepted
+[2026-12-05 18:53:39] [ERROR] [PHP ERR] [Sat Dec  5 18:53:39 2026] 127.0.0.1:63714 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:53:39] [ERROR] [PHP ERR] [Sat Dec  5 18:53:39 2026] 127.0.0.1:63714 Closing
+[2026-12-05 18:53:54] [ERROR] [PHP ERR] [Sat Dec  5 18:53:54 2026] 127.0.0.1:63719 Accepted
+[2026-12-05 18:53:54] [ERROR] [PHP ERR] [Sat Dec  5 18:53:54 2026] 127.0.0.1:63719 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:53:54] [ERROR] [PHP ERR] [Sat Dec  5 18:53:54 2026] 127.0.0.1:63719 Closing
+[2026-12-05 18:54:09] [ERROR] [PHP ERR] [Sat Dec  5 18:54:09 2026] 127.0.0.1:63720 Accepted
+[2026-12-05 18:54:09] [ERROR] [PHP ERR] [Sat Dec  5 18:54:09 2026] 127.0.0.1:63720 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:54:09] [ERROR] [PHP ERR] [Sat Dec  5 18:54:09 2026] 127.0.0.1:63720 Closing
+[2026-12-05 18:54:24] [ERROR] [PHP ERR] [Sat Dec  5 18:54:24 2026] 127.0.0.1:63721 Accepted
+[2026-12-05 18:54:24] [ERROR] [PHP ERR] [Sat Dec  5 18:54:24 2026] 127.0.0.1:63721 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:54:24] [ERROR] [PHP ERR] [Sat Dec  5 18:54:24 2026] 127.0.0.1:63721 Closing
+[2026-12-05 18:54:39] [ERROR] [PHP ERR] [Sat Dec  5 18:54:39 2026] 127.0.0.1:63722 Accepted
+[2026-12-05 18:54:39] [ERROR] [PHP ERR] [Sat Dec  5 18:54:39 2026] 127.0.0.1:63722 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:54:39] [ERROR] [PHP ERR] [Sat Dec  5 18:54:39 2026] 127.0.0.1:63722 Closing
+[2026-12-05 18:54:54] [ERROR] [PHP ERR] [Sat Dec  5 18:54:54 2026] 127.0.0.1:63725 Accepted
+[2026-12-05 18:54:54] [ERROR] [PHP ERR] [Sat Dec  5 18:54:54 2026] 127.0.0.1:63725 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:54:54] [ERROR] [PHP ERR] [Sat Dec  5 18:54:54 2026] 127.0.0.1:63725 Closing
+[2026-12-05 18:55:09] [ERROR] [PHP ERR] [Sat Dec  5 18:55:09 2026] 127.0.0.1:63726 Accepted
+[2026-12-05 18:55:09] [ERROR] [PHP ERR] [Sat Dec  5 18:55:09 2026] 127.0.0.1:63726 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:55:09] [ERROR] [PHP ERR] [Sat Dec  5 18:55:09 2026] 127.0.0.1:63726 Closing
+[2026-12-05 18:55:24] [ERROR] [PHP ERR] [Sat Dec  5 18:55:24 2026] 127.0.0.1:63767 Accepted
+[2026-12-05 18:55:24] [ERROR] [PHP ERR] [Sat Dec  5 18:55:24 2026] 127.0.0.1:63767 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:55:24] [ERROR] [PHP ERR] [Sat Dec  5 18:55:24 2026] 127.0.0.1:63767 Closing
+[2026-12-05 18:55:39] [ERROR] [PHP ERR] [Sat Dec  5 18:55:39 2026] 127.0.0.1:63772 Accepted
+[2026-12-05 18:55:39] [ERROR] [PHP ERR] [Sat Dec  5 18:55:39 2026] 127.0.0.1:63772 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:55:39] [ERROR] [PHP ERR] [Sat Dec  5 18:55:39 2026] 127.0.0.1:63772 Closing
+[2026-12-05 18:55:54] [ERROR] [PHP ERR] [Sat Dec  5 18:55:54 2026] 127.0.0.1:63785 Accepted
+[2026-12-05 18:55:54] [ERROR] [PHP ERR] [Sat Dec  5 18:55:54 2026] 127.0.0.1:63785 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:55:54] [ERROR] [PHP ERR] [Sat Dec  5 18:55:54 2026] 127.0.0.1:63785 Closing
+[2026-12-05 18:56:09] [ERROR] [PHP ERR] [Sat Dec  5 18:56:09 2026] 127.0.0.1:63789 Accepted
+[2026-12-05 18:56:09] [ERROR] [PHP ERR] [Sat Dec  5 18:56:09 2026] 127.0.0.1:63789 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:56:09] [ERROR] [PHP ERR] [Sat Dec  5 18:56:09 2026] 127.0.0.1:63789 Closing
+[2026-12-05 18:56:24] [ERROR] [PHP ERR] [Sat Dec  5 18:56:24 2026] 127.0.0.1:63792 Accepted
+[2026-12-05 18:56:24] [ERROR] [PHP ERR] [Sat Dec  5 18:56:24 2026] 127.0.0.1:63792 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:56:24] [ERROR] [PHP ERR] [Sat Dec  5 18:56:24 2026] 127.0.0.1:63792 Closing
+[2026-12-05 18:56:39] [ERROR] [PHP ERR] [Sat Dec  5 18:56:39 2026] 127.0.0.1:63795 Accepted
+[2026-12-05 18:56:39] [ERROR] [PHP ERR] [Sat Dec  5 18:56:39 2026] 127.0.0.1:63795 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:56:39] [ERROR] [PHP ERR] [Sat Dec  5 18:56:39 2026] 127.0.0.1:63795 Closing
+[2026-12-05 18:56:54] [ERROR] [PHP ERR] [Sat Dec  5 18:56:54 2026] 127.0.0.1:63796 Accepted
+[2026-12-05 18:56:54] [ERROR] [PHP ERR] [Sat Dec  5 18:56:54 2026] 127.0.0.1:63796 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:56:54] [ERROR] [PHP ERR] [Sat Dec  5 18:56:54 2026] 127.0.0.1:63796 Closing
+[2026-12-05 18:57:09] [ERROR] [PHP ERR] [Sat Dec  5 18:57:09 2026] 127.0.0.1:63797 Accepted
+[2026-12-05 18:57:09] [ERROR] [PHP ERR] [Sat Dec  5 18:57:09 2026] 127.0.0.1:63797 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:57:09] [ERROR] [PHP ERR] [Sat Dec  5 18:57:09 2026] 127.0.0.1:63797 Closing
+[2026-12-05 18:57:24] [ERROR] [PHP ERR] [Sat Dec  5 18:57:24 2026] 127.0.0.1:63798 Accepted
+[2026-12-05 18:57:24] [ERROR] [PHP ERR] [Sat Dec  5 18:57:24 2026] 127.0.0.1:63798 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:57:24] [ERROR] [PHP ERR] [Sat Dec  5 18:57:24 2026] 127.0.0.1:63798 Closing
+[2026-12-05 18:57:39] [ERROR] [PHP ERR] [Sat Dec  5 18:57:39 2026] 127.0.0.1:63799 Accepted
+[2026-12-05 18:57:39] [ERROR] [PHP ERR] [Sat Dec  5 18:57:39 2026] 127.0.0.1:63799 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:57:39] [ERROR] [PHP ERR] [Sat Dec  5 18:57:39 2026] 127.0.0.1:63799 Closing
+[2026-12-05 18:57:54] [ERROR] [PHP ERR] [Sat Dec  5 18:57:54 2026] 127.0.0.1:63803 Accepted
+[2026-12-05 18:57:54] [ERROR] [PHP ERR] [Sat Dec  5 18:57:54 2026] 127.0.0.1:63803 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:57:54] [ERROR] [PHP ERR] [Sat Dec  5 18:57:54 2026] 127.0.0.1:63803 Closing
+[2026-12-05 18:58:09] [ERROR] [PHP ERR] [Sat Dec  5 18:58:09 2026] 127.0.0.1:63804 Accepted
+[2026-12-05 18:58:09] [ERROR] [PHP ERR] [Sat Dec  5 18:58:09 2026] 127.0.0.1:63804 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:58:09] [ERROR] [PHP ERR] [Sat Dec  5 18:58:09 2026] 127.0.0.1:63804 Closing
+[2026-12-05 18:58:24] [ERROR] [PHP ERR] [Sat Dec  5 18:58:24 2026] 127.0.0.1:63805 Accepted
+[2026-12-05 18:58:24] [ERROR] [PHP ERR] [Sat Dec  5 18:58:24 2026] 127.0.0.1:63805 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:58:24] [ERROR] [PHP ERR] [Sat Dec  5 18:58:24 2026] 127.0.0.1:63805 Closing
+[2026-12-05 18:58:38] [INFO] Livello tick: timer
+[2026-12-05 18:58:38] [ERROR] [PHP ERR] [Sat Dec  5 18:58:38 2026] 127.0.0.1:63806 Accepted
+[2026-12-05 18:58:38] [ERROR] [PHP ERR] [Sat Dec  5 18:58:38 2026] 127.0.0.1:63806 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 18:58:38] [ERROR] [PHP ERR] [Sat Dec  5 18:58:38 2026] 127.0.0.1:63806 Closing
+[2026-12-05 18:58:38] [ERROR] [PHP ERR] [Sat Dec  5 18:58:38 2026] 127.0.0.1:63807 Accepted
+[2026-12-05 18:58:38] [ERROR] [PHP ERR] [Sat Dec  5 18:58:38 2026] 127.0.0.1:63807 [200]: GET /api/data/fast-backup.php
+[2026-12-05 18:58:38] [ERROR] [PHP ERR] [Sat Dec  5 18:58:38 2026] 127.0.0.1:63807 Closing
+[2026-12-05 18:58:39] [ERROR] [PHP ERR] [Sat Dec  5 18:58:39 2026] 127.0.0.1:63808 Accepted
+[2026-12-05 18:58:39] [ERROR] [PHP ERR] [Sat Dec  5 18:58:39 2026] 127.0.0.1:63808 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:58:39] [ERROR] [PHP ERR] [Sat Dec  5 18:58:39 2026] 127.0.0.1:63808 Closing
+[2026-12-05 18:58:54] [ERROR] [PHP ERR] [Sat Dec  5 18:58:54 2026] 127.0.0.1:63813 Accepted
+[2026-12-05 18:58:54] [ERROR] [PHP ERR] [Sat Dec  5 18:58:54 2026] 127.0.0.1:63813 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:58:54] [ERROR] [PHP ERR] [Sat Dec  5 18:58:54 2026] 127.0.0.1:63813 Closing
+[2026-12-05 18:59:09] [ERROR] [PHP ERR] [Sat Dec  5 18:59:09 2026] 127.0.0.1:63814 Accepted
+[2026-12-05 18:59:09] [ERROR] [PHP ERR] [Sat Dec  5 18:59:09 2026] 127.0.0.1:63814 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:59:09] [ERROR] [PHP ERR] [Sat Dec  5 18:59:09 2026] 127.0.0.1:63814 Closing
+[2026-12-05 18:59:24] [ERROR] [PHP ERR] [Sat Dec  5 18:59:24 2026] 127.0.0.1:63815 Accepted
+[2026-12-05 18:59:24] [ERROR] [PHP ERR] [Sat Dec  5 18:59:24 2026] 127.0.0.1:63815 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:59:24] [ERROR] [PHP ERR] [Sat Dec  5 18:59:24 2026] 127.0.0.1:63815 Closing
+[2026-12-05 18:59:39] [ERROR] [PHP ERR] [Sat Dec  5 18:59:39 2026] 127.0.0.1:63816 Accepted
+[2026-12-05 18:59:39] [ERROR] [PHP ERR] [Sat Dec  5 18:59:39 2026] 127.0.0.1:63816 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:59:39] [ERROR] [PHP ERR] [Sat Dec  5 18:59:39 2026] 127.0.0.1:63816 Closing
+[2026-12-05 18:59:54] [ERROR] [PHP ERR] [Sat Dec  5 18:59:54 2026] 127.0.0.1:63819 Accepted
+[2026-12-05 18:59:54] [ERROR] [PHP ERR] [Sat Dec  5 18:59:54 2026] 127.0.0.1:63819 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 18:59:54] [ERROR] [PHP ERR] [Sat Dec  5 18:59:54 2026] 127.0.0.1:63819 Closing
+[2026-12-05 19:00:09] [ERROR] [PHP ERR] [Sat Dec  5 19:00:09 2026] 127.0.0.1:63820 Accepted
+[2026-12-05 19:00:09] [ERROR] [PHP ERR] [Sat Dec  5 19:00:09 2026] 127.0.0.1:63820 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:00:09] [ERROR] [PHP ERR] [Sat Dec  5 19:00:09 2026] 127.0.0.1:63820 Closing
+[2026-12-05 19:00:24] [ERROR] [PHP ERR] [Sat Dec  5 19:00:24 2026] 127.0.0.1:63821 Accepted
+[2026-12-05 19:00:24] [ERROR] [PHP ERR] [Sat Dec  5 19:00:24 2026] 127.0.0.1:63821 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:00:24] [ERROR] [PHP ERR] [Sat Dec  5 19:00:24 2026] 127.0.0.1:63821 Closing
+[2026-12-05 19:00:39] [ERROR] [PHP ERR] [Sat Dec  5 19:00:39 2026] 127.0.0.1:63823 Accepted
+[2026-12-05 19:00:39] [ERROR] [PHP ERR] [Sat Dec  5 19:00:39 2026] 127.0.0.1:63823 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:00:39] [ERROR] [PHP ERR] [Sat Dec  5 19:00:39 2026] 127.0.0.1:63823 Closing
+[2026-12-05 19:00:54] [ERROR] [PHP ERR] [Sat Dec  5 19:00:54 2026] 127.0.0.1:63826 Accepted
+[2026-12-05 19:00:54] [ERROR] [PHP ERR] [Sat Dec  5 19:00:54 2026] 127.0.0.1:63826 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:00:54] [ERROR] [PHP ERR] [Sat Dec  5 19:00:54 2026] 127.0.0.1:63826 Closing
+[2026-12-05 19:01:09] [ERROR] [PHP ERR] [Sat Dec  5 19:01:09 2026] 127.0.0.1:63827 Accepted
+[2026-12-05 19:01:09] [ERROR] [PHP ERR] [Sat Dec  5 19:01:09 2026] 127.0.0.1:63827 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:01:09] [ERROR] [PHP ERR] [Sat Dec  5 19:01:09 2026] 127.0.0.1:63827 Closing
+[2026-12-05 19:01:24] [ERROR] [PHP ERR] [Sat Dec  5 19:01:24 2026] 127.0.0.1:63828 Accepted
+[2026-12-05 19:01:24] [ERROR] [PHP ERR] [Sat Dec  5 19:01:24 2026] 127.0.0.1:63828 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:01:24] [ERROR] [PHP ERR] [Sat Dec  5 19:01:24 2026] 127.0.0.1:63828 Closing
+[2026-12-05 19:01:39] [ERROR] [PHP ERR] [Sat Dec  5 19:01:39 2026] 127.0.0.1:63829 Accepted
+[2026-12-05 19:01:39] [ERROR] [PHP ERR] [Sat Dec  5 19:01:39 2026] 127.0.0.1:63829 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:01:39] [ERROR] [PHP ERR] [Sat Dec  5 19:01:39 2026] 127.0.0.1:63829 Closing
+[2026-12-05 19:01:54] [ERROR] [PHP ERR] [Sat Dec  5 19:01:54 2026] 127.0.0.1:63832 Accepted
+[2026-12-05 19:01:54] [ERROR] [PHP ERR] [Sat Dec  5 19:01:54 2026] 127.0.0.1:63832 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:01:54] [ERROR] [PHP ERR] [Sat Dec  5 19:01:54 2026] 127.0.0.1:63832 Closing
+[2026-12-05 19:02:09] [ERROR] [PHP ERR] [Sat Dec  5 19:02:09 2026] 127.0.0.1:63845 Accepted
+[2026-12-05 19:02:09] [ERROR] [PHP ERR] [Sat Dec  5 19:02:09 2026] 127.0.0.1:63845 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:02:09] [ERROR] [PHP ERR] [Sat Dec  5 19:02:09 2026] 127.0.0.1:63845 Closing
+[2026-12-05 19:02:24] [ERROR] [PHP ERR] [Sat Dec  5 19:02:24 2026] 127.0.0.1:63870 Accepted
+[2026-12-05 19:02:24] [ERROR] [PHP ERR] [Sat Dec  5 19:02:24 2026] 127.0.0.1:63870 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:02:24] [ERROR] [PHP ERR] [Sat Dec  5 19:02:24 2026] 127.0.0.1:63870 Closing
+[2026-12-05 19:02:39] [ERROR] [PHP ERR] [Sat Dec  5 19:02:39 2026] 127.0.0.1:63878 Accepted
+[2026-12-05 19:02:39] [ERROR] [PHP ERR] [Sat Dec  5 19:02:39 2026] 127.0.0.1:63878 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:02:39] [ERROR] [PHP ERR] [Sat Dec  5 19:02:39 2026] 127.0.0.1:63878 Closing
+[2026-12-05 19:02:54] [ERROR] [PHP ERR] [Sat Dec  5 19:02:54 2026] 127.0.0.1:63887 Accepted
+[2026-12-05 19:02:54] [ERROR] [PHP ERR] [Sat Dec  5 19:02:54 2026] 127.0.0.1:63887 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:02:54] [ERROR] [PHP ERR] [Sat Dec  5 19:02:54 2026] 127.0.0.1:63887 Closing
+[2026-12-05 19:03:00] [INFO] Budzik: przywrócono okno Livello.
+[2026-12-05 19:03:09] [ERROR] [PHP ERR] [Sat Dec  5 19:03:09 2026] 127.0.0.1:63898 Accepted
+[2026-12-05 19:03:09] [ERROR] [PHP ERR] [Sat Dec  5 19:03:09 2026] 127.0.0.1:63898 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:03:09] [ERROR] [PHP ERR] [Sat Dec  5 19:03:09 2026] 127.0.0.1:63898 Closing
+[2026-12-05 19:03:13] [INFO] Budzik: przywrócono okno Livello.
+[2026-12-05 19:03:17] [INFO] Budzik: przywrócono okno Livello.
+[2026-12-05 19:03:24] [ERROR] [PHP ERR] [Sat Dec  5 19:03:24 2026] 127.0.0.1:63907 Accepted
+[2026-12-05 19:03:24] [ERROR] [PHP ERR] [Sat Dec  5 19:03:24 2026] 127.0.0.1:63907 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:03:24] [ERROR] [PHP ERR] [Sat Dec  5 19:03:24 2026] 127.0.0.1:63907 Closing
+[2026-12-05 19:03:38] [INFO] Livello tick: timer
+[2026-12-05 19:03:38] [ERROR] [PHP ERR] [Sat Dec  5 19:03:38 2026] 127.0.0.1:63915 Accepted
+[2026-12-05 19:03:38] [ERROR] [PHP ERR] [Sat Dec  5 19:03:38 2026] 127.0.0.1:63915 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 19:03:38] [ERROR] [PHP ERR] [Sat Dec  5 19:03:38 2026] 127.0.0.1:63915 Closing
+[2026-12-05 19:03:38] [ERROR] [PHP ERR] [Sat Dec  5 19:03:38 2026] 127.0.0.1:63916 Accepted
+[2026-12-05 19:03:38] [ERROR] [PHP ERR] [Sat Dec  5 19:03:38 2026] 127.0.0.1:63916 [200]: GET /api/data/fast-backup.php
+[2026-12-05 19:03:38] [ERROR] [PHP ERR] [Sat Dec  5 19:03:38 2026] 127.0.0.1:63916 Closing
+[2026-12-05 19:03:39] [ERROR] [PHP ERR] [Sat Dec  5 19:03:39 2026] 127.0.0.1:63919 Accepted
+[2026-12-05 19:03:39] [ERROR] [PHP ERR] [Sat Dec  5 19:03:39 2026] 127.0.0.1:63919 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:03:39] [ERROR] [PHP ERR] [Sat Dec  5 19:03:39 2026] 127.0.0.1:63919 Closing
+[2026-12-05 19:03:54] [ERROR] [PHP ERR] [Sat Dec  5 19:03:54 2026] 127.0.0.1:63928 Accepted
+[2026-12-05 19:03:54] [ERROR] [PHP ERR] [Sat Dec  5 19:03:54 2026] 127.0.0.1:63928 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:03:54] [ERROR] [PHP ERR] [Sat Dec  5 19:03:54 2026] 127.0.0.1:63928 Closing
+[2026-12-05 19:04:09] [ERROR] [PHP ERR] [Sat Dec  5 19:04:09 2026] 127.0.0.1:63940 Accepted
+[2026-12-05 19:04:09] [ERROR] [PHP ERR] [Sat Dec  5 19:04:09 2026] 127.0.0.1:63940 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:04:09] [ERROR] [PHP ERR] [Sat Dec  5 19:04:09 2026] 127.0.0.1:63940 Closing
+[2026-12-05 19:04:24] [ERROR] [PHP ERR] [Sat Dec  5 19:04:24 2026] 127.0.0.1:63951 Accepted
+[2026-12-05 19:04:24] [ERROR] [PHP ERR] [Sat Dec  5 19:04:24 2026] 127.0.0.1:63951 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:04:24] [ERROR] [PHP ERR] [Sat Dec  5 19:04:24 2026] 127.0.0.1:63951 Closing
+[2026-12-05 19:04:39] [ERROR] [PHP ERR] [Sat Dec  5 19:04:39 2026] 127.0.0.1:63963 Accepted
+[2026-12-05 19:04:39] [ERROR] [PHP ERR] [Sat Dec  5 19:04:39 2026] 127.0.0.1:63963 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:04:39] [ERROR] [PHP ERR] [Sat Dec  5 19:04:39 2026] 127.0.0.1:63963 Closing
+[2026-12-05 19:04:54] [ERROR] [PHP ERR] [Sat Dec  5 19:04:54 2026] 127.0.0.1:63974 Accepted
+[2026-12-05 19:04:54] [ERROR] [PHP ERR] [Sat Dec  5 19:04:54 2026] 127.0.0.1:63974 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:04:54] [ERROR] [PHP ERR] [Sat Dec  5 19:04:54 2026] 127.0.0.1:63974 Closing
+[2026-12-05 19:05:09] [ERROR] [PHP ERR] [Sat Dec  5 19:05:09 2026] 127.0.0.1:63986 Accepted
+[2026-12-05 19:05:09] [ERROR] [PHP ERR] [Sat Dec  5 19:05:09 2026] 127.0.0.1:63986 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:05:09] [ERROR] [PHP ERR] [Sat Dec  5 19:05:09 2026] 127.0.0.1:63986 Closing
+[2026-12-05 19:05:24] [ERROR] [PHP ERR] [Sat Dec  5 19:05:24 2026] 127.0.0.1:63990 Accepted
+[2026-12-05 19:05:24] [ERROR] [PHP ERR] [Sat Dec  5 19:05:24 2026] 127.0.0.1:63990 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:05:24] [ERROR] [PHP ERR] [Sat Dec  5 19:05:24 2026] 127.0.0.1:63990 Closing
+[2026-12-05 19:05:39] [ERROR] [PHP ERR] [Sat Dec  5 19:05:39 2026] 127.0.0.1:63998 Accepted
+[2026-12-05 19:05:39] [ERROR] [PHP ERR] [Sat Dec  5 19:05:39 2026] 127.0.0.1:63998 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:05:39] [ERROR] [PHP ERR] [Sat Dec  5 19:05:39 2026] 127.0.0.1:63998 Closing
+[2026-12-05 19:05:54] [ERROR] [PHP ERR] [Sat Dec  5 19:05:54 2026] 127.0.0.1:64007 Accepted
+[2026-12-05 19:05:54] [ERROR] [PHP ERR] [Sat Dec  5 19:05:54 2026] 127.0.0.1:64007 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:05:54] [ERROR] [PHP ERR] [Sat Dec  5 19:05:54 2026] 127.0.0.1:64007 Closing
+[2026-12-05 19:06:00] [INFO] Budzik: przywrócono okno Livello.
+[2026-12-05 19:06:04] [INFO] Budzik: przywrócono okno Livello.
+[2026-12-05 19:06:06] [INFO] Budzik: przywrócono okno Livello.
+[2026-12-05 19:06:09] [ERROR] [PHP ERR] [Sat Dec  5 19:06:09 2026] 127.0.0.1:64012 Accepted
+[2026-12-05 19:06:09] [ERROR] [PHP ERR] [Sat Dec  5 19:06:09 2026] 127.0.0.1:64012 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:06:09] [ERROR] [PHP ERR] [Sat Dec  5 19:06:09 2026] 127.0.0.1:64012 Closing
+[2026-12-05 19:06:24] [ERROR] [PHP ERR] [Sat Dec  5 19:06:24 2026] 127.0.0.1:64015 Accepted
+[2026-12-05 19:06:24] [ERROR] [PHP ERR] [Sat Dec  5 19:06:24 2026] 127.0.0.1:64015 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:06:24] [ERROR] [PHP ERR] [Sat Dec  5 19:06:24 2026] 127.0.0.1:64015 Closing
+[2026-12-05 19:06:26] [ERROR] [PHP ERR] [Sat Dec  5 19:06:26 2026] 127.0.0.1:64016 Accepted
+[2026-12-05 19:06:26] [ERROR] [PHP ERR] [Sat Dec  5 19:06:26 2026] 127.0.0.1:64016 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:06:26] [ERROR] [PHP ERR] [Sat Dec  5 19:06:26 2026] 127.0.0.1:64016 Closing
+[2026-12-05 19:06:39] [ERROR] [PHP ERR] [Sat Dec  5 19:06:39 2026] 127.0.0.1:64020 Accepted
+[2026-12-05 19:06:39] [ERROR] [PHP ERR] [Sat Dec  5 19:06:39 2026] 127.0.0.1:64020 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:06:39] [ERROR] [PHP ERR] [Sat Dec  5 19:06:39 2026] 127.0.0.1:64020 Closing
+[2026-12-05 19:06:54] [ERROR] [PHP ERR] [Sat Dec  5 19:06:54 2026] 127.0.0.1:64023 Accepted
+[2026-12-05 19:06:54] [ERROR] [PHP ERR] [Sat Dec  5 19:06:54 2026] 127.0.0.1:64023 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:06:54] [ERROR] [PHP ERR] [Sat Dec  5 19:06:54 2026] 127.0.0.1:64023 Closing
+[2026-12-05 19:07:00] [INFO] Budzik: przywrócono okno Livello.
+[2026-12-05 19:07:09] [ERROR] [PHP ERR] [Sat Dec  5 19:07:09 2026] 127.0.0.1:64025 Accepted
+[2026-12-05 19:07:09] [ERROR] [PHP ERR] [Sat Dec  5 19:07:09 2026] 127.0.0.1:64025 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:07:09] [ERROR] [PHP ERR] [Sat Dec  5 19:07:09 2026] 127.0.0.1:64025 Closing
+[2026-12-05 19:07:24] [ERROR] [PHP ERR] [Sat Dec  5 19:07:24 2026] 127.0.0.1:64026 Accepted
+[2026-12-05 19:07:24] [ERROR] [PHP ERR] [Sat Dec  5 19:07:24 2026] 127.0.0.1:64026 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:07:24] [ERROR] [PHP ERR] [Sat Dec  5 19:07:24 2026] 127.0.0.1:64026 Closing
+[2026-12-05 19:07:39] [ERROR] [PHP ERR] [Sat Dec  5 19:07:39 2026] 127.0.0.1:64028 Accepted
+[2026-12-05 19:07:39] [ERROR] [PHP ERR] [Sat Dec  5 19:07:39 2026] 127.0.0.1:64028 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:07:39] [ERROR] [PHP ERR] [Sat Dec  5 19:07:39 2026] 127.0.0.1:64028 Closing
+[2026-12-05 19:07:54] [ERROR] [PHP ERR] [Sat Dec  5 19:07:54 2026] 127.0.0.1:64033 Accepted
+[2026-12-05 19:07:54] [ERROR] [PHP ERR] [Sat Dec  5 19:07:54 2026] 127.0.0.1:64033 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:07:54] [ERROR] [PHP ERR] [Sat Dec  5 19:07:54 2026] 127.0.0.1:64033 Closing
+[2026-12-05 19:08:09] [ERROR] [PHP ERR] [Sat Dec  5 19:08:09 2026] 127.0.0.1:64034 Accepted
+[2026-12-05 19:08:09] [ERROR] [PHP ERR] [Sat Dec  5 19:08:09 2026] 127.0.0.1:64034 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:08:09] [ERROR] [PHP ERR] [Sat Dec  5 19:08:09 2026] 127.0.0.1:64034 Closing
+[2026-12-05 19:08:24] [ERROR] [PHP ERR] [Sat Dec  5 19:08:24 2026] 127.0.0.1:64035 Accepted
+[2026-12-05 19:08:24] [ERROR] [PHP ERR] [Sat Dec  5 19:08:24 2026] 127.0.0.1:64035 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:08:24] [ERROR] [PHP ERR] [Sat Dec  5 19:08:24 2026] 127.0.0.1:64035 Closing
+[2026-12-05 19:08:38] [INFO] Livello tick: timer
+[2026-12-05 19:08:38] [ERROR] [PHP ERR] [Sat Dec  5 19:08:38 2026] 127.0.0.1:64037 Accepted
+[2026-12-05 19:08:38] [ERROR] [PHP ERR] [Sat Dec  5 19:08:38 2026] 127.0.0.1:64037 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 19:08:38] [ERROR] [PHP ERR] [Sat Dec  5 19:08:38 2026] 127.0.0.1:64037 Closing
+[2026-12-05 19:08:38] [ERROR] [PHP ERR] [Sat Dec  5 19:08:38 2026] 127.0.0.1:64038 Accepted
+[2026-12-05 19:08:38] [ERROR] [PHP ERR] [Sat Dec  5 19:08:38 2026] 127.0.0.1:64038 [200]: GET /api/data/fast-backup.php
+[2026-12-05 19:08:38] [ERROR] [PHP ERR] [Sat Dec  5 19:08:38 2026] 127.0.0.1:64038 Closing
+[2026-12-05 19:08:39] [ERROR] [PHP ERR] [Sat Dec  5 19:08:39 2026] 127.0.0.1:64039 Accepted
+[2026-12-05 19:08:39] [ERROR] [PHP ERR] [Sat Dec  5 19:08:39 2026] 127.0.0.1:64039 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:08:39] [ERROR] [PHP ERR] [Sat Dec  5 19:08:39 2026] 127.0.0.1:64039 Closing
+[2026-12-05 19:08:54] [ERROR] [PHP ERR] [Sat Dec  5 19:08:54 2026] 127.0.0.1:64042 Accepted
+[2026-12-05 19:08:54] [ERROR] [PHP ERR] [Sat Dec  5 19:08:54 2026] 127.0.0.1:64042 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:08:54] [ERROR] [PHP ERR] [Sat Dec  5 19:08:54 2026] 127.0.0.1:64042 Closing
+[2026-12-05 19:09:00] [INFO] Budzik: przywrócono okno Livello.
+[2026-12-05 19:09:09] [ERROR] [PHP ERR] [Sat Dec  5 19:09:09 2026] 127.0.0.1:64043 Accepted
+[2026-12-05 19:09:09] [ERROR] [PHP ERR] [Sat Dec  5 19:09:09 2026] 127.0.0.1:64043 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:09:09] [ERROR] [PHP ERR] [Sat Dec  5 19:09:09 2026] 127.0.0.1:64043 Closing
+[2026-12-05 19:09:24] [ERROR] [PHP ERR] [Sat Dec  5 19:09:24 2026] 127.0.0.1:64044 Accepted
+[2026-12-05 19:09:24] [ERROR] [PHP ERR] [Sat Dec  5 19:09:24 2026] 127.0.0.1:64044 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:09:24] [ERROR] [PHP ERR] [Sat Dec  5 19:09:24 2026] 127.0.0.1:64044 Closing
+[2026-12-05 19:09:39] [ERROR] [PHP ERR] [Sat Dec  5 19:09:39 2026] 127.0.0.1:64045 Accepted
+[2026-12-05 19:09:39] [ERROR] [PHP ERR] [Sat Dec  5 19:09:39 2026] 127.0.0.1:64045 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:09:39] [ERROR] [PHP ERR] [Sat Dec  5 19:09:39 2026] 127.0.0.1:64045 Closing
+[2026-12-05 19:09:54] [ERROR] [PHP ERR] [Sat Dec  5 19:09:54 2026] 127.0.0.1:64049 Accepted
+[2026-12-05 19:09:54] [ERROR] [PHP ERR] [Sat Dec  5 19:09:54 2026] 127.0.0.1:64049 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:09:54] [ERROR] [PHP ERR] [Sat Dec  5 19:09:54 2026] 127.0.0.1:64049 Closing
+[2026-12-05 19:10:00] [INFO] Budzik: przywrócono okno Livello.
+[2026-12-05 19:10:09] [ERROR] [PHP ERR] [Sat Dec  5 19:10:09 2026] 127.0.0.1:64050 Accepted
+[2026-12-05 19:10:09] [ERROR] [PHP ERR] [Sat Dec  5 19:10:09 2026] 127.0.0.1:64050 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:10:09] [ERROR] [PHP ERR] [Sat Dec  5 19:10:09 2026] 127.0.0.1:64050 Closing
+[2026-12-05 19:10:24] [ERROR] [PHP ERR] [Sat Dec  5 19:10:24 2026] 127.0.0.1:64052 Accepted
+[2026-12-05 19:10:24] [ERROR] [PHP ERR] [Sat Dec  5 19:10:24 2026] 127.0.0.1:64052 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:10:24] [ERROR] [PHP ERR] [Sat Dec  5 19:10:24 2026] 127.0.0.1:64052 Closing
+[2026-12-05 19:10:39] [ERROR] [PHP ERR] [Sat Dec  5 19:10:39 2026] 127.0.0.1:64053 Accepted
+[2026-12-05 19:10:39] [ERROR] [PHP ERR] [Sat Dec  5 19:10:39 2026] 127.0.0.1:64053 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:10:39] [ERROR] [PHP ERR] [Sat Dec  5 19:10:39 2026] 127.0.0.1:64053 Closing
+[2026-12-05 19:10:54] [ERROR] [PHP ERR] [Sat Dec  5 19:10:54 2026] 127.0.0.1:64056 Accepted
+[2026-12-05 19:10:54] [ERROR] [PHP ERR] [Sat Dec  5 19:10:54 2026] 127.0.0.1:64056 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:10:54] [ERROR] [PHP ERR] [Sat Dec  5 19:10:54 2026] 127.0.0.1:64056 Closing
+[2026-12-05 19:11:09] [ERROR] [PHP ERR] [Sat Dec  5 19:11:09 2026] 127.0.0.1:64057 Accepted
+[2026-12-05 19:11:09] [ERROR] [PHP ERR] [Sat Dec  5 19:11:09 2026] 127.0.0.1:64057 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:11:09] [ERROR] [PHP ERR] [Sat Dec  5 19:11:09 2026] 127.0.0.1:64057 Closing
+[2026-12-05 19:11:24] [ERROR] [PHP ERR] [Sat Dec  5 19:11:24 2026] 127.0.0.1:64060 Accepted
+[2026-12-05 19:11:24] [ERROR] [PHP ERR] [Sat Dec  5 19:11:24 2026] 127.0.0.1:64060 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:11:24] [ERROR] [PHP ERR] [Sat Dec  5 19:11:24 2026] 127.0.0.1:64060 Closing
+[2026-12-05 19:11:39] [ERROR] [PHP ERR] [Sat Dec  5 19:11:39 2026] 127.0.0.1:64061 Accepted
+[2026-12-05 19:11:39] [ERROR] [PHP ERR] [Sat Dec  5 19:11:39 2026] 127.0.0.1:64061 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:11:39] [ERROR] [PHP ERR] [Sat Dec  5 19:11:39 2026] 127.0.0.1:64061 Closing
+[2026-12-05 19:11:54] [ERROR] [PHP ERR] [Sat Dec  5 19:11:54 2026] 127.0.0.1:64064 Accepted
+[2026-12-05 19:11:54] [ERROR] [PHP ERR] [Sat Dec  5 19:11:54 2026] 127.0.0.1:64064 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:11:54] [ERROR] [PHP ERR] [Sat Dec  5 19:11:54 2026] 127.0.0.1:64064 Closing
+[2026-12-05 19:12:09] [ERROR] [PHP ERR] [Sat Dec  5 19:12:09 2026] 127.0.0.1:64093 Accepted
+[2026-12-05 19:12:09] [ERROR] [PHP ERR] [Sat Dec  5 19:12:09 2026] 127.0.0.1:64093 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:12:09] [ERROR] [PHP ERR] [Sat Dec  5 19:12:09 2026] 127.0.0.1:64093 Closing
+[2026-12-05 19:12:24] [ERROR] [PHP ERR] [Sat Dec  5 19:12:24 2026] 127.0.0.1:64096 Accepted
+[2026-12-05 19:12:24] [ERROR] [PHP ERR] [Sat Dec  5 19:12:24 2026] 127.0.0.1:64096 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:12:24] [ERROR] [PHP ERR] [Sat Dec  5 19:12:24 2026] 127.0.0.1:64096 Closing
+[2026-12-05 19:12:39] [ERROR] [PHP ERR] [Sat Dec  5 19:12:39 2026] 127.0.0.1:64100 Accepted
+[2026-12-05 19:12:39] [ERROR] [PHP ERR] [Sat Dec  5 19:12:39 2026] 127.0.0.1:64100 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:12:39] [ERROR] [PHP ERR] [Sat Dec  5 19:12:39 2026] 127.0.0.1:64100 Closing
+[2026-12-05 19:12:54] [ERROR] [PHP ERR] [Sat Dec  5 19:12:54 2026] 127.0.0.1:64105 Accepted
+[2026-12-05 19:12:54] [ERROR] [PHP ERR] [Sat Dec  5 19:12:54 2026] 127.0.0.1:64105 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:12:54] [ERROR] [PHP ERR] [Sat Dec  5 19:12:54 2026] 127.0.0.1:64105 Closing
+[2026-12-05 19:13:00] [INFO] Budzik: przywrócono okno Livello.
+[2026-12-05 19:13:09] [ERROR] [PHP ERR] [Sat Dec  5 19:13:09 2026] 127.0.0.1:64109 Accepted
+[2026-12-05 19:13:09] [ERROR] [PHP ERR] [Sat Dec  5 19:13:09 2026] 127.0.0.1:64109 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:13:09] [ERROR] [PHP ERR] [Sat Dec  5 19:13:09 2026] 127.0.0.1:64109 Closing
+[2026-12-05 19:13:24] [ERROR] [PHP ERR] [Sat Dec  5 19:13:24 2026] 127.0.0.1:64110 Accepted
+[2026-12-05 19:13:24] [ERROR] [PHP ERR] [Sat Dec  5 19:13:24 2026] 127.0.0.1:64110 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:13:24] [ERROR] [PHP ERR] [Sat Dec  5 19:13:24 2026] 127.0.0.1:64110 Closing
+[2026-12-05 19:13:38] [INFO] Livello tick: timer
+[2026-12-05 19:13:38] [ERROR] [PHP ERR] [Sat Dec  5 19:13:38 2026] 127.0.0.1:64113 Accepted
+[2026-12-05 19:13:38] [ERROR] [PHP ERR] [Sat Dec  5 19:13:38 2026] 127.0.0.1:64113 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 19:13:38] [ERROR] [PHP ERR] [Sat Dec  5 19:13:38 2026] 127.0.0.1:64113 Closing
+[2026-12-05 19:13:38] [ERROR] [PHP ERR] [Sat Dec  5 19:13:38 2026] 127.0.0.1:64114 Accepted
+[2026-12-05 19:13:38] [ERROR] [PHP ERR] [Sat Dec  5 19:13:38 2026] 127.0.0.1:64114 [200]: GET /api/data/fast-backup.php
+[2026-12-05 19:13:38] [ERROR] [PHP ERR] [Sat Dec  5 19:13:38 2026] 127.0.0.1:64114 Closing
+[2026-12-05 19:13:39] [ERROR] [PHP ERR] [Sat Dec  5 19:13:39 2026] 127.0.0.1:64117 Accepted
+[2026-12-05 19:13:39] [ERROR] [PHP ERR] [Sat Dec  5 19:13:39 2026] 127.0.0.1:64117 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:13:39] [ERROR] [PHP ERR] [Sat Dec  5 19:13:39 2026] 127.0.0.1:64117 Closing
+[2026-12-05 19:13:54] [ERROR] [PHP ERR] [Sat Dec  5 19:13:54 2026] 127.0.0.1:64130 Accepted
+[2026-12-05 19:13:54] [ERROR] [PHP ERR] [Sat Dec  5 19:13:54 2026] 127.0.0.1:64130 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:13:54] [ERROR] [PHP ERR] [Sat Dec  5 19:13:54 2026] 127.0.0.1:64130 Closing
+[2026-12-05 19:14:09] [ERROR] [PHP ERR] [Sat Dec  5 19:14:09 2026] 127.0.0.1:64139 Accepted
+[2026-12-05 19:14:09] [ERROR] [PHP ERR] [Sat Dec  5 19:14:09 2026] 127.0.0.1:64139 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:14:09] [ERROR] [PHP ERR] [Sat Dec  5 19:14:09 2026] 127.0.0.1:64139 Closing
+[2026-12-05 19:14:24] [ERROR] [PHP ERR] [Sat Dec  5 19:14:24 2026] 127.0.0.1:64148 Accepted
+[2026-12-05 19:14:24] [ERROR] [PHP ERR] [Sat Dec  5 19:14:24 2026] 127.0.0.1:64148 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:14:24] [ERROR] [PHP ERR] [Sat Dec  5 19:14:24 2026] 127.0.0.1:64148 Closing
+[2026-12-05 19:14:39] [ERROR] [PHP ERR] [Sat Dec  5 19:14:39 2026] 127.0.0.1:64153 Accepted
+[2026-12-05 19:14:39] [ERROR] [PHP ERR] [Sat Dec  5 19:14:39 2026] 127.0.0.1:64153 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:14:39] [ERROR] [PHP ERR] [Sat Dec  5 19:14:39 2026] 127.0.0.1:64153 Closing
+[2026-12-05 19:14:54] [ERROR] [PHP ERR] [Sat Dec  5 19:14:54 2026] 127.0.0.1:64163 Accepted
+[2026-12-05 19:14:54] [ERROR] [PHP ERR] [Sat Dec  5 19:14:54 2026] 127.0.0.1:64163 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:14:54] [ERROR] [PHP ERR] [Sat Dec  5 19:14:54 2026] 127.0.0.1:64163 Closing
+[2026-12-05 19:15:09] [ERROR] [PHP ERR] [Sat Dec  5 19:15:09 2026] 127.0.0.1:64172 Accepted
+[2026-12-05 19:15:09] [ERROR] [PHP ERR] [Sat Dec  5 19:15:09 2026] 127.0.0.1:64172 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:15:09] [ERROR] [PHP ERR] [Sat Dec  5 19:15:09 2026] 127.0.0.1:64172 Closing
+[2026-12-05 19:15:24] [ERROR] [PHP ERR] [Sat Dec  5 19:15:24 2026] 127.0.0.1:64176 Accepted
+[2026-12-05 19:15:24] [ERROR] [PHP ERR] [Sat Dec  5 19:15:24 2026] 127.0.0.1:64176 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:15:24] [ERROR] [PHP ERR] [Sat Dec  5 19:15:24 2026] 127.0.0.1:64176 Closing
+[2026-12-05 19:15:39] [ERROR] [PHP ERR] [Sat Dec  5 19:15:39 2026] 127.0.0.1:64192 Accepted
+[2026-12-05 19:15:39] [ERROR] [PHP ERR] [Sat Dec  5 19:15:39 2026] 127.0.0.1:64192 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:15:39] [ERROR] [PHP ERR] [Sat Dec  5 19:15:39 2026] 127.0.0.1:64192 Closing
+[2026-12-05 19:15:54] [ERROR] [PHP ERR] [Sat Dec  5 19:15:54 2026] 127.0.0.1:64202 Accepted
+[2026-12-05 19:15:54] [ERROR] [PHP ERR] [Sat Dec  5 19:15:54 2026] 127.0.0.1:64202 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:15:54] [ERROR] [PHP ERR] [Sat Dec  5 19:15:54 2026] 127.0.0.1:64202 Closing
+[2026-12-05 19:16:09] [ERROR] [PHP ERR] [Sat Dec  5 19:16:09 2026] 127.0.0.1:64213 Accepted
+[2026-12-05 19:16:09] [ERROR] [PHP ERR] [Sat Dec  5 19:16:09 2026] 127.0.0.1:64213 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:16:09] [ERROR] [PHP ERR] [Sat Dec  5 19:16:09 2026] 127.0.0.1:64213 Closing
+[2026-12-05 19:16:24] [ERROR] [PHP ERR] [Sat Dec  5 19:16:24 2026] 127.0.0.1:64216 Accepted
+[2026-12-05 19:16:24] [ERROR] [PHP ERR] [Sat Dec  5 19:16:24 2026] 127.0.0.1:64216 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:16:24] [ERROR] [PHP ERR] [Sat Dec  5 19:16:24 2026] 127.0.0.1:64216 Closing
+[2026-12-05 19:16:39] [ERROR] [PHP ERR] [Sat Dec  5 19:16:39 2026] 127.0.0.1:64219 Accepted
+[2026-12-05 19:16:39] [ERROR] [PHP ERR] [Sat Dec  5 19:16:39 2026] 127.0.0.1:64219 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:16:39] [ERROR] [PHP ERR] [Sat Dec  5 19:16:39 2026] 127.0.0.1:64219 Closing
+[2026-12-05 19:16:54] [ERROR] [PHP ERR] [Sat Dec  5 19:16:54 2026] 127.0.0.1:64222 Accepted
+[2026-12-05 19:16:54] [ERROR] [PHP ERR] [Sat Dec  5 19:16:54 2026] 127.0.0.1:64222 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:16:54] [ERROR] [PHP ERR] [Sat Dec  5 19:16:54 2026] 127.0.0.1:64222 Closing
+[2026-12-05 19:17:09] [ERROR] [PHP ERR] [Sat Dec  5 19:17:09 2026] 127.0.0.1:64226 Accepted
+[2026-12-05 19:17:09] [ERROR] [PHP ERR] [Sat Dec  5 19:17:09 2026] 127.0.0.1:64226 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:17:09] [ERROR] [PHP ERR] [Sat Dec  5 19:17:09 2026] 127.0.0.1:64226 Closing
+[2026-12-05 19:17:24] [ERROR] [PHP ERR] [Sat Dec  5 19:17:24 2026] 127.0.0.1:64230 Accepted
+[2026-12-05 19:17:24] [ERROR] [PHP ERR] [Sat Dec  5 19:17:24 2026] 127.0.0.1:64230 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:17:24] [ERROR] [PHP ERR] [Sat Dec  5 19:17:24 2026] 127.0.0.1:64230 Closing
+[2026-12-05 19:17:39] [ERROR] [PHP ERR] [Sat Dec  5 19:17:39 2026] 127.0.0.1:64272 Accepted
+[2026-12-05 19:17:39] [ERROR] [PHP ERR] [Sat Dec  5 19:17:39 2026] 127.0.0.1:64272 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:17:39] [ERROR] [PHP ERR] [Sat Dec  5 19:17:39 2026] 127.0.0.1:64272 Closing
+[2026-12-05 19:17:54] [ERROR] [PHP ERR] [Sat Dec  5 19:17:54 2026] 127.0.0.1:64331 Accepted
+[2026-12-05 19:17:54] [ERROR] [PHP ERR] [Sat Dec  5 19:17:54 2026] 127.0.0.1:64331 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:17:54] [ERROR] [PHP ERR] [Sat Dec  5 19:17:54 2026] 127.0.0.1:64331 Closing
+[2026-12-05 19:18:09] [ERROR] [PHP ERR] [Sat Dec  5 19:18:09 2026] 127.0.0.1:64333 Accepted
+[2026-12-05 19:18:09] [ERROR] [PHP ERR] [Sat Dec  5 19:18:09 2026] 127.0.0.1:64333 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:18:09] [ERROR] [PHP ERR] [Sat Dec  5 19:18:09 2026] 127.0.0.1:64333 Closing
+[2026-12-05 19:18:24] [ERROR] [PHP ERR] [Sat Dec  5 19:18:24 2026] 127.0.0.1:64344 Accepted
+[2026-12-05 19:18:24] [ERROR] [PHP ERR] [Sat Dec  5 19:18:24 2026] 127.0.0.1:64344 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:18:24] [ERROR] [PHP ERR] [Sat Dec  5 19:18:24 2026] 127.0.0.1:64344 Closing
+[2026-12-05 19:18:38] [INFO] Livello tick: timer
+[2026-12-05 19:18:38] [ERROR] [PHP ERR] [Sat Dec  5 19:18:38 2026] 127.0.0.1:64346 Accepted
+[2026-12-05 19:18:38] [ERROR] [PHP ERR] [Sat Dec  5 19:18:38 2026] 127.0.0.1:64346 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 19:18:38] [ERROR] [PHP ERR] [Sat Dec  5 19:18:38 2026] 127.0.0.1:64346 Closing
+[2026-12-05 19:18:38] [ERROR] [PHP ERR] [Sat Dec  5 19:18:38 2026] 127.0.0.1:64347 Accepted
+[2026-12-05 19:18:38] [ERROR] [PHP ERR] [Sat Dec  5 19:18:38 2026] 127.0.0.1:64347 [200]: GET /api/data/fast-backup.php
+[2026-12-05 19:18:38] [ERROR] [PHP ERR] [Sat Dec  5 19:18:38 2026] 127.0.0.1:64347 Closing
+[2026-12-05 19:18:39] [ERROR] [PHP ERR] [Sat Dec  5 19:18:39 2026] 127.0.0.1:64348 Accepted
+[2026-12-05 19:18:39] [ERROR] [PHP ERR] [Sat Dec  5 19:18:39 2026] 127.0.0.1:64348 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:18:39] [ERROR] [PHP ERR] [Sat Dec  5 19:18:39 2026] 127.0.0.1:64348 Closing
+[2026-12-05 19:18:54] [ERROR] [PHP ERR] [Sat Dec  5 19:18:54 2026] 127.0.0.1:64364 Accepted
+[2026-12-05 19:18:54] [ERROR] [PHP ERR] [Sat Dec  5 19:18:54 2026] 127.0.0.1:64364 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:18:54] [ERROR] [PHP ERR] [Sat Dec  5 19:18:54 2026] 127.0.0.1:64364 Closing
+[2026-12-05 19:19:09] [ERROR] [PHP ERR] [Sat Dec  5 19:19:09 2026] 127.0.0.1:64384 Accepted
+[2026-12-05 19:19:09] [ERROR] [PHP ERR] [Sat Dec  5 19:19:09 2026] 127.0.0.1:64384 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:19:09] [ERROR] [PHP ERR] [Sat Dec  5 19:19:09 2026] 127.0.0.1:64384 Closing
+[2026-12-05 19:19:24] [ERROR] [PHP ERR] [Sat Dec  5 19:19:24 2026] 127.0.0.1:64388 Accepted
+[2026-12-05 19:19:24] [ERROR] [PHP ERR] [Sat Dec  5 19:19:24 2026] 127.0.0.1:64388 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:19:24] [ERROR] [PHP ERR] [Sat Dec  5 19:19:24 2026] 127.0.0.1:64388 Closing
+[2026-12-05 19:19:39] [ERROR] [PHP ERR] [Sat Dec  5 19:19:39 2026] 127.0.0.1:64390 Accepted
+[2026-12-05 19:19:39] [ERROR] [PHP ERR] [Sat Dec  5 19:19:39 2026] 127.0.0.1:64390 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:19:39] [ERROR] [PHP ERR] [Sat Dec  5 19:19:39 2026] 127.0.0.1:64390 Closing
+[2026-12-05 19:19:54] [ERROR] [PHP ERR] [Sat Dec  5 19:19:54 2026] 127.0.0.1:64394 Accepted
+[2026-12-05 19:19:54] [ERROR] [PHP ERR] [Sat Dec  5 19:19:54 2026] 127.0.0.1:64394 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:19:54] [ERROR] [PHP ERR] [Sat Dec  5 19:19:54 2026] 127.0.0.1:64394 Closing
+[2026-12-05 19:20:09] [ERROR] [PHP ERR] [Sat Dec  5 19:20:09 2026] 127.0.0.1:64395 Accepted
+[2026-12-05 19:20:09] [ERROR] [PHP ERR] [Sat Dec  5 19:20:09 2026] 127.0.0.1:64395 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:20:09] [ERROR] [PHP ERR] [Sat Dec  5 19:20:09 2026] 127.0.0.1:64395 Closing
+[2026-12-05 19:20:24] [ERROR] [PHP ERR] [Sat Dec  5 19:20:24 2026] 127.0.0.1:64396 Accepted
+[2026-12-05 19:20:24] [ERROR] [PHP ERR] [Sat Dec  5 19:20:24 2026] 127.0.0.1:64396 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:20:24] [ERROR] [PHP ERR] [Sat Dec  5 19:20:24 2026] 127.0.0.1:64396 Closing
+[2026-12-05 19:20:39] [ERROR] [PHP ERR] [Sat Dec  5 19:20:39 2026] 127.0.0.1:64402 Accepted
+[2026-12-05 19:20:39] [ERROR] [PHP ERR] [Sat Dec  5 19:20:39 2026] 127.0.0.1:64402 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:20:39] [ERROR] [PHP ERR] [Sat Dec  5 19:20:39 2026] 127.0.0.1:64402 Closing
+[2026-12-05 19:20:54] [ERROR] [PHP ERR] [Sat Dec  5 19:20:54 2026] 127.0.0.1:64405 Accepted
+[2026-12-05 19:20:54] [ERROR] [PHP ERR] [Sat Dec  5 19:20:54 2026] 127.0.0.1:64405 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:20:54] [ERROR] [PHP ERR] [Sat Dec  5 19:20:54 2026] 127.0.0.1:64405 Closing
+[2026-12-05 19:21:09] [ERROR] [PHP ERR] [Sat Dec  5 19:21:09 2026] 127.0.0.1:64407 Accepted
+[2026-12-05 19:21:09] [ERROR] [PHP ERR] [Sat Dec  5 19:21:09 2026] 127.0.0.1:64407 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:21:09] [ERROR] [PHP ERR] [Sat Dec  5 19:21:09 2026] 127.0.0.1:64407 Closing
+[2026-12-05 19:21:24] [ERROR] [PHP ERR] [Sat Dec  5 19:21:24 2026] 127.0.0.1:64408 Accepted
+[2026-12-05 19:21:24] [ERROR] [PHP ERR] [Sat Dec  5 19:21:24 2026] 127.0.0.1:64408 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:21:24] [ERROR] [PHP ERR] [Sat Dec  5 19:21:24 2026] 127.0.0.1:64408 Closing
+[2026-12-05 19:21:39] [ERROR] [PHP ERR] [Sat Dec  5 19:21:39 2026] 127.0.0.1:64450 Accepted
+[2026-12-05 19:21:39] [ERROR] [PHP ERR] [Sat Dec  5 19:21:39 2026] 127.0.0.1:64450 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:21:39] [ERROR] [PHP ERR] [Sat Dec  5 19:21:39 2026] 127.0.0.1:64450 Closing
+[2026-12-05 19:21:54] [ERROR] [PHP ERR] [Sat Dec  5 19:21:54 2026] 127.0.0.1:64482 Accepted
+[2026-12-05 19:21:54] [ERROR] [PHP ERR] [Sat Dec  5 19:21:54 2026] 127.0.0.1:64482 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:21:54] [ERROR] [PHP ERR] [Sat Dec  5 19:21:54 2026] 127.0.0.1:64482 Closing
+[2026-12-05 19:22:09] [ERROR] [PHP ERR] [Sat Dec  5 19:22:09 2026] 127.0.0.1:64487 Accepted
+[2026-12-05 19:22:09] [ERROR] [PHP ERR] [Sat Dec  5 19:22:09 2026] 127.0.0.1:64487 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:22:09] [ERROR] [PHP ERR] [Sat Dec  5 19:22:09 2026] 127.0.0.1:64487 Closing
+[2026-12-05 19:22:24] [ERROR] [PHP ERR] [Sat Dec  5 19:22:24 2026] 127.0.0.1:64490 Accepted
+[2026-12-05 19:22:24] [ERROR] [PHP ERR] [Sat Dec  5 19:22:24 2026] 127.0.0.1:64490 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:22:24] [ERROR] [PHP ERR] [Sat Dec  5 19:22:24 2026] 127.0.0.1:64490 Closing
+[2026-12-05 19:22:39] [ERROR] [PHP ERR] [Sat Dec  5 19:22:39 2026] 127.0.0.1:64495 Accepted
+[2026-12-05 19:22:39] [ERROR] [PHP ERR] [Sat Dec  5 19:22:39 2026] 127.0.0.1:64495 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:22:39] [ERROR] [PHP ERR] [Sat Dec  5 19:22:39 2026] 127.0.0.1:64495 Closing
+[2026-12-05 19:22:54] [ERROR] [PHP ERR] [Sat Dec  5 19:22:54 2026] 127.0.0.1:64500 Accepted
+[2026-12-05 19:22:54] [ERROR] [PHP ERR] [Sat Dec  5 19:22:54 2026] 127.0.0.1:64500 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:22:54] [ERROR] [PHP ERR] [Sat Dec  5 19:22:54 2026] 127.0.0.1:64500 Closing
+[2026-12-05 19:23:09] [ERROR] [PHP ERR] [Sat Dec  5 19:23:09 2026] 127.0.0.1:64501 Accepted
+[2026-12-05 19:23:09] [ERROR] [PHP ERR] [Sat Dec  5 19:23:09 2026] 127.0.0.1:64501 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:23:09] [ERROR] [PHP ERR] [Sat Dec  5 19:23:09 2026] 127.0.0.1:64501 Closing
+[2026-12-05 19:23:24] [ERROR] [PHP ERR] [Sat Dec  5 19:23:24 2026] 127.0.0.1:64503 Accepted
+[2026-12-05 19:23:24] [ERROR] [PHP ERR] [Sat Dec  5 19:23:24 2026] 127.0.0.1:64503 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:23:24] [ERROR] [PHP ERR] [Sat Dec  5 19:23:24 2026] 127.0.0.1:64503 Closing
+[2026-12-05 19:23:38] [INFO] Livello tick: timer
+[2026-12-05 19:23:38] [ERROR] [PHP ERR] [Sat Dec  5 19:23:38 2026] 127.0.0.1:64508 Accepted
+[2026-12-05 19:23:38] [ERROR] [PHP ERR] [Sat Dec  5 19:23:38 2026] 127.0.0.1:64508 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 19:23:38] [ERROR] [PHP ERR] [Sat Dec  5 19:23:38 2026] 127.0.0.1:64508 Closing
+[2026-12-05 19:23:38] [ERROR] [PHP ERR] [Sat Dec  5 19:23:38 2026] 127.0.0.1:64509 Accepted
+[2026-12-05 19:23:38] [ERROR] [PHP ERR] [Sat Dec  5 19:23:38 2026] 127.0.0.1:64509 [200]: GET /api/data/fast-backup.php
+[2026-12-05 19:23:38] [ERROR] [PHP ERR] [Sat Dec  5 19:23:38 2026] 127.0.0.1:64509 Closing
+[2026-12-05 19:23:39] [ERROR] [PHP ERR] [Sat Dec  5 19:23:39 2026] 127.0.0.1:64510 Accepted
+[2026-12-05 19:23:39] [ERROR] [PHP ERR] [Sat Dec  5 19:23:39 2026] 127.0.0.1:64510 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:23:39] [ERROR] [PHP ERR] [Sat Dec  5 19:23:39 2026] 127.0.0.1:64510 Closing
+[2026-12-05 19:23:54] [ERROR] [PHP ERR] [Sat Dec  5 19:23:54 2026] 127.0.0.1:64513 Accepted
+[2026-12-05 19:23:54] [ERROR] [PHP ERR] [Sat Dec  5 19:23:54 2026] 127.0.0.1:64513 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:23:54] [ERROR] [PHP ERR] [Sat Dec  5 19:23:54 2026] 127.0.0.1:64513 Closing
+[2026-12-05 19:24:09] [ERROR] [PHP ERR] [Sat Dec  5 19:24:09 2026] 127.0.0.1:64515 Accepted
+[2026-12-05 19:24:09] [ERROR] [PHP ERR] [Sat Dec  5 19:24:09 2026] 127.0.0.1:64515 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:24:09] [ERROR] [PHP ERR] [Sat Dec  5 19:24:09 2026] 127.0.0.1:64515 Closing
+[2026-12-05 19:24:24] [ERROR] [PHP ERR] [Sat Dec  5 19:24:24 2026] 127.0.0.1:64516 Accepted
+[2026-12-05 19:24:24] [ERROR] [PHP ERR] [Sat Dec  5 19:24:24 2026] 127.0.0.1:64516 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:24:24] [ERROR] [PHP ERR] [Sat Dec  5 19:24:24 2026] 127.0.0.1:64516 Closing
+[2026-12-05 19:24:39] [ERROR] [PHP ERR] [Sat Dec  5 19:24:39 2026] 127.0.0.1:64517 Accepted
+[2026-12-05 19:24:39] [ERROR] [PHP ERR] [Sat Dec  5 19:24:39 2026] 127.0.0.1:64517 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:24:39] [ERROR] [PHP ERR] [Sat Dec  5 19:24:39 2026] 127.0.0.1:64517 Closing
+[2026-12-05 19:24:54] [ERROR] [PHP ERR] [Sat Dec  5 19:24:54 2026] 127.0.0.1:64520 Accepted
+[2026-12-05 19:24:54] [ERROR] [PHP ERR] [Sat Dec  5 19:24:54 2026] 127.0.0.1:64520 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:24:54] [ERROR] [PHP ERR] [Sat Dec  5 19:24:54 2026] 127.0.0.1:64520 Closing
+[2026-12-05 19:25:09] [ERROR] [PHP ERR] [Sat Dec  5 19:25:09 2026] 127.0.0.1:64521 Accepted
+[2026-12-05 19:25:09] [ERROR] [PHP ERR] [Sat Dec  5 19:25:09 2026] 127.0.0.1:64521 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:25:09] [ERROR] [PHP ERR] [Sat Dec  5 19:25:09 2026] 127.0.0.1:64521 Closing
+[2026-12-05 19:25:24] [ERROR] [PHP ERR] [Sat Dec  5 19:25:24 2026] 127.0.0.1:64523 Accepted
+[2026-12-05 19:25:24] [ERROR] [PHP ERR] [Sat Dec  5 19:25:24 2026] 127.0.0.1:64523 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:25:24] [ERROR] [PHP ERR] [Sat Dec  5 19:25:24 2026] 127.0.0.1:64523 Closing
+[2026-12-05 19:25:39] [ERROR] [PHP ERR] [Sat Dec  5 19:25:39 2026] 127.0.0.1:64524 Accepted
+[2026-12-05 19:25:39] [ERROR] [PHP ERR] [Sat Dec  5 19:25:39 2026] 127.0.0.1:64524 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:25:39] [ERROR] [PHP ERR] [Sat Dec  5 19:25:39 2026] 127.0.0.1:64524 Closing
+[2026-12-05 19:25:54] [ERROR] [PHP ERR] [Sat Dec  5 19:25:54 2026] 127.0.0.1:64529 Accepted
+[2026-12-05 19:25:54] [ERROR] [PHP ERR] [Sat Dec  5 19:25:54 2026] 127.0.0.1:64529 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:25:54] [ERROR] [PHP ERR] [Sat Dec  5 19:25:54 2026] 127.0.0.1:64529 Closing
+[2026-12-05 19:26:09] [ERROR] [PHP ERR] [Sat Dec  5 19:26:09 2026] 127.0.0.1:64531 Accepted
+[2026-12-05 19:26:09] [ERROR] [PHP ERR] [Sat Dec  5 19:26:09 2026] 127.0.0.1:64531 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:26:09] [ERROR] [PHP ERR] [Sat Dec  5 19:26:09 2026] 127.0.0.1:64531 Closing
+[2026-12-05 19:26:24] [ERROR] [PHP ERR] [Sat Dec  5 19:26:24 2026] 127.0.0.1:64533 Accepted
+[2026-12-05 19:26:24] [ERROR] [PHP ERR] [Sat Dec  5 19:26:24 2026] 127.0.0.1:64533 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:26:24] [ERROR] [PHP ERR] [Sat Dec  5 19:26:24 2026] 127.0.0.1:64533 Closing
+[2026-12-05 19:26:39] [ERROR] [PHP ERR] [Sat Dec  5 19:26:39 2026] 127.0.0.1:64535 Accepted
+[2026-12-05 19:26:39] [ERROR] [PHP ERR] [Sat Dec  5 19:26:39 2026] 127.0.0.1:64535 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:26:39] [ERROR] [PHP ERR] [Sat Dec  5 19:26:39 2026] 127.0.0.1:64535 Closing
+[2026-12-05 19:26:54] [ERROR] [PHP ERR] [Sat Dec  5 19:26:54 2026] 127.0.0.1:64538 Accepted
+[2026-12-05 19:26:54] [ERROR] [PHP ERR] [Sat Dec  5 19:26:54 2026] 127.0.0.1:64538 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:26:54] [ERROR] [PHP ERR] [Sat Dec  5 19:26:54 2026] 127.0.0.1:64538 Closing
+[2026-12-05 19:27:09] [ERROR] [PHP ERR] [Sat Dec  5 19:27:09 2026] 127.0.0.1:64539 Accepted
+[2026-12-05 19:27:09] [ERROR] [PHP ERR] [Sat Dec  5 19:27:09 2026] 127.0.0.1:64539 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:27:09] [ERROR] [PHP ERR] [Sat Dec  5 19:27:09 2026] 127.0.0.1:64539 Closing
+[2026-12-05 19:27:24] [ERROR] [PHP ERR] [Sat Dec  5 19:27:24 2026] 127.0.0.1:64541 Accepted
+[2026-12-05 19:27:24] [ERROR] [PHP ERR] [Sat Dec  5 19:27:24 2026] 127.0.0.1:64541 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:27:24] [ERROR] [PHP ERR] [Sat Dec  5 19:27:24 2026] 127.0.0.1:64541 Closing
+[2026-12-05 19:27:39] [ERROR] [PHP ERR] [Sat Dec  5 19:27:39 2026] 127.0.0.1:64545 Accepted
+[2026-12-05 19:27:39] [ERROR] [PHP ERR] [Sat Dec  5 19:27:39 2026] 127.0.0.1:64545 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:27:39] [ERROR] [PHP ERR] [Sat Dec  5 19:27:39 2026] 127.0.0.1:64545 Closing
+[2026-12-05 19:27:54] [ERROR] [PHP ERR] [Sat Dec  5 19:27:54 2026] 127.0.0.1:64549 Accepted
+[2026-12-05 19:27:54] [ERROR] [PHP ERR] [Sat Dec  5 19:27:54 2026] 127.0.0.1:64549 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:27:54] [ERROR] [PHP ERR] [Sat Dec  5 19:27:54 2026] 127.0.0.1:64549 Closing
+[2026-12-05 19:28:09] [ERROR] [PHP ERR] [Sat Dec  5 19:28:09 2026] 127.0.0.1:64551 Accepted
+[2026-12-05 19:28:09] [ERROR] [PHP ERR] [Sat Dec  5 19:28:09 2026] 127.0.0.1:64551 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:28:09] [ERROR] [PHP ERR] [Sat Dec  5 19:28:09 2026] 127.0.0.1:64551 Closing
+[2026-12-05 19:28:24] [ERROR] [PHP ERR] [Sat Dec  5 19:28:24 2026] 127.0.0.1:64556 Accepted
+[2026-12-05 19:28:24] [ERROR] [PHP ERR] [Sat Dec  5 19:28:24 2026] 127.0.0.1:64556 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:28:24] [ERROR] [PHP ERR] [Sat Dec  5 19:28:24 2026] 127.0.0.1:64556 Closing
+[2026-12-05 19:28:38] [INFO] Livello tick: timer
+[2026-12-05 19:28:38] [ERROR] [PHP ERR] [Sat Dec  5 19:28:38 2026] 127.0.0.1:64567 Accepted
+[2026-12-05 19:28:38] [ERROR] [PHP ERR] [Sat Dec  5 19:28:38 2026] 127.0.0.1:64567 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 19:28:38] [ERROR] [PHP ERR] [Sat Dec  5 19:28:38 2026] 127.0.0.1:64567 Closing
+[2026-12-05 19:28:38] [ERROR] [PHP ERR] [Sat Dec  5 19:28:38 2026] 127.0.0.1:64568 Accepted
+[2026-12-05 19:28:38] [ERROR] [PHP ERR] [Sat Dec  5 19:28:38 2026] 127.0.0.1:64568 [200]: GET /api/data/fast-backup.php
+[2026-12-05 19:28:38] [ERROR] [PHP ERR] [Sat Dec  5 19:28:38 2026] 127.0.0.1:64568 Closing
+[2026-12-05 19:28:39] [ERROR] [PHP ERR] [Sat Dec  5 19:28:39 2026] 127.0.0.1:64569 Accepted
+[2026-12-05 19:28:39] [ERROR] [PHP ERR] [Sat Dec  5 19:28:39 2026] 127.0.0.1:64569 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:28:39] [ERROR] [PHP ERR] [Sat Dec  5 19:28:39 2026] 127.0.0.1:64569 Closing
+[2026-12-05 19:28:54] [ERROR] [PHP ERR] [Sat Dec  5 19:28:54 2026] 127.0.0.1:64572 Accepted
+[2026-12-05 19:28:54] [ERROR] [PHP ERR] [Sat Dec  5 19:28:54 2026] 127.0.0.1:64572 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:28:54] [ERROR] [PHP ERR] [Sat Dec  5 19:28:54 2026] 127.0.0.1:64572 Closing
+[2026-12-05 19:29:09] [ERROR] [PHP ERR] [Sat Dec  5 19:29:09 2026] 127.0.0.1:64577 Accepted
+[2026-12-05 19:29:09] [ERROR] [PHP ERR] [Sat Dec  5 19:29:09 2026] 127.0.0.1:64577 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:29:09] [ERROR] [PHP ERR] [Sat Dec  5 19:29:09 2026] 127.0.0.1:64577 Closing
+[2026-12-05 19:29:24] [ERROR] [PHP ERR] [Sat Dec  5 19:29:24 2026] 127.0.0.1:64578 Accepted
+[2026-12-05 19:29:24] [ERROR] [PHP ERR] [Sat Dec  5 19:29:24 2026] 127.0.0.1:64578 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:29:24] [ERROR] [PHP ERR] [Sat Dec  5 19:29:24 2026] 127.0.0.1:64578 Closing
+[2026-12-05 19:29:39] [ERROR] [PHP ERR] [Sat Dec  5 19:29:39 2026] 127.0.0.1:64579 Accepted
+[2026-12-05 19:29:39] [ERROR] [PHP ERR] [Sat Dec  5 19:29:39 2026] 127.0.0.1:64579 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:29:39] [ERROR] [PHP ERR] [Sat Dec  5 19:29:39 2026] 127.0.0.1:64579 Closing
+[2026-12-05 19:29:54] [ERROR] [PHP ERR] [Sat Dec  5 19:29:54 2026] 127.0.0.1:64583 Accepted
+[2026-12-05 19:29:54] [ERROR] [PHP ERR] [Sat Dec  5 19:29:54 2026] 127.0.0.1:64583 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:29:54] [ERROR] [PHP ERR] [Sat Dec  5 19:29:54 2026] 127.0.0.1:64583 Closing
+[2026-12-05 19:30:09] [ERROR] [PHP ERR] [Sat Dec  5 19:30:09 2026] 127.0.0.1:64584 Accepted
+[2026-12-05 19:30:09] [ERROR] [PHP ERR] [Sat Dec  5 19:30:09 2026] 127.0.0.1:64584 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:30:09] [ERROR] [PHP ERR] [Sat Dec  5 19:30:09 2026] 127.0.0.1:64584 Closing
+[2026-12-05 19:30:24] [ERROR] [PHP ERR] [Sat Dec  5 19:30:24 2026] 127.0.0.1:64585 Accepted
+[2026-12-05 19:30:24] [ERROR] [PHP ERR] [Sat Dec  5 19:30:24 2026] 127.0.0.1:64585 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:30:24] [ERROR] [PHP ERR] [Sat Dec  5 19:30:24 2026] 127.0.0.1:64585 Closing
+[2026-12-05 19:30:39] [ERROR] [PHP ERR] [Sat Dec  5 19:30:39 2026] 127.0.0.1:64586 Accepted
+[2026-12-05 19:30:39] [ERROR] [PHP ERR] [Sat Dec  5 19:30:39 2026] 127.0.0.1:64586 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:30:39] [ERROR] [PHP ERR] [Sat Dec  5 19:30:39 2026] 127.0.0.1:64586 Closing
+[2026-12-05 19:30:54] [ERROR] [PHP ERR] [Sat Dec  5 19:30:54 2026] 127.0.0.1:64589 Accepted
+[2026-12-05 19:30:54] [ERROR] [PHP ERR] [Sat Dec  5 19:30:54 2026] 127.0.0.1:64589 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:30:54] [ERROR] [PHP ERR] [Sat Dec  5 19:30:54 2026] 127.0.0.1:64589 Closing
+[2026-12-05 19:31:09] [ERROR] [PHP ERR] [Sat Dec  5 19:31:09 2026] 127.0.0.1:64593 Accepted
+[2026-12-05 19:31:09] [ERROR] [PHP ERR] [Sat Dec  5 19:31:09 2026] 127.0.0.1:64593 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:31:09] [ERROR] [PHP ERR] [Sat Dec  5 19:31:09 2026] 127.0.0.1:64593 Closing
+[2026-12-05 19:31:24] [ERROR] [PHP ERR] [Sat Dec  5 19:31:24 2026] 127.0.0.1:64594 Accepted
+[2026-12-05 19:31:24] [ERROR] [PHP ERR] [Sat Dec  5 19:31:24 2026] 127.0.0.1:64594 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:31:24] [ERROR] [PHP ERR] [Sat Dec  5 19:31:24 2026] 127.0.0.1:64594 Closing
+[2026-12-05 19:31:39] [ERROR] [PHP ERR] [Sat Dec  5 19:31:39 2026] 127.0.0.1:64599 Accepted
+[2026-12-05 19:31:39] [ERROR] [PHP ERR] [Sat Dec  5 19:31:39 2026] 127.0.0.1:64599 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:31:39] [ERROR] [PHP ERR] [Sat Dec  5 19:31:39 2026] 127.0.0.1:64599 Closing
+[2026-12-05 19:31:54] [ERROR] [PHP ERR] [Sat Dec  5 19:31:54 2026] 127.0.0.1:64605 Accepted
+[2026-12-05 19:31:54] [ERROR] [PHP ERR] [Sat Dec  5 19:31:54 2026] 127.0.0.1:64605 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:31:54] [ERROR] [PHP ERR] [Sat Dec  5 19:31:54 2026] 127.0.0.1:64605 Closing
+[2026-12-05 19:32:09] [ERROR] [PHP ERR] [Sat Dec  5 19:32:09 2026] 127.0.0.1:64608 Accepted
+[2026-12-05 19:32:09] [ERROR] [PHP ERR] [Sat Dec  5 19:32:09 2026] 127.0.0.1:64608 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:32:09] [ERROR] [PHP ERR] [Sat Dec  5 19:32:09 2026] 127.0.0.1:64608 Closing
+[2026-12-05 19:32:24] [ERROR] [PHP ERR] [Sat Dec  5 19:32:24 2026] 127.0.0.1:64611 Accepted
+[2026-12-05 19:32:24] [ERROR] [PHP ERR] [Sat Dec  5 19:32:24 2026] 127.0.0.1:64611 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:32:24] [ERROR] [PHP ERR] [Sat Dec  5 19:32:24 2026] 127.0.0.1:64611 Closing
+[2026-12-05 19:32:39] [ERROR] [PHP ERR] [Sat Dec  5 19:32:39 2026] 127.0.0.1:64615 Accepted
+[2026-12-05 19:32:39] [ERROR] [PHP ERR] [Sat Dec  5 19:32:39 2026] 127.0.0.1:64615 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:32:39] [ERROR] [PHP ERR] [Sat Dec  5 19:32:39 2026] 127.0.0.1:64615 Closing
+[2026-12-05 19:32:54] [ERROR] [PHP ERR] [Sat Dec  5 19:32:54 2026] 127.0.0.1:64618 Accepted
+[2026-12-05 19:32:54] [ERROR] [PHP ERR] [Sat Dec  5 19:32:54 2026] 127.0.0.1:64618 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:32:54] [ERROR] [PHP ERR] [Sat Dec  5 19:32:54 2026] 127.0.0.1:64618 Closing
+[2026-12-05 19:33:09] [ERROR] [PHP ERR] [Sat Dec  5 19:33:09 2026] 127.0.0.1:64620 Accepted
+[2026-12-05 19:33:09] [ERROR] [PHP ERR] [Sat Dec  5 19:33:09 2026] 127.0.0.1:64620 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:33:09] [ERROR] [PHP ERR] [Sat Dec  5 19:33:09 2026] 127.0.0.1:64620 Closing
+[2026-12-05 19:33:24] [ERROR] [PHP ERR] [Sat Dec  5 19:33:24 2026] 127.0.0.1:64621 Accepted
+[2026-12-05 19:33:24] [ERROR] [PHP ERR] [Sat Dec  5 19:33:24 2026] 127.0.0.1:64621 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:33:24] [ERROR] [PHP ERR] [Sat Dec  5 19:33:24 2026] 127.0.0.1:64621 Closing
+[2026-12-05 19:33:38] [INFO] Livello tick: timer
+[2026-12-05 19:33:38] [ERROR] [PHP ERR] [Sat Dec  5 19:33:38 2026] 127.0.0.1:64624 Accepted
+[2026-12-05 19:33:38] [ERROR] [PHP ERR] [Sat Dec  5 19:33:38 2026] 127.0.0.1:64624 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 19:33:38] [ERROR] [PHP ERR] [Sat Dec  5 19:33:38 2026] 127.0.0.1:64624 Closing
+[2026-12-05 19:33:38] [ERROR] [PHP ERR] [Sat Dec  5 19:33:38 2026] 127.0.0.1:64625 Accepted
+[2026-12-05 19:33:38] [ERROR] [PHP ERR] [Sat Dec  5 19:33:38 2026] 127.0.0.1:64625 [200]: GET /api/data/fast-backup.php
+[2026-12-05 19:33:38] [ERROR] [PHP ERR] [Sat Dec  5 19:33:38 2026] 127.0.0.1:64625 Closing
+[2026-12-05 19:33:39] [ERROR] [PHP ERR] [Sat Dec  5 19:33:39 2026] 127.0.0.1:64626 Accepted
+[2026-12-05 19:33:39] [ERROR] [PHP ERR] [Sat Dec  5 19:33:39 2026] 127.0.0.1:64626 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:33:39] [ERROR] [PHP ERR] [Sat Dec  5 19:33:39 2026] 127.0.0.1:64626 Closing
+[2026-12-05 19:33:54] [ERROR] [PHP ERR] [Sat Dec  5 19:33:54 2026] 127.0.0.1:64631 Accepted
+[2026-12-05 19:33:54] [ERROR] [PHP ERR] [Sat Dec  5 19:33:54 2026] 127.0.0.1:64631 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:33:54] [ERROR] [PHP ERR] [Sat Dec  5 19:33:54 2026] 127.0.0.1:64631 Closing
+[2026-12-05 19:34:09] [ERROR] [PHP ERR] [Sat Dec  5 19:34:09 2026] 127.0.0.1:64635 Accepted
+[2026-12-05 19:34:09] [ERROR] [PHP ERR] [Sat Dec  5 19:34:09 2026] 127.0.0.1:64635 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:34:09] [ERROR] [PHP ERR] [Sat Dec  5 19:34:09 2026] 127.0.0.1:64635 Closing
+[2026-12-05 19:34:24] [ERROR] [PHP ERR] [Sat Dec  5 19:34:24 2026] 127.0.0.1:64638 Accepted
+[2026-12-05 19:34:24] [ERROR] [PHP ERR] [Sat Dec  5 19:34:24 2026] 127.0.0.1:64638 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:34:24] [ERROR] [PHP ERR] [Sat Dec  5 19:34:24 2026] 127.0.0.1:64638 Closing
+[2026-12-05 19:34:39] [ERROR] [PHP ERR] [Sat Dec  5 19:34:39 2026] 127.0.0.1:64641 Accepted
+[2026-12-05 19:34:39] [ERROR] [PHP ERR] [Sat Dec  5 19:34:39 2026] 127.0.0.1:64641 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:34:39] [ERROR] [PHP ERR] [Sat Dec  5 19:34:39 2026] 127.0.0.1:64641 Closing
+[2026-12-05 19:34:54] [ERROR] [PHP ERR] [Sat Dec  5 19:34:54 2026] 127.0.0.1:64646 Accepted
+[2026-12-05 19:34:54] [ERROR] [PHP ERR] [Sat Dec  5 19:34:54 2026] 127.0.0.1:64646 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:34:54] [ERROR] [PHP ERR] [Sat Dec  5 19:34:54 2026] 127.0.0.1:64646 Closing
+[2026-12-05 19:35:09] [ERROR] [PHP ERR] [Sat Dec  5 19:35:09 2026] 127.0.0.1:64650 Accepted
+[2026-12-05 19:35:09] [ERROR] [PHP ERR] [Sat Dec  5 19:35:09 2026] 127.0.0.1:64650 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:35:09] [ERROR] [PHP ERR] [Sat Dec  5 19:35:09 2026] 127.0.0.1:64650 Closing
+[2026-12-05 19:35:24] [ERROR] [PHP ERR] [Sat Dec  5 19:35:24 2026] 127.0.0.1:64656 Accepted
+[2026-12-05 19:35:24] [ERROR] [PHP ERR] [Sat Dec  5 19:35:24 2026] 127.0.0.1:64656 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:35:24] [ERROR] [PHP ERR] [Sat Dec  5 19:35:24 2026] 127.0.0.1:64656 Closing
+[2026-12-05 19:35:39] [ERROR] [PHP ERR] [Sat Dec  5 19:35:39 2026] 127.0.0.1:64659 Accepted
+[2026-12-05 19:35:39] [ERROR] [PHP ERR] [Sat Dec  5 19:35:39 2026] 127.0.0.1:64659 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:35:39] [ERROR] [PHP ERR] [Sat Dec  5 19:35:39 2026] 127.0.0.1:64659 Closing
+[2026-12-05 19:35:54] [ERROR] [PHP ERR] [Sat Dec  5 19:35:54 2026] 127.0.0.1:64662 Accepted
+[2026-12-05 19:35:54] [ERROR] [PHP ERR] [Sat Dec  5 19:35:54 2026] 127.0.0.1:64662 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:35:54] [ERROR] [PHP ERR] [Sat Dec  5 19:35:54 2026] 127.0.0.1:64662 Closing
+[2026-12-05 19:36:09] [ERROR] [PHP ERR] [Sat Dec  5 19:36:09 2026] 127.0.0.1:64665 Accepted
+[2026-12-05 19:36:09] [ERROR] [PHP ERR] [Sat Dec  5 19:36:09 2026] 127.0.0.1:64665 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:36:09] [ERROR] [PHP ERR] [Sat Dec  5 19:36:09 2026] 127.0.0.1:64665 Closing
+[2026-12-05 19:36:24] [ERROR] [PHP ERR] [Sat Dec  5 19:36:24 2026] 127.0.0.1:64669 Accepted
+[2026-12-05 19:36:24] [ERROR] [PHP ERR] [Sat Dec  5 19:36:24 2026] 127.0.0.1:64669 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:36:24] [ERROR] [PHP ERR] [Sat Dec  5 19:36:24 2026] 127.0.0.1:64669 Closing
+[2026-12-05 19:36:39] [ERROR] [PHP ERR] [Sat Dec  5 19:36:39 2026] 127.0.0.1:64672 Accepted
+[2026-12-05 19:36:39] [ERROR] [PHP ERR] [Sat Dec  5 19:36:39 2026] 127.0.0.1:64672 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:36:39] [ERROR] [PHP ERR] [Sat Dec  5 19:36:39 2026] 127.0.0.1:64672 Closing
+[2026-12-05 19:36:54] [ERROR] [PHP ERR] [Sat Dec  5 19:36:54 2026] 127.0.0.1:64678 Accepted
+[2026-12-05 19:36:54] [ERROR] [PHP ERR] [Sat Dec  5 19:36:54 2026] 127.0.0.1:64678 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:36:54] [ERROR] [PHP ERR] [Sat Dec  5 19:36:54 2026] 127.0.0.1:64678 Closing
+[2026-12-05 19:37:09] [ERROR] [PHP ERR] [Sat Dec  5 19:37:09 2026] 127.0.0.1:64719 Accepted
+[2026-12-05 19:37:09] [ERROR] [PHP ERR] [Sat Dec  5 19:37:09 2026] 127.0.0.1:64719 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:37:09] [ERROR] [PHP ERR] [Sat Dec  5 19:37:09 2026] 127.0.0.1:64719 Closing
+[2026-12-05 19:37:24] [ERROR] [PHP ERR] [Sat Dec  5 19:37:24 2026] 127.0.0.1:64723 Accepted
+[2026-12-05 19:37:24] [ERROR] [PHP ERR] [Sat Dec  5 19:37:24 2026] 127.0.0.1:64723 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:37:24] [ERROR] [PHP ERR] [Sat Dec  5 19:37:24 2026] 127.0.0.1:64723 Closing
+[2026-12-05 19:37:39] [ERROR] [PHP ERR] [Sat Dec  5 19:37:39 2026] 127.0.0.1:64726 Accepted
+[2026-12-05 19:37:39] [ERROR] [PHP ERR] [Sat Dec  5 19:37:39 2026] 127.0.0.1:64726 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:37:39] [ERROR] [PHP ERR] [Sat Dec  5 19:37:39 2026] 127.0.0.1:64726 Closing
+[2026-12-05 19:37:54] [ERROR] [PHP ERR] [Sat Dec  5 19:37:54 2026] 127.0.0.1:64730 Accepted
+[2026-12-05 19:37:54] [ERROR] [PHP ERR] [Sat Dec  5 19:37:54 2026] 127.0.0.1:64730 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:37:54] [ERROR] [PHP ERR] [Sat Dec  5 19:37:54 2026] 127.0.0.1:64730 Closing
+[2026-12-05 19:38:09] [ERROR] [PHP ERR] [Sat Dec  5 19:38:09 2026] 127.0.0.1:64734 Accepted
+[2026-12-05 19:38:09] [ERROR] [PHP ERR] [Sat Dec  5 19:38:09 2026] 127.0.0.1:64734 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:38:09] [ERROR] [PHP ERR] [Sat Dec  5 19:38:09 2026] 127.0.0.1:64734 Closing
+[2026-12-05 19:38:24] [ERROR] [PHP ERR] [Sat Dec  5 19:38:24 2026] 127.0.0.1:64738 Accepted
+[2026-12-05 19:38:24] [ERROR] [PHP ERR] [Sat Dec  5 19:38:24 2026] 127.0.0.1:64738 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:38:24] [ERROR] [PHP ERR] [Sat Dec  5 19:38:24 2026] 127.0.0.1:64738 Closing
+[2026-12-05 19:38:38] [INFO] Livello tick: timer
+[2026-12-05 19:38:38] [ERROR] [PHP ERR] [Sat Dec  5 19:38:38 2026] 127.0.0.1:64739 Accepted
+[2026-12-05 19:38:38] [ERROR] [PHP ERR] [Sat Dec  5 19:38:38 2026] 127.0.0.1:64739 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 19:38:38] [ERROR] [PHP ERR] [Sat Dec  5 19:38:38 2026] 127.0.0.1:64739 Closing
+[2026-12-05 19:38:38] [ERROR] [PHP ERR] [Sat Dec  5 19:38:38 2026] 127.0.0.1:64740 Accepted
+[2026-12-05 19:38:38] [ERROR] [PHP ERR] [Sat Dec  5 19:38:38 2026] 127.0.0.1:64740 [200]: GET /api/data/fast-backup.php
+[2026-12-05 19:38:38] [ERROR] [PHP ERR] [Sat Dec  5 19:38:38 2026] 127.0.0.1:64740 Closing
+[2026-12-05 19:38:39] [ERROR] [PHP ERR] [Sat Dec  5 19:38:39 2026] 127.0.0.1:64743 Accepted
+[2026-12-05 19:38:39] [ERROR] [PHP ERR] [Sat Dec  5 19:38:39 2026] 127.0.0.1:64743 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:38:39] [ERROR] [PHP ERR] [Sat Dec  5 19:38:39 2026] 127.0.0.1:64743 Closing
+[2026-12-05 19:38:54] [ERROR] [PHP ERR] [Sat Dec  5 19:38:54 2026] 127.0.0.1:64746 Accepted
+[2026-12-05 19:38:54] [ERROR] [PHP ERR] [Sat Dec  5 19:38:54 2026] 127.0.0.1:64746 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:38:54] [ERROR] [PHP ERR] [Sat Dec  5 19:38:54 2026] 127.0.0.1:64746 Closing
+[2026-12-05 19:39:09] [ERROR] [PHP ERR] [Sat Dec  5 19:39:09 2026] 127.0.0.1:64750 Accepted
+[2026-12-05 19:39:09] [ERROR] [PHP ERR] [Sat Dec  5 19:39:09 2026] 127.0.0.1:64750 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:39:09] [ERROR] [PHP ERR] [Sat Dec  5 19:39:09 2026] 127.0.0.1:64750 Closing
+[2026-12-05 19:39:24] [ERROR] [PHP ERR] [Sat Dec  5 19:39:24 2026] 127.0.0.1:64751 Accepted
+[2026-12-05 19:39:24] [ERROR] [PHP ERR] [Sat Dec  5 19:39:24 2026] 127.0.0.1:64751 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:39:24] [ERROR] [PHP ERR] [Sat Dec  5 19:39:24 2026] 127.0.0.1:64751 Closing
+[2026-12-05 19:39:39] [ERROR] [PHP ERR] [Sat Dec  5 19:39:39 2026] 127.0.0.1:64752 Accepted
+[2026-12-05 19:39:39] [ERROR] [PHP ERR] [Sat Dec  5 19:39:39 2026] 127.0.0.1:64752 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:39:39] [ERROR] [PHP ERR] [Sat Dec  5 19:39:39 2026] 127.0.0.1:64752 Closing
+[2026-12-05 19:39:54] [ERROR] [PHP ERR] [Sat Dec  5 19:39:54 2026] 127.0.0.1:64756 Accepted
+[2026-12-05 19:39:54] [ERROR] [PHP ERR] [Sat Dec  5 19:39:54 2026] 127.0.0.1:64756 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:39:54] [ERROR] [PHP ERR] [Sat Dec  5 19:39:54 2026] 127.0.0.1:64756 Closing
+[2026-12-05 19:40:09] [ERROR] [PHP ERR] [Sat Dec  5 19:40:09 2026] 127.0.0.1:64757 Accepted
+[2026-12-05 19:40:09] [ERROR] [PHP ERR] [Sat Dec  5 19:40:09 2026] 127.0.0.1:64757 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:40:09] [ERROR] [PHP ERR] [Sat Dec  5 19:40:09 2026] 127.0.0.1:64757 Closing
+[2026-12-05 19:40:24] [ERROR] [PHP ERR] [Sat Dec  5 19:40:24 2026] 127.0.0.1:64769 Accepted
+[2026-12-05 19:40:24] [ERROR] [PHP ERR] [Sat Dec  5 19:40:24 2026] 127.0.0.1:64769 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:40:24] [ERROR] [PHP ERR] [Sat Dec  5 19:40:24 2026] 127.0.0.1:64769 Closing
+[2026-12-05 19:40:39] [ERROR] [PHP ERR] [Sat Dec  5 19:40:39 2026] 127.0.0.1:64776 Accepted
+[2026-12-05 19:40:39] [ERROR] [PHP ERR] [Sat Dec  5 19:40:39 2026] 127.0.0.1:64776 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:40:39] [ERROR] [PHP ERR] [Sat Dec  5 19:40:39 2026] 127.0.0.1:64776 Closing
+[2026-12-05 19:40:54] [ERROR] [PHP ERR] [Sat Dec  5 19:40:54 2026] 127.0.0.1:64779 Accepted
+[2026-12-05 19:40:54] [ERROR] [PHP ERR] [Sat Dec  5 19:40:54 2026] 127.0.0.1:64779 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:40:54] [ERROR] [PHP ERR] [Sat Dec  5 19:40:54 2026] 127.0.0.1:64779 Closing
+[2026-12-05 19:41:09] [ERROR] [PHP ERR] [Sat Dec  5 19:41:09 2026] 127.0.0.1:64780 Accepted
+[2026-12-05 19:41:09] [ERROR] [PHP ERR] [Sat Dec  5 19:41:09 2026] 127.0.0.1:64780 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:41:09] [ERROR] [PHP ERR] [Sat Dec  5 19:41:09 2026] 127.0.0.1:64780 Closing
+[2026-12-05 19:41:24] [ERROR] [PHP ERR] [Sat Dec  5 19:41:24 2026] 127.0.0.1:64785 Accepted
+[2026-12-05 19:41:24] [ERROR] [PHP ERR] [Sat Dec  5 19:41:24 2026] 127.0.0.1:64785 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:41:24] [ERROR] [PHP ERR] [Sat Dec  5 19:41:24 2026] 127.0.0.1:64785 Closing
+[2026-12-05 19:41:39] [ERROR] [PHP ERR] [Sat Dec  5 19:41:39 2026] 127.0.0.1:64831 Accepted
+[2026-12-05 19:41:39] [ERROR] [PHP ERR] [Sat Dec  5 19:41:39 2026] 127.0.0.1:64831 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:41:39] [ERROR] [PHP ERR] [Sat Dec  5 19:41:39 2026] 127.0.0.1:64831 Closing
+[2026-12-05 19:41:54] [ERROR] [PHP ERR] [Sat Dec  5 19:41:54 2026] 127.0.0.1:64834 Accepted
+[2026-12-05 19:41:54] [ERROR] [PHP ERR] [Sat Dec  5 19:41:54 2026] 127.0.0.1:64834 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:41:54] [ERROR] [PHP ERR] [Sat Dec  5 19:41:54 2026] 127.0.0.1:64834 Closing
+[2026-12-05 19:42:09] [ERROR] [PHP ERR] [Sat Dec  5 19:42:09 2026] 127.0.0.1:64836 Accepted
+[2026-12-05 19:42:09] [ERROR] [PHP ERR] [Sat Dec  5 19:42:09 2026] 127.0.0.1:64836 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:42:09] [ERROR] [PHP ERR] [Sat Dec  5 19:42:09 2026] 127.0.0.1:64836 Closing
+[2026-12-05 19:42:24] [ERROR] [PHP ERR] [Sat Dec  5 19:42:24 2026] 127.0.0.1:64842 Accepted
+[2026-12-05 19:42:24] [ERROR] [PHP ERR] [Sat Dec  5 19:42:24 2026] 127.0.0.1:64842 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:42:24] [ERROR] [PHP ERR] [Sat Dec  5 19:42:24 2026] 127.0.0.1:64842 Closing
+[2026-12-05 19:42:39] [ERROR] [PHP ERR] [Sat Dec  5 19:42:39 2026] 127.0.0.1:64848 Accepted
+[2026-12-05 19:42:39] [ERROR] [PHP ERR] [Sat Dec  5 19:42:39 2026] 127.0.0.1:64848 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:42:39] [ERROR] [PHP ERR] [Sat Dec  5 19:42:39 2026] 127.0.0.1:64848 Closing
+[2026-12-05 19:42:54] [ERROR] [PHP ERR] [Sat Dec  5 19:42:54 2026] 127.0.0.1:64852 Accepted
+[2026-12-05 19:42:54] [ERROR] [PHP ERR] [Sat Dec  5 19:42:54 2026] 127.0.0.1:64852 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:42:54] [ERROR] [PHP ERR] [Sat Dec  5 19:42:54 2026] 127.0.0.1:64852 Closing
+[2026-12-05 19:43:09] [ERROR] [PHP ERR] [Sat Dec  5 19:43:09 2026] 127.0.0.1:64855 Accepted
+[2026-12-05 19:43:09] [ERROR] [PHP ERR] [Sat Dec  5 19:43:09 2026] 127.0.0.1:64855 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:43:09] [ERROR] [PHP ERR] [Sat Dec  5 19:43:09 2026] 127.0.0.1:64855 Closing
+[2026-12-05 19:43:24] [ERROR] [PHP ERR] [Sat Dec  5 19:43:24 2026] 127.0.0.1:64858 Accepted
+[2026-12-05 19:43:24] [ERROR] [PHP ERR] [Sat Dec  5 19:43:24 2026] 127.0.0.1:64858 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:43:24] [ERROR] [PHP ERR] [Sat Dec  5 19:43:24 2026] 127.0.0.1:64858 Closing
+[2026-12-05 19:43:38] [INFO] Livello tick: timer
+[2026-12-05 19:43:38] [ERROR] [PHP ERR] [Sat Dec  5 19:43:38 2026] 127.0.0.1:64859 Accepted
+[2026-12-05 19:43:38] [ERROR] [PHP ERR] [Sat Dec  5 19:43:38 2026] 127.0.0.1:64859 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 19:43:38] [ERROR] [PHP ERR] [Sat Dec  5 19:43:38 2026] 127.0.0.1:64859 Closing
+[2026-12-05 19:43:38] [ERROR] [PHP ERR] [Sat Dec  5 19:43:38 2026] 127.0.0.1:64860 Accepted
+[2026-12-05 19:43:38] [ERROR] [PHP ERR] [Sat Dec  5 19:43:38 2026] 127.0.0.1:64860 [200]: GET /api/data/fast-backup.php
+[2026-12-05 19:43:38] [ERROR] [PHP ERR] [Sat Dec  5 19:43:38 2026] 127.0.0.1:64860 Closing
+[2026-12-05 19:43:39] [ERROR] [PHP ERR] [Sat Dec  5 19:43:39 2026] 127.0.0.1:64863 Accepted
+[2026-12-05 19:43:39] [ERROR] [PHP ERR] [Sat Dec  5 19:43:39 2026] 127.0.0.1:64863 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:43:39] [ERROR] [PHP ERR] [Sat Dec  5 19:43:39 2026] 127.0.0.1:64863 Closing
+[2026-12-05 19:43:54] [ERROR] [PHP ERR] [Sat Dec  5 19:43:54 2026] 127.0.0.1:64867 Accepted
+[2026-12-05 19:43:54] [ERROR] [PHP ERR] [Sat Dec  5 19:43:54 2026] 127.0.0.1:64867 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:43:54] [ERROR] [PHP ERR] [Sat Dec  5 19:43:54 2026] 127.0.0.1:64867 Closing
+[2026-12-05 19:44:09] [ERROR] [PHP ERR] [Sat Dec  5 19:44:09 2026] 127.0.0.1:64875 Accepted
+[2026-12-05 19:44:09] [ERROR] [PHP ERR] [Sat Dec  5 19:44:09 2026] 127.0.0.1:64875 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:44:09] [ERROR] [PHP ERR] [Sat Dec  5 19:44:09 2026] 127.0.0.1:64875 Closing
+[2026-12-05 19:44:24] [ERROR] [PHP ERR] [Sat Dec  5 19:44:24 2026] 127.0.0.1:64877 Accepted
+[2026-12-05 19:44:24] [ERROR] [PHP ERR] [Sat Dec  5 19:44:24 2026] 127.0.0.1:64877 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:44:24] [ERROR] [PHP ERR] [Sat Dec  5 19:44:24 2026] 127.0.0.1:64877 Closing
+[2026-12-05 19:44:39] [ERROR] [PHP ERR] [Sat Dec  5 19:44:39 2026] 127.0.0.1:64883 Accepted
+[2026-12-05 19:44:39] [ERROR] [PHP ERR] [Sat Dec  5 19:44:39 2026] 127.0.0.1:64883 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:44:39] [ERROR] [PHP ERR] [Sat Dec  5 19:44:39 2026] 127.0.0.1:64883 Closing
+[2026-12-05 19:44:54] [ERROR] [PHP ERR] [Sat Dec  5 19:44:54 2026] 127.0.0.1:64893 Accepted
+[2026-12-05 19:44:54] [ERROR] [PHP ERR] [Sat Dec  5 19:44:54 2026] 127.0.0.1:64893 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:44:54] [ERROR] [PHP ERR] [Sat Dec  5 19:44:54 2026] 127.0.0.1:64893 Closing
+[2026-12-05 19:45:09] [ERROR] [PHP ERR] [Sat Dec  5 19:45:09 2026] 127.0.0.1:64902 Accepted
+[2026-12-05 19:45:09] [ERROR] [PHP ERR] [Sat Dec  5 19:45:09 2026] 127.0.0.1:64902 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:45:09] [ERROR] [PHP ERR] [Sat Dec  5 19:45:09 2026] 127.0.0.1:64902 Closing
+[2026-12-05 19:45:24] [ERROR] [PHP ERR] [Sat Dec  5 19:45:24 2026] 127.0.0.1:64909 Accepted
+[2026-12-05 19:45:24] [ERROR] [PHP ERR] [Sat Dec  5 19:45:24 2026] 127.0.0.1:64909 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:45:24] [ERROR] [PHP ERR] [Sat Dec  5 19:45:24 2026] 127.0.0.1:64909 Closing
+[2026-12-05 19:45:39] [ERROR] [PHP ERR] [Sat Dec  5 19:45:39 2026] 127.0.0.1:64912 Accepted
+[2026-12-05 19:45:39] [ERROR] [PHP ERR] [Sat Dec  5 19:45:39 2026] 127.0.0.1:64912 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:45:39] [ERROR] [PHP ERR] [Sat Dec  5 19:45:39 2026] 127.0.0.1:64912 Closing
+[2026-12-05 19:45:54] [ERROR] [PHP ERR] [Sat Dec  5 19:45:54 2026] 127.0.0.1:64916 Accepted
+[2026-12-05 19:45:54] [ERROR] [PHP ERR] [Sat Dec  5 19:45:54 2026] 127.0.0.1:64916 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:45:54] [ERROR] [PHP ERR] [Sat Dec  5 19:45:54 2026] 127.0.0.1:64916 Closing
+[2026-12-05 19:46:09] [ERROR] [PHP ERR] [Sat Dec  5 19:46:09 2026] 127.0.0.1:64919 Accepted
+[2026-12-05 19:46:09] [ERROR] [PHP ERR] [Sat Dec  5 19:46:09 2026] 127.0.0.1:64919 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:46:09] [ERROR] [PHP ERR] [Sat Dec  5 19:46:09 2026] 127.0.0.1:64919 Closing
+[2026-12-05 19:46:24] [ERROR] [PHP ERR] [Sat Dec  5 19:46:24 2026] 127.0.0.1:64923 Accepted
+[2026-12-05 19:46:24] [ERROR] [PHP ERR] [Sat Dec  5 19:46:24 2026] 127.0.0.1:64923 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:46:24] [ERROR] [PHP ERR] [Sat Dec  5 19:46:24 2026] 127.0.0.1:64923 Closing
+[2026-12-05 19:46:39] [ERROR] [PHP ERR] [Sat Dec  5 19:46:39 2026] 127.0.0.1:64926 Accepted
+[2026-12-05 19:46:39] [ERROR] [PHP ERR] [Sat Dec  5 19:46:39 2026] 127.0.0.1:64926 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:46:39] [ERROR] [PHP ERR] [Sat Dec  5 19:46:39 2026] 127.0.0.1:64926 Closing
+[2026-12-05 19:46:54] [ERROR] [PHP ERR] [Sat Dec  5 19:46:54 2026] 127.0.0.1:64928 Accepted
+[2026-12-05 19:46:54] [ERROR] [PHP ERR] [Sat Dec  5 19:46:54 2026] 127.0.0.1:64928 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:46:54] [ERROR] [PHP ERR] [Sat Dec  5 19:46:54 2026] 127.0.0.1:64928 Closing
+[2026-12-05 19:47:09] [ERROR] [PHP ERR] [Sat Dec  5 19:47:09 2026] 127.0.0.1:64929 Accepted
+[2026-12-05 19:47:09] [ERROR] [PHP ERR] [Sat Dec  5 19:47:09 2026] 127.0.0.1:64929 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:47:09] [ERROR] [PHP ERR] [Sat Dec  5 19:47:09 2026] 127.0.0.1:64929 Closing
+[2026-12-05 19:47:24] [ERROR] [PHP ERR] [Sat Dec  5 19:47:24 2026] 127.0.0.1:64937 Accepted
+[2026-12-05 19:47:24] [ERROR] [PHP ERR] [Sat Dec  5 19:47:24 2026] 127.0.0.1:64937 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:47:24] [ERROR] [PHP ERR] [Sat Dec  5 19:47:24 2026] 127.0.0.1:64937 Closing
+[2026-12-05 19:47:39] [ERROR] [PHP ERR] [Sat Dec  5 19:47:39 2026] 127.0.0.1:64938 Accepted
+[2026-12-05 19:47:39] [ERROR] [PHP ERR] [Sat Dec  5 19:47:39 2026] 127.0.0.1:64938 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:47:39] [ERROR] [PHP ERR] [Sat Dec  5 19:47:39 2026] 127.0.0.1:64938 Closing
+[2026-12-05 19:47:54] [ERROR] [PHP ERR] [Sat Dec  5 19:47:54 2026] 127.0.0.1:64941 Accepted
+[2026-12-05 19:47:54] [ERROR] [PHP ERR] [Sat Dec  5 19:47:54 2026] 127.0.0.1:64941 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:47:54] [ERROR] [PHP ERR] [Sat Dec  5 19:47:54 2026] 127.0.0.1:64941 Closing
+[2026-12-05 19:48:09] [ERROR] [PHP ERR] [Sat Dec  5 19:48:09 2026] 127.0.0.1:64942 Accepted
+[2026-12-05 19:48:09] [ERROR] [PHP ERR] [Sat Dec  5 19:48:09 2026] 127.0.0.1:64942 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:48:09] [ERROR] [PHP ERR] [Sat Dec  5 19:48:09 2026] 127.0.0.1:64942 Closing
+[2026-12-05 19:48:24] [ERROR] [PHP ERR] [Sat Dec  5 19:48:24 2026] 127.0.0.1:64943 Accepted
+[2026-12-05 19:48:24] [ERROR] [PHP ERR] [Sat Dec  5 19:48:24 2026] 127.0.0.1:64943 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:48:24] [ERROR] [PHP ERR] [Sat Dec  5 19:48:24 2026] 127.0.0.1:64943 Closing
+[2026-12-05 19:48:38] [INFO] Livello tick: timer
+[2026-12-05 19:48:38] [ERROR] [PHP ERR] [Sat Dec  5 19:48:38 2026] 127.0.0.1:64944 Accepted
+[2026-12-05 19:48:38] [ERROR] [PHP ERR] [Sat Dec  5 19:48:38 2026] 127.0.0.1:64944 [200]: GET /api/data/fast-backup-config-api.php
+[2026-12-05 19:48:38] [ERROR] [PHP ERR] [Sat Dec  5 19:48:38 2026] 127.0.0.1:64944 Closing
+[2026-12-05 19:48:38] [ERROR] [PHP ERR] [Sat Dec  5 19:48:38 2026] 127.0.0.1:64945 Accepted
+[2026-12-05 19:48:38] [ERROR] [PHP ERR] [Sat Dec  5 19:48:38 2026] 127.0.0.1:64945 [200]: GET /api/data/fast-backup.php
+[2026-12-05 19:48:38] [ERROR] [PHP ERR] [Sat Dec  5 19:48:38 2026] 127.0.0.1:64945 Closing
+[2026-12-05 19:48:39] [ERROR] [PHP ERR] [Sat Dec  5 19:48:39 2026] 127.0.0.1:64946 Accepted
+[2026-12-05 19:48:39] [ERROR] [PHP ERR] [Sat Dec  5 19:48:39 2026] 127.0.0.1:64946 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:48:39] [ERROR] [PHP ERR] [Sat Dec  5 19:48:39 2026] 127.0.0.1:64946 Closing
+[2026-12-05 19:48:54] [ERROR] [PHP ERR] [Sat Dec  5 19:48:54 2026] 127.0.0.1:64947 Accepted
+[2026-12-05 19:48:54] [ERROR] [PHP ERR] [Sat Dec  5 19:48:54 2026] 127.0.0.1:64947 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:48:54] [ERROR] [PHP ERR] [Sat Dec  5 19:48:54 2026] 127.0.0.1:64947 Closing
+[2026-12-05 19:49:09] [ERROR] [PHP ERR] [Sat Dec  5 19:49:09 2026] 127.0.0.1:64948 Accepted
+[2026-12-05 19:49:09] [ERROR] [PHP ERR] [Sat Dec  5 19:49:09 2026] 127.0.0.1:64948 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:49:09] [ERROR] [PHP ERR] [Sat Dec  5 19:49:09 2026] 127.0.0.1:64948 Closing
+[2026-12-05 19:49:24] [ERROR] [PHP ERR] [Sat Dec  5 19:49:24 2026] 127.0.0.1:64961 Accepted
+[2026-12-05 19:49:24] [ERROR] [PHP ERR] [Sat Dec  5 19:49:24 2026] 127.0.0.1:64961 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:49:24] [ERROR] [PHP ERR] [Sat Dec  5 19:49:24 2026] 127.0.0.1:64961 Closing
+[2026-12-05 19:49:39] [ERROR] [PHP ERR] [Sat Dec  5 19:49:39 2026] 127.0.0.1:64982 Accepted
+[2026-12-05 19:49:39] [ERROR] [PHP ERR] [Sat Dec  5 19:49:39 2026] 127.0.0.1:64982 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:49:39] [ERROR] [PHP ERR] [Sat Dec  5 19:49:39 2026] 127.0.0.1:64982 Closing
+[2026-12-05 19:49:54] [ERROR] [PHP ERR] [Sat Dec  5 19:49:54 2026] 127.0.0.1:64988 Accepted
+[2026-12-05 19:49:54] [ERROR] [PHP ERR] [Sat Dec  5 19:49:54 2026] 127.0.0.1:64988 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:49:54] [ERROR] [PHP ERR] [Sat Dec  5 19:49:54 2026] 127.0.0.1:64988 Closing
+[2026-12-05 19:50:09] [ERROR] [PHP ERR] [Sat Dec  5 19:50:09 2026] 127.0.0.1:64990 Accepted
+[2026-12-05 19:50:09] [ERROR] [PHP ERR] [Sat Dec  5 19:50:09 2026] 127.0.0.1:64990 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:50:09] [ERROR] [PHP ERR] [Sat Dec  5 19:50:09 2026] 127.0.0.1:64990 Closing
+[2026-12-05 19:50:24] [ERROR] [PHP ERR] [Sat Dec  5 19:50:24 2026] 127.0.0.1:64993 Accepted
+[2026-12-05 19:50:24] [ERROR] [PHP ERR] [Sat Dec  5 19:50:24 2026] 127.0.0.1:64993 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:50:24] [ERROR] [PHP ERR] [Sat Dec  5 19:50:24 2026] 127.0.0.1:64993 Closing
+[2026-12-05 19:50:39] [ERROR] [PHP ERR] [Sat Dec  5 19:50:39 2026] 127.0.0.1:64995 Accepted
+[2026-12-05 19:50:39] [ERROR] [PHP ERR] [Sat Dec  5 19:50:39 2026] 127.0.0.1:64995 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:50:39] [ERROR] [PHP ERR] [Sat Dec  5 19:50:39 2026] 127.0.0.1:64995 Closing
+[2026-12-05 19:50:54] [ERROR] [PHP ERR] [Sat Dec  5 19:50:54 2026] 127.0.0.1:64996 Accepted
+[2026-12-05 19:50:54] [ERROR] [PHP ERR] [Sat Dec  5 19:50:54 2026] 127.0.0.1:64996 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:50:54] [ERROR] [PHP ERR] [Sat Dec  5 19:50:54 2026] 127.0.0.1:64996 Closing
+[2026-12-05 19:51:09] [ERROR] [PHP ERR] [Sat Dec  5 19:51:09 2026] 127.0.0.1:64997 Accepted
+[2026-12-05 19:51:09] [ERROR] [PHP ERR] [Sat Dec  5 19:51:09 2026] 127.0.0.1:64997 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:51:09] [ERROR] [PHP ERR] [Sat Dec  5 19:51:09 2026] 127.0.0.1:64997 Closing
+[2026-12-05 19:51:24] [ERROR] [PHP ERR] [Sat Dec  5 19:51:24 2026] 127.0.0.1:64998 Accepted
+[2026-12-05 19:51:24] [ERROR] [PHP ERR] [Sat Dec  5 19:51:24 2026] 127.0.0.1:64998 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:51:24] [ERROR] [PHP ERR] [Sat Dec  5 19:51:24 2026] 127.0.0.1:64998 Closing
+[2026-12-05 19:51:39] [ERROR] [PHP ERR] [Sat Dec  5 19:51:39 2026] 127.0.0.1:64999 Accepted
+[2026-12-05 19:51:39] [ERROR] [PHP ERR] [Sat Dec  5 19:51:39 2026] 127.0.0.1:64999 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:51:39] [ERROR] [PHP ERR] [Sat Dec  5 19:51:39 2026] 127.0.0.1:64999 Closing
+[2026-12-05 19:51:54] [ERROR] [PHP ERR] [Sat Dec  5 19:51:54 2026] 127.0.0.1:65000 Accepted
+[2026-12-05 19:51:54] [ERROR] [PHP ERR] [Sat Dec  5 19:51:54 2026] 127.0.0.1:65000 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:51:54] [ERROR] [PHP ERR] [Sat Dec  5 19:51:54 2026] 127.0.0.1:65000 Closing
+[2026-12-05 19:52:09] [ERROR] [PHP ERR] [Sat Dec  5 19:52:09 2026] 127.0.0.1:65001 Accepted
+[2026-12-05 19:52:09] [ERROR] [PHP ERR] [Sat Dec  5 19:52:09 2026] 127.0.0.1:65001 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-12-05 19:52:09] [ERROR] [PHP ERR] [Sat Dec  5 19:52:09 2026] 127.0.0.1:65001 Closing
+[2026-12-05 19:52:24] [INFO] Stopping PHP server...
+[2026-12-05 19:52:24] [ERROR] PHP process exited. ExitCode: -1
+[2026-12-05 19:52:24] [INFO] PHP server stopped.

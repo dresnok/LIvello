@@ -1,0 +1,7 @@
+2026/12/05-18:48:39.881 698 Reusing MANIFEST C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default\IndexedDB\http_127.0.0.1_8899.indexeddb.leveldb/MANIFEST-000001
+2026/12/05-18:48:39.881 698 Recovering log #3
+2026/12/05-18:48:39.881 698 Reusing old log C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default\IndexedDB\http_127.0.0.1_8899.indexeddb.leveldb/000003.log 
+2026/12/05-19:52:26.570 1d34 Level-0 table #5: started
+2026/12/05-19:52:27.116 1d34 Level-0 table #5: 860 bytes OK
+2026/12/05-19:52:27.375 1d34 Delete type=0 #3
+2026/12/05-19:52:27.375 16a4 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

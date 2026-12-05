@@ -1,0 +1,26 @@
+[
+    {
+        "date": "2026-12-04 16:56:15",
+        "status": "created",
+        "path_id": "path_f5230db24525",
+        "path": "C:/Users/fasjola/Downloads",
+        "mode": "daily_once",
+        "slot": "daily-08:00",
+        "checked_files": 4,
+        "new_files": 4,
+        "changed_files": 0,
+        "deleted_files": 0,
+        "skipped_scan_size": 0,
+        "skipped_backup_size": 0,
+        "skipped_total_limit": 0,
+        "backup_source_bytes": 12858700,
+        "archived_files": 4,
+        "pending_files": 0,
+        "oversized_files": 0,
+        "zip": null,
+        "zips": [],
+        "plain_files": 4,
+        "backup_storage_mode": "files",
+        "message": "Zapisano kopię plików w wybranym formacie."
+    }
+]

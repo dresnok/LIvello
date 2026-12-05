@@ -289,7 +289,7 @@ $projectRoot = dirname(__DIR__, 2);
 $projectRoot = rtrim(str_replace('\\', '/', realpath($projectRoot) ?: $projectRoot), '/');
 $configPath = $backupRoot . '/fast-backup-config.json';
 $historyJsonPath = __DIR__ . '/backup_history.json'; // api/data/backup_history.json
-$historyHtmlPath = dirname(__DIR__) . '/backup_history.html';
+$historyHtmlPath = ''; // Globalny HTML wyłączony; lokalne history.html pozostają aktywne.
 
 $response = [
     'status' => 'pending',
@@ -304,6 +304,13 @@ $response = [
     'new_files' => 0,
     'changed_files' => 0,
     'deleted_files' => 0,
+    'skipped_scan_size' => 0,
+    'skipped_backup_size' => 0,
+    'skipped_total_limit' => 0,
+    'backup_source_bytes' => 0,
+    'archived_files' => 0,
+    'pending_files' => 0,
+    'oversized_files' => 0,
     'zips' => [],
     'message' => '',
 ];
@@ -322,14 +329,13 @@ try {
     }
 
     $systemPaths = is_array($config['system_paths'] ?? null) ? $config['system_paths'] : [];
-$backupDirConfig = trim((string)($systemPaths['backup_dir'] ?? 'backup'), '/');
+$backupDirConfig = trim((string)($systemPaths['backup_dir'] ?? 'backup'));
 $backupSystemDir = resolveProjectPath($projectRoot, $backupDirConfig ?: 'backup');
 
     $zipDir = $backupSystemDir . '/zips';
     $manifestDir = $backupSystemDir . '/manifests';
     $lockDir = $backupSystemDir . '/locks';
-    // HTML pozostaje w api/, historia JSON w api/data/.
-    $historyHtmlPath = dirname(__DIR__) . '/backup_history.html';
+    // Historia JSON pozostaje wspólna w api/data/; HTML zapisujemy wyłącznie lokalnie.
 
     // Filtry są przypisane osobno do każdej ścieżki w paths.scan[].
     $response['exclusions'] = [
@@ -395,10 +401,6 @@ foreach ($scanPaths as $scanItem) {
     if (!in_array($backupScope, ['changed_only', 'full'], true)) $backupScope = 'changed_only';
     if ($forceBackup && $forceScope !== '') $backupScope = $forceScope;
 
-    $outputMode = (string)($config['backup_output_mode'] ?? 'normal');
-    if (!in_array($outputMode, ['normal', 'light', 'heavy'], true)) $outputMode = 'normal';
-    if ($outputMode === 'heavy') $backupScope = 'full';
-
     foreach ($scanPaths as $scanItem) {
         if (!is_array($scanItem)) continue;
         if (trim((string)($scanItem['path'] ?? '')) === '') continue;
@@ -412,7 +414,6 @@ foreach ($scanPaths as $scanItem) {
             $manifestDir,
             $lockDir,
             $backupScope,
-            $outputMode,
             $forceBackup,
             $forceRecursive
         );
@@ -422,11 +423,21 @@ foreach ($scanPaths as $scanItem) {
         $response['new_files'] += (int)($pathResult['new_files'] ?? 0);
         $response['changed_files'] += (int)($pathResult['changed_files'] ?? 0);
         $response['deleted_files'] += (int)($pathResult['deleted_files'] ?? 0);
+        $response['skipped_scan_size'] += (int)($pathResult['skipped_scan_size'] ?? 0);
+        $response['skipped_backup_size'] += (int)($pathResult['skipped_backup_size'] ?? 0);
+        $response['skipped_total_limit'] += (int)($pathResult['skipped_total_limit'] ?? 0);
+        $response['backup_source_bytes'] += (int)($pathResult['backup_source_bytes'] ?? 0);
+        $response['archived_files'] += (int)($pathResult['archived_files'] ?? 0);
+        $response['pending_files'] += (int)($pathResult['pending_files'] ?? 0);
+        $response['oversized_files'] += (int)($pathResult['oversized_files'] ?? 0);
 
-        if (!empty($pathResult['zip'])) $response['zips'][] = $pathResult['zip'];
-        if (in_array($pathResult['status'], ['created', 'logged'], true)) $response['created_count']++;
+        foreach (($pathResult['zips'] ?? []) as $createdZip) {
+            $response['zips'][] = $createdZip;
+        }
+        if ($pathResult['status'] === 'created') $response['created_count']++;
         elseif ($pathResult['status'] === 'skipped') $response['skipped_count']++;
         elseif ($pathResult['status'] === 'not_due') $response['not_due_count']++;
+        elseif ($pathResult['status'] === 'limit_reached') $response['limited_count'] = (int)($response['limited_count'] ?? 0) + 1;
         elseif (in_array($pathResult['status'], ['error', 'missing_path'], true)) $response['error_count']++;
     }
 
@@ -445,7 +456,18 @@ foreach ($scanPaths as $scanItem) {
         $response['message'] = 'Część ścieżek zakończyła się błędem.';
     } elseif ($response['created_count'] > 0) {
         $response['status'] = 'created';
-        $response['message'] = 'Wykonano backup dla ' . $response['created_count'] . ' ścieżek.';
+        $count = (int)$response['created_count'];
+        $response['message'] = $count === 1
+            ? 'Wykonano backup dla 1 ścieżki.'
+            : 'Wykonano backup dla ' . $count . ' ścieżek.';
+        if ($response['pending_files'] > 0 || $response['oversized_files'] > 0) {
+            $response['message'] .= ' Backup częściowy: ' . $response['pending_files']
+                . ' plików oczekuje, ' . $response['oversized_files']
+                . ' przekracza pojedynczo limit całego backupu.';
+        }
+    } elseif (($response['limited_count'] ?? 0) > 0) {
+        $response['status'] = 'limit_reached';
+        $response['message'] = 'Limit backupu uniemożliwił zapis kolejnego pliku.';
     } elseif ($response['skipped_count'] > 0) {
         $response['status'] = 'skipped';
         $response['message'] = 'Backup dla aktywnych slotów został już wykonany.';
@@ -489,7 +511,6 @@ function processScanPath(
     string $manifestDir,
     string $lockDir,
     string $backupScope,
-    string $outputMode,
     bool $forceBackup,
     string $forceRecursive
 ): array {
@@ -518,12 +539,15 @@ $folderName = safeToken(
     basename(rtrim($configuredPath, '/'))
 );
 
+// Każda skonfigurowana ścieżka ma własny katalog, nawet przy tej samej nazwie źródła.
 $pathBackupDir =
     $backupSystemDir .
     '/' .
     $createdDate .
     '-' .
-    $folderName;
+    $folderName .
+    '-' .
+    $id;
 
 $zipDir = $pathBackupDir . '/zips';
 $manifestDir = $pathBackupDir . '/manifest';
@@ -576,16 +600,35 @@ $result['slot'] = $slot;
 
     $manifestPath = $manifestDir . '/manifest.json';
     $manifestHtmlPath = $pathBackupDir . '/manifest.html';
-    $oldManifest = $outputMode === 'heavy' ? [] : readJson($manifestPath, []);
+    $oldManifest = readJson($manifestPath, []);
     $oldManifest = is_array($oldManifest) ? $oldManifest : [];
 
     $currentManifest = [];
     $allFiles = [];
     $backupFiles = [];
+    $archivedManifestEntries = []; // Potwierdzone pliki dodane do ZIP.
     $scanBaseName = safeArchiveRoot($configuredPath, $id);
     $filters = is_array($item['file_filters'] ?? null)
         ? $item['file_filters']
         : [];
+
+    $maxScanBytes = !empty($filters['max_scan_size_enabled'])
+        ? max(1, min(4095, (int)($filters['max_scan_size_mb'] ?? 500))) * 1024 * 1024
+        : null;
+    // Łączny limit danych źródłowych przypadających na jedno archiwum ZIP.
+    // Wartość domyślną ustala wyłącznie fast-backup-config-api.php.
+    // Tu odczytujemy zapisany limit, bez tworzenia drugiej wartości domyślnej.
+    $maxTotalBackupBytes = null;
+    if (!empty($filters['max_total_backup_size_enabled'])) {
+        $configuredTotalMb = $filters['max_total_backup_size_mb'] ?? null;
+        if (!is_numeric($configuredTotalMb) || (float)$configuredTotalMb < 1) {
+            throw new RuntimeException(
+                'Brak poprawnego limitu całego backupu. Zapisz konfigurację przez API.'
+            );
+        }
+        $maxTotalBackupBytes = max(1, min(4095, (int)$configuredTotalMb)) * 1024 * 1024;
+    }
+    $scanSizeExcluded = [];
 
     // Katalogi wskazane ręcznie przez użytkownika.
     $excludedDirectories = resolveExcludedDirectories(
@@ -614,12 +657,28 @@ $result['slot'] = $slot;
 
         if (!fileAllowed($relative, $filters)) continue;
 
+        clearstatcache(true, $fullPath);
+        $fileSize = @filesize($fullPath);
+        if ($fileSize === false) continue;
+
+        // Ograniczenie skanowania: nie liczymy SHA-1 dla dużych plików.
+        if ($maxScanBytes !== null && $fileSize > $maxScanBytes) {
+            $result['skipped_scan_size']++;
+            $scanSizeExcluded[$relative] = true;
+            // Zachowujemy historyczną metrykę w manifeście, żeby nie
+            // zgłaszać istniejącego pliku jako usuniętego.
+            if (isset($oldManifest[$relative])) {
+                $currentManifest[$relative] = $oldManifest[$relative];
+            }
+            continue;
+        }
+
         $hash = sha1_file($fullPath);
         if ($hash === false) continue;
 
         $currentManifest[$relative] = [
             'hash' => $hash,
-            'size' => filesize($fullPath),
+            'size' => $fileSize,
             'mtime' => filemtime($fullPath),
             'modified_at' => date('Y-m-d H:i:s', (int)filemtime($fullPath)),
         ];
@@ -629,7 +688,7 @@ $result['slot'] = $slot;
         if (!isset($oldManifest[$relative])) {
             $result['new_files']++;
             $backupFiles[] = ['full_path' => $fullPath, 'relative_path' => $relative, 'type' => 'new'];
-        } elseif (($oldManifest[$relative]['hash'] ?? '') !== $hash) {
+        } elseif (!empty($oldManifest[$relative]['backup_pending']) || !empty($oldManifest[$relative]['backup_excluded']) || ($oldManifest[$relative]['hash'] ?? '') !== $hash) {
             $result['changed_files']++;
             $backupFiles[] = ['full_path' => $fullPath, 'relative_path' => $relative, 'type' => 'changed'];
         }
@@ -640,6 +699,10 @@ $result['slot'] = $slot;
         if (!isset($currentManifest[$relative])) $result['deleted_files']++;
     }
 
+    // Aktualizacja manifestu także wtedy, gdy pliki zostały pominięte
+    // przez limit backupu, mimo że nie powstanie nowy ZIP.
+    $manifestChanged = $currentManifest !== $oldManifest;
+
     if ($backupScope === 'full') {
         $backupFiles = [];
         foreach ($allFiles as $relative => $fullPath) {
@@ -649,77 +712,179 @@ $result['slot'] = $slot;
         $result['changed_files'] = 0;
     }
 
+    // Sortowanie tylko kandydatów do zapisu: filtry i SHA-1 są już wykonane.
+    // Ustawienie osobne dla każdej ścieżki (domyślnie mniejsze pliki).
+    $backupFileOrder = (string)($item['backup_file_order'] ?? 'small_first');
+    if (!in_array($backupFileOrder, ['small_first', 'large_first'], true)) {
+        $backupFileOrder = 'small_first';
+    }
+
+    $queuedFiles = $backupFiles;
+    foreach ($queuedFiles as &$file) {
+        clearstatcache(true, $file['full_path']);
+        $size = @filesize($file['full_path']);
+        $file['size_at_queue'] = ($size === false) ? null : $size;
+    }
+    unset($file);
+
+    usort($queuedFiles, static function (array $a, array $b) use ($backupFileOrder): int {
+        $sizeA = $a['size_at_queue'] ?? PHP_INT_MAX;
+        $sizeB = $b['size_at_queue'] ?? PHP_INT_MAX;
+        $comparison = $sizeA <=> $sizeB;
+        if ($backupFileOrder === 'large_first') $comparison *= -1;
+        return $comparison ?: strcmp($a['relative_path'], $b['relative_path']);
+    });
+
+    $backupFiles = [];
+    $queuedBytes = 0;
+    $totalLimitReached = false;
+    {
+        foreach ($queuedFiles as $file) {
+            $relative = $file['relative_path'];
+            $sizeNow = $file['size_at_queue'];
+            // Każdy niewykonany plik pozostaje w manifeście jako oczekujący.
+            $currentManifest[$relative]['backup_pending'] = true;
+
+            if ($sizeNow === null) continue;
+            if ($maxTotalBackupBytes !== null && $queuedBytes + $sizeNow > $maxTotalBackupBytes) {
+                $totalLimitReached = true;
+                $result['skipped_total_limit']++;
+                // Nie przerywamy pętli: kolejny, mniejszy plik może się zmieścić.
+                continue;
+            }
+            $queuedBytes += $sizeNow;
+            $backupFiles[] = $file;
+        }
+    }
     $hasContent = $backupFiles !== [];
     $hasManifestChange = $hasContent || $result['deleted_files'] > 0;
 
-    // Heavy zawsze tworzy osobny pełny ZIP, nawet dla pustego katalogu.
-    if ($outputMode === 'heavy') $hasContent = true;
+    // Każdy plik jest zapisywany indywidualnie: zwykły plik albo osobny ZIP.
+    // Próg ZIP dotyczy jednego pliku, natomiast limit backupu sumy
+    // rozmiarów źródłowych plików skutecznie zapisanych w danym wykonaniu.
+    $storageMode = (string)($item['backup_storage_mode'] ?? 'files');
+    if (!in_array($storageMode, ['files', 'zip', 'auto'], true)) {
+        $storageMode = 'files';
+    }
+    $zipThresholdMb = (int)($item['zip_threshold_mb'] ?? 0);
+    if ($storageMode === 'auto' && ($zipThresholdMb < 1 || $zipThresholdMb > 4095)) {
+        throw new RuntimeException('Nieprawidłowy próg ZIP. Zapisz konfigurację przez API.');
+    }
+    $zipThresholdBytes = $zipThresholdMb * 1024 * 1024;
+    $runLabel = 'backup_' . $date . '_path-' . $id . '_run-' . date('H-i-s') . '-' . bin2hex(random_bytes(4));
+    $plainRunDir = $pathBackupDir . '/backups/' . $runLabel;
+    $writtenBytes = 0;
+    $createdZips = [];
+    $plainFilesWritten = 0;
+    $runCreated = false;
 
-    if ($hasContent && $outputMode !== 'light') {
-        $slotSafe = safeToken($slot);
-        $zipName = 'backup_' . $date . '_path-' . $id . '_slot-' . $slotSafe . '_run-' . date('H-i-s') . '.zip';
-        $zipPath = $zipDir . '/' . $zipName;
-$zip = new SimpleZip($zipPath);
+    if ($hasContent) {
+        foreach ($backupFiles as $file) {
+            checkBackupCancelled();
+            $source = $file['full_path'];
+            $relative = $file['relative_path'];
+            clearstatcache(true, $source);
+            $freshSize = @filesize($source);
+            if ($freshSize === false || !is_file($source) || !is_readable($source)) {
+                $currentManifest[$relative]['backup_pending'] = true;
+                continue;
+            }
+            // Rozmiar mógł się zmienić od chwili skanowania.
+            if ($maxScanBytes !== null && $freshSize > $maxScanBytes) {
+                $result['skipped_scan_size']++;
+                $currentManifest[$relative]['backup_pending'] = true;
+                continue;
+            }
+            if ($maxTotalBackupBytes !== null && $writtenBytes + $freshSize > $maxTotalBackupBytes) {
+                $totalLimitReached = true;
+                $result['skipped_total_limit']++;
+                $currentManifest[$relative]['backup_pending'] = true;
+                continue; // Sprawdzamy też następny plik.
+            }
 
-try {
+            $useZip = $storageMode === 'zip'
+                || ($storageMode === 'auto' && $freshSize > $zipThresholdBytes);
+            $storageReference = '';
+            if ($useZip) {
+                $zipName = $runLabel . '_file-' . str_pad((string)(count($createdZips) + 1), 4, '0', STR_PAD_LEFT) . '.zip';
+                $zipPath = $zipDir . '/' . $zipName;
+                $zip = new SimpleZip($zipPath);
+                try {
+                    $zip->addFile($source, $relative);
+                    checkBackupCancelled();
+                    $zip->close();
+                } catch (Throwable $e) {
+                    $zip->abort();
+                    throw $e;
+                }
+                $storageReference = relativeToProject($projectRoot, $zipPath);
+                $createdZips[] = $storageReference;
+            } else {
+                // Zwykłe pliki przechowujemy w osobnych katalogach wykonania.
+                // Nie nadpisujemy poprzednich wersji backupu.
+                $target = $plainRunDir . '/' . str_replace('\\', '/', $relative);
+                copyBackupFileAtomic($source, $target);
+                $storageReference = relativeToProject($projectRoot, $target);
+                $plainFilesWritten++;
+            }
 
-    foreach ($backupFiles as $file) {
+            $runCreated = true;
+            $writtenBytes += $freshSize;
+            $result['backup_source_bytes'] += $freshSize;
+            $result['archived_files']++;
+            unset($currentManifest[$relative]['backup_pending']);
+            $meta = $currentManifest[$relative] ?? [];
+            $archivedManifestEntries[] = [
+                'path' => $relative,
+                'hash' => (string)($meta['hash'] ?? ''),
+                'size' => $freshSize,
+                'date' => date('Y-m-d H:i:s'),
+                'zip' => $storageReference,
+            ];
+        }
+    }
+    // Zgodność z odpowiedzią API: pole zip pozostaje pierwszym ZIP-em
+    // (jeśli powstał), a pełna lista archiwów jest w polu zips.
+    $result['zip'] = $createdZips[0] ?? null;
+    $result['zips'] = $createdZips;
+    $result['plain_files'] = $plainFilesWritten;
+    $result['backup_storage_mode'] = $storageMode;
 
-        checkBackupCancelled();
-
-        $zip->addFile(
-            $file['full_path'],
-            $file['relative_path']
-        );
+    // Rozróżniamy rzeczywiście oczekujące pliki od plików, które
+    // pojedynczo przekraczają limit całego wykonania. Zliczamy stan
+    // końcowy, więc nie podwajamy liczników po ponownej kontroli rozmiaru.
+    foreach ($currentManifest as $meta) {
+        if (!is_array($meta) || empty($meta['backup_pending'])) continue;
+        $size = (int)($meta['size'] ?? 0);
+        if ($maxTotalBackupBytes !== null && $size > $maxTotalBackupBytes) {
+            $result['oversized_files']++;
+        } else {
+            $result['pending_files']++;
+        }
     }
 
-    checkBackupCancelled();
-
-    $zip->addString(
-        'backup_report.json',
-        json_encode([
-            'date' => date('Y-m-d H:i:s'),
-            'path_id' => $id,
-            'configured_path' => $configuredPath,
-            'recursive' => $recursive,
-            'mode' => $item['mode'] ?? null,
-            'slot' => $slot,
-            'force' => $forceBackup,
-            'backup_scope' => $backupScope,
-            'backup_output_mode' => $outputMode,
-            'checked_files' => $result['checked_files'],
-            'new_files' => $result['new_files'],
-            'changed_files' => $result['changed_files'],
-            'deleted_files' => $result['deleted_files'],
-        ], JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)
-    );
-
-    $zip->close();
-
-} catch (BackupCancelledException $e) {
-
-    $zip->abort();
-
-    throw $e;
-}
-
-        $result['zip'] = relativeToProject($projectRoot, $zipPath);
-    }
-
-    if ($outputMode !== 'heavy' && $hasManifestChange) {
+    if ($hasManifestChange || $manifestChanged || $currentManifest !== $oldManifest) {
 		
 		checkBackupCancelled();
 		
         writeJson($manifestPath, $currentManifest);
-        writeManifestHtml($manifestHtmlPath, $currentManifest, $configuredPath);
     }
 
-    if ($outputMode === 'light') {
-        $result['status'] = 'logged';
-        $result['message'] = 'Tryb light: sprawdzono ścieżkę bez tworzenia ZIP.';
-    } elseif ($hasContent) {
+    // HTML jest narastającą ewidencją faktycznie zarchiwizowanych plików.
+    // Nie tworzymy nowych technicznych plików — dane ewidencji zapisujemy
+    // wewnątrz manifest.html, a manifest.json pozostaje bieżącym stanem.
+    if ($runCreated) {
+        writeManifestHtml($manifestHtmlPath, $archivedManifestEntries, $configuredPath, $runLabel);
+    }
+
+    if ($runCreated) {
         $result['status'] = 'created';
-        $result['message'] = 'Utworzono osobną paczkę ZIP dla ścieżki.';
+        $result['message'] = $totalLimitReached
+            ? 'Backup częściowy: nie wszystkie pliki zostały zapisane.'
+            : 'Zapisano kopię plików w wybranym formacie.';
+    } elseif ($totalLimitReached) {
+        $result['status'] = 'limit_reached';
+        $result['message'] = 'Żaden kolejny plik nie mieści się w limicie backupu. Pliki pozostają w kolejce.';
     } else {
         $result['status'] = 'no_changes';
         $result['message'] = 'Brak nowych lub zmienionych plików.';
@@ -757,7 +922,16 @@ function pathResult(array $item, string $status, string $message): array
         'new_files' => 0,
         'changed_files' => 0,
         'deleted_files' => 0,
+        'skipped_scan_size' => 0,
+        'skipped_backup_size' => 0,
+        'skipped_total_limit' => 0,
+        'backup_source_bytes' => 0,
+        'archived_files' => 0,
+        'pending_files' => 0,
+        'oversized_files' => 0,
         'zip' => null,
+        'zips' => [],
+        'plain_files' => 0,
         'manifest' => null,
         'lock' => null,
     ];
@@ -961,6 +1135,57 @@ function normalizeTime(string $time): ?string
     return ($h <= 23 && $i <= 59) ? sprintf('%02d:%02d', $h, $i) : null;
 }
 
+/** Kopia zwykłego pliku zapisywana strumieniowo i bez nadpisywania wersji. */
+function copyBackupFileAtomic(string $source, string $destination): void
+{
+    ensureDir(dirname($destination));
+    if (file_exists($destination)) {
+        throw new RuntimeException('Plik kopii już istnieje: ' . $destination);
+    }
+    $tmp = $destination . '.tmp-' . bin2hex(random_bytes(6));
+    $input = @fopen($source, 'rb');
+    if (!$input) {
+        throw new RuntimeException('Nie można odczytać pliku: ' . $source);
+    }
+    $output = @fopen($tmp, 'xb');
+    if (!$output) {
+        fclose($input);
+        throw new RuntimeException('Nie można zapisać pliku: ' . $destination);
+    }
+    try {
+        while (!feof($input)) {
+            checkBackupCancelled();
+            $chunk = fread($input, 1024 * 1024);
+            if ($chunk === false) {
+                throw new RuntimeException('Błąd odczytu: ' . $source);
+            }
+            if ($chunk === '') break;
+            $offset = 0;
+            while ($offset < strlen($chunk)) {
+                $written = fwrite($output, substr($chunk, $offset));
+                if ($written === false || $written === 0) {
+                    throw new RuntimeException('Błąd zapisu: ' . $destination);
+                }
+                $offset += $written;
+            }
+        }
+        if (!fflush($output)) {
+            throw new RuntimeException('Błąd zapisu danych na dysk: ' . $destination);
+        }
+    } catch (Throwable $e) {
+        fclose($input);
+        fclose($output);
+        @unlink($tmp);
+        throw $e;
+    }
+    fclose($input);
+    fclose($output);
+    if (!rename($tmp, $destination)) {
+        @unlink($tmp);
+        throw new RuntimeException('Nie można zakończyć zapisu pliku: ' . $destination);
+    }
+}
+
 function ensureDir(string $dir, string $label = 'katalogu'): void
 {
     if (!is_dir($dir) && !mkdir($dir, 0775, true) && !is_dir($dir)) {
@@ -1001,93 +1226,120 @@ function writeJson(string $path, mixed $data): void
 }
 
 
-/** Czytelny podgląd manifestu dla użytkownika. JSON pozostaje źródłem technicznym. */
-function writeManifestHtml(string $path, array $manifest, string $sourcePath): void
+/**
+ * Narastający raport zapisanych plików w JEDNYM istniejącym manifest.html.
+ * manifest.json nadal stanowi bieżący stan do wykrywania zmian.
+ * Ewidencja JSON jest osadzona w HTML: nie tworzymy nowych plików pomocniczych.
+ */
+function writeManifestHtml(string $path, array $newEntries, string $sourcePath, string $zipName): void
 {
     ensureDir(dirname($path), 'katalogu manifestu HTML');
 
-    $rows = '';
-    foreach ($manifest as $file => $meta) {
-        if (!is_array($meta)) continue;
-
-        $size = (int)($meta['size'] ?? 0);
-        if ($size >= 1024 * 1024) {
-            $sizeLabel = number_format($size / (1024 * 1024), 2, ',', ' ') . ' MB';
-        } elseif ($size >= 1024) {
-            $sizeLabel = number_format($size / 1024, 1, ',', ' ') . ' KB';
-        } else {
-            $sizeLabel = $size . ' B';
+    $entries = [];
+    $runs = [];
+    if (is_file($path)) {
+        $oldHtml = file_get_contents($path);
+        if ($oldHtml === false) {
+            throw new RuntimeException('Nie można odczytać poprzedniego manifestu HTML.');
         }
+        if (preg_match('~<script type="application/json" id="livello-manifest-data">(.*?)</script>~s', $oldHtml, $match)) {
+            $saved = json_decode($match[1], true);
+            if (!is_array($saved) || !is_array($saved['entries'] ?? null) || !is_array($saved['runs'] ?? null)) {
+                throw new RuntimeException('Nieprawidłowe zapisane dane manifestu HTML.');
+            }
+            $entries = $saved['entries'];
+            $runs = $saved['runs'];
+        } else {
+            // Brak danych ewidencji oznacza starszą wersję HTML.
+            // Nie przenosimy jej na podstawie tabeli (mogła obejmować
+            // pliki, których rzeczywiście nie zapisano w backupie).
+            throw new RuntimeException('Istniejący manifest.html ma stary format. Usuń go przed pierwszym backupem w nowej wersji.');
+        }
+    }
 
+    $seen = [];
+    $uniquePaths = [];
+    $totalBytes = 0;
+    foreach ($entries as $entry) {
+        if (!is_array($entry)) continue;
+        $key = (string)($entry['path'] ?? '') . "\0" . (string)($entry['hash'] ?? '');
+        $seen[$key] = true;
+    }
+    $addedCount = 0;
+    foreach ($newEntries as $entry) {
+        if (!is_array($entry)) continue;
+        $key = (string)($entry['path'] ?? '') . "\0" . (string)($entry['hash'] ?? '');
+        if (isset($seen[$key])) continue;
+        $seen[$key] = true;
+        $entries[] = $entry;
+        $addedCount++;
+    }
+    // Backup pełny tego samego pliku nie tworzy drugiego wpisu;
+    // zmodyfikowana zawartość (nowy SHA-1) jest nową wersją.
+    $runs[] = [
+        'zip' => $zipName,
+        'date' => date('Y-m-d H:i:s'),
+        'added_versions' => $addedCount,
+    ];
+
+    $rows = '';
+    foreach ($entries as $index => $entry) {
+        if (!is_array($entry)) continue;
+        $name = (string)($entry['path'] ?? '');
+        $uniquePaths[$name] = true;
+        $size = max(0, (int)($entry['size'] ?? 0));
+        $totalBytes += $size;
         $rows .= '<tr>'
-            . '<td class="file">' . htmlspecialchars((string)$file, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '</td>'
-            . '<td class="size">' . htmlspecialchars($sizeLabel, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '</td>'
-            . '<td class="date">' . htmlspecialchars((string)($meta['modified_at'] ?? ''), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '</td>'
+            . '<td class="num">' . ($index + 1) . '</td>'
+            . '<td class="file">' . htmlspecialchars($name, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '</td>'
+            . '<td class="size">' . number_format($size / 1048576, 2, ',', ' ') . ' MB</td>'
+            . '<td class="date">' . htmlspecialchars((string)($entry['date'] ?? ''), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '</td>'
+            . '<td class="file">' . htmlspecialchars((string)($entry['zip'] ?? ''), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '</td>'
             . '</tr>';
     }
-
     if ($rows === '') {
-        $rows = '<tr><td colspan="3" class="empty">Brak plików w manifeście.</td></tr>';
+        $rows = '<tr><td colspan="5" class="empty">Brak zarchiwizowanych plików.</td></tr>';
     }
 
-    $html = '<!doctype html>
-'
-        . '<html lang="pl">
-'
-        . '<head>
-'
-        . '<meta charset="utf-8">
-'
-        . '<meta name="viewport" content="width=device-width,initial-scale=1">
-'
-        . '<title>Manifest backupu</title>
-'
-        . '<style>
-'
-        . 'body{font-family:Arial,sans-serif;padding:30px;background:#181818;color:#eee;}
-'
-        . 'h2{margin:0 0 8px;}
-'
-        . '.source{margin:0 0 22px;color:#bbb;overflow-wrap:anywhere;}
-'
-        . 'table{width:100%;border-collapse:collapse;}
-'
-        . 'th,td{padding:10px 12px;border-bottom:1px solid #444;text-align:left;vertical-align:top;}
-'
-        . 'th{background:#252525;position:sticky;top:0;}
-'
-        . 'tr:hover{background:#222;}
-'
-        . 'td.file{overflow-wrap:anywhere;word-break:break-word;}
-'
-        . 'td.size,td.date{white-space:nowrap;}
-'
-        . '.empty{text-align:center;color:#aaa;}
-'
-        . '</style>
-'
-        . '</head>
-'
-        . '<body>
-'
-        . '<h2>Manifest backupu</h2>
-'
-        . '<p class="source">Ścieżka: ' . htmlspecialchars($sourcePath, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '</p>
-'
-        . '<table>
-'
-        . '<thead><tr><th>Plik</th><th>Rozmiar</th><th>Modyfikacja</th></tr></thead>
-'
-        . '<tbody>' . $rows . '</tbody>
-'
-        . '</table>
-'
-        . '</body>
-'
-        . '</html>';
+    $payload = json_encode(
+        ['entries' => $entries, 'runs' => $runs],
+        JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE
+    );
+    if ($payload === false) {
+        throw new RuntimeException('Nie można zakodować danych manifestu.');
+    }
+    // Osadzony JSON nie może zamknąć elementu script przez tekst z nazwy pliku.
+    $payload = str_replace('<', '\\u003C', $payload);
 
-    if (file_put_contents($path, $html, LOCK_EX) === false) {
-        throw new RuntimeException('Nie można zapisać manifestu HTML: ' . $path);
+    $html = '<!doctype html><html lang="pl"><head><meta charset="utf-8">'
+        . '<meta name="viewport" content="width=device-width,initial-scale=1">'
+        . '<title>Manifest backupów — Livello</title>'
+        . '<style>body{font-family:Arial,sans-serif;padding:30px;background:#181818;color:#eee}'
+        . 'h2{margin:0 0 8px}.source{color:#bbb;overflow-wrap:anywhere}'
+        . '.stats{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}'
+        . '.stat{padding:14px 18px;background:#252525;border-radius:10px}'
+        . '.stat strong{display:block;font-size:24px}.stat span{color:#aaa;font-size:13px}'
+        . 'table{width:100%;border-collapse:collapse}th,td{padding:10px 12px;border-bottom:1px solid #444;text-align:left;vertical-align:top}'
+        . 'th{background:#252525;position:sticky;top:0}tr:hover{background:#222}'
+        . '.file{overflow-wrap:anywhere;word-break:break-word}.size,.date,.num{white-space:nowrap}'
+        . '.empty{text-align:center;color:#aaa}</style></head><body>'
+        . '<h2>Narastający manifest backupów</h2>'
+        . '<p class="source">Ścieżka: ' . htmlspecialchars($sourcePath, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '</p>'
+        . '<div class="stats">'
+        . '<div class="stat"><strong>' . count($runs) . '</strong><span>Wykonania backupu</span></div>'
+        . '<div class="stat"><strong>' . count($uniquePaths) . '</strong><span>Unikalne ścieżki plików</span></div>'
+        . '<div class="stat"><strong>' . count($entries) . '</strong><span>Zarchiwizowane wersje plików</span></div>'
+        . '<div class="stat"><strong>' . number_format($totalBytes / 1048576, 2, ',', ' ') . ' MB</strong><span>Suma rozmiarów zapisanych wersji</span></div>'
+        . '</div><table><thead><tr><th>Nr</th><th>Plik</th><th>Rozmiar</th><th>Data zapisu</th><th>Plik kopii / ZIP</th></tr></thead>'
+        . '<tbody>' . $rows . '</tbody></table>'
+        . '<script type="application/json" id="livello-manifest-data">' . $payload . '</script>'
+        . '</body></html>';
+
+    // Zapis przez plik tymczasowy ogranicza ryzyko utraty narastającej ewidencji.
+    $temporary = $path . '.tmp-' . bin2hex(random_bytes(4));
+    if (file_put_contents($temporary, $html, LOCK_EX) === false || !rename($temporary, $path)) {
+        @unlink($temporary);
+        throw new RuntimeException('Nie można zaktualizować manifestu HTML: ' . $path);
     }
 }
 
@@ -1227,7 +1479,7 @@ function outputAndExit(array $response, string $historyJsonPath, string $history
 
         $status = (string)($result['status'] ?? '');
 
-        if (!in_array($status, ['created', 'logged', 'error', 'missing_path'], true)) {
+        if (!in_array($status, ['created', 'limit_reached', 'error', 'missing_path'], true)) {
             continue;
         }
 
@@ -1242,7 +1494,17 @@ function outputAndExit(array $response, string $historyJsonPath, string $history
             'new_files' => (int)($result['new_files'] ?? 0),
             'changed_files' => (int)($result['changed_files'] ?? 0),
             'deleted_files' => (int)($result['deleted_files'] ?? 0),
+        'skipped_scan_size' => (int)($result['skipped_scan_size'] ?? 0),
+        'skipped_backup_size' => (int)($result['skipped_backup_size'] ?? 0),
+        'skipped_total_limit' => (int)($result['skipped_total_limit'] ?? 0),
+        'backup_source_bytes' => (int)($result['backup_source_bytes'] ?? 0),
+        'archived_files' => (int)($result['archived_files'] ?? 0),
+        'pending_files' => (int)($result['pending_files'] ?? 0),
+        'oversized_files' => (int)($result['oversized_files'] ?? 0),
             'zip' => $result['zip'] ?? null,
+            'zips' => $result['zips'] ?? [],
+            'plain_files' => (int)($result['plain_files'] ?? 0),
+            'backup_storage_mode' => $result['backup_storage_mode'] ?? null,
             'message' => $result['message'] ?? '',
         ];
 
@@ -1250,12 +1512,6 @@ function outputAndExit(array $response, string $historyJsonPath, string $history
         appendHistoryJson(
             $historyJsonPath,
             $entry
-        );
-
-        // Wspólna historia HTML wszystkich ścieżek.
-        appendHistoryEntries(
-            $historyHtmlPath,
-            [$entry]
         );
 
         // Dodatkowa historia HTML tylko dla tej konkretnej ścieżki.

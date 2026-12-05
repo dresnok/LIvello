@@ -1,0 +1,848 @@
+[2026-11-03 16:59:22] [INFO] APP START
+[2026-11-03 16:59:22] [INFO] BaseDirectory: C:\Users\fasjola\Desktop\LocalBackup3\publish\
+[2026-11-03 16:59:22] [INFO] CurrentDirectory: C:\Users\fasjola\Desktop\LocalBackup3\publish
+[2026-11-03 16:59:22] [INFO] OS: Microsoft Windows NT 10.0.19045.0
+[2026-11-03 16:59:22] [INFO] PHP path: C:\Users\fasjola\Desktop\LocalBackup3\publish\php\php.exe
+[2026-11-03 16:59:22] [INFO] PHP exists: True
+[2026-11-03 16:59:22] [INFO] WWW path: C:\Users\fasjola\Desktop\LocalBackup3\publish\www
+[2026-11-03 16:59:22] [INFO] WWW exists: True
+[2026-11-03 16:59:23] [INFO] Selected port: 8899
+[2026-11-03 16:59:23] [INFO] Server URL: http://127.0.0.1:8899/
+[2026-11-03 16:59:23] [INFO] Starting PHP server...
+[2026-11-03 16:59:23] [INFO] PHP arguments: -S 127.0.0.1:8899 -t "C:\Users\fasjola\Desktop\LocalBackup3\publish\www"
+[2026-11-03 16:59:23] [INFO] PHP process started. PID: 1160
+[2026-11-03 16:59:23] [INFO] Waiting for PHP server...
+[2026-11-03 16:59:23] [INFO] Server check attempt 1: http://127.0.0.1:8899/
+[2026-11-03 16:59:25] [ERROR] Server check failed attempt 1.
+System.Threading.Tasks.TaskCanceledException: The request was canceled due to the configured HttpClient.Timeout of 1 seconds elapsing.
+ ---> System.TimeoutException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Livello.Program.WaitForServer(String url, Int32 timeoutMs) in C:\Users\fasjola\Desktop\LocalBackup3\Program.cs:line 373
+[2026-11-03 16:59:25] [INFO] Server check attempt 2: http://127.0.0.1:8899/
+[2026-11-03 16:59:26] [ERROR] [PHP ERR] [Tue Nov  3 16:59:26 2026] PHP 8.5.5 Development Server (http://127.0.0.1:8899) started
+[2026-11-03 16:59:26] [ERROR] Server check failed attempt 2.
+System.Threading.Tasks.TaskCanceledException: The request was canceled due to the configured HttpClient.Timeout of 1 seconds elapsing.
+ ---> System.TimeoutException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Livello.Program.WaitForServer(String url, Int32 timeoutMs) in C:\Users\fasjola\Desktop\LocalBackup3\Program.cs:line 373
+[2026-11-03 16:59:26] [ERROR] [PHP ERR] [Tue Nov  3 16:59:26 2026] 127.0.0.1:61520 Accepted
+[2026-11-03 16:59:27] [INFO] Server check attempt 3: http://127.0.0.1:8899/
+[2026-11-03 16:59:27] [ERROR] [PHP ERR] [Tue Nov  3 16:59:27 2026] 127.0.0.1:61520 [200]: GET /
+[2026-11-03 16:59:27] [ERROR] [PHP ERR] [Tue Nov  3 16:59:27 2026] 127.0.0.1:61520 Closing
+[2026-11-03 16:59:27] [INFO] Server response: 200 OK
+[2026-11-03 16:59:27] [INFO] PHP server responded OK.
+[2026-11-03 16:59:35] [ERROR] [PHP ERR] [Tue Nov  3 16:59:35 2026] 127.0.0.1:61526 Accepted
+[2026-11-03 16:59:35] [ERROR] [PHP ERR] [Tue Nov  3 16:59:35 2026] 127.0.0.1:61527 Accepted
+[2026-11-03 16:59:35] [ERROR] [PHP ERR] [Tue Nov  3 16:59:35 2026] 127.0.0.1:61526 [200]: GET /
+[2026-11-03 16:59:35] [ERROR] [PHP ERR] [Tue Nov  3 16:59:35 2026] 127.0.0.1:61526 Closing
+[2026-11-03 16:59:36] [ERROR] [PHP ERR] [Tue Nov  3 16:59:36 2026] 127.0.0.1:61529 Accepted
+[2026-11-03 16:59:36] [ERROR] [PHP ERR] [Tue Nov  3 16:59:36 2026] 127.0.0.1:61527 [200]: GET /assets/index-DLB3dpMR.js
+[2026-11-03 16:59:36] [ERROR] [PHP ERR] [Tue Nov  3 16:59:36 2026] 127.0.0.1:61529 [200]: GET /assets/index-Cuuos_4p.css
+[2026-11-03 16:59:36] [ERROR] [PHP ERR] [Tue Nov  3 16:59:36 2026] 127.0.0.1:61527 Closing
+[2026-11-03 16:59:36] [ERROR] [PHP ERR] [Tue Nov  3 16:59:36 2026] 127.0.0.1:61529 Closing
+[2026-11-03 16:59:36] [ERROR] [PHP ERR] [Tue Nov  3 16:59:36 2026] 127.0.0.1:61531 Accepted
+[2026-11-03 16:59:36] [ERROR] [PHP ERR] [Tue Nov  3 16:59:36 2026] 127.0.0.1:61531 [200]: GET /assets/fast-backup-background-CGc8LwbO.jpg
+[2026-11-03 16:59:36] [ERROR] [PHP ERR] [Tue Nov  3 16:59:36 2026] 127.0.0.1:61531 Closing
+[2026-11-03 16:59:36] [ERROR] [PHP ERR] [Tue Nov  3 16:59:36 2026] 127.0.0.1:61534 Accepted
+[2026-11-03 16:59:37] [ERROR] [PHP ERR] [Tue Nov  3 16:59:37 2026] 127.0.0.1:61534 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 16:59:37] [ERROR] [PHP ERR] [Tue Nov  3 16:59:37 2026] 127.0.0.1:61534 Closing
+[2026-11-03 16:59:37] [ERROR] [PHP ERR] [Tue Nov  3 16:59:37 2026] 127.0.0.1:61535 Accepted
+[2026-11-03 16:59:37] [ERROR] [PHP ERR] [Tue Nov  3 16:59:37 2026] 127.0.0.1:61535 [200]: GET /api/data/cursor-1.png
+[2026-11-03 16:59:37] [ERROR] [PHP ERR] [Tue Nov  3 16:59:37 2026] 127.0.0.1:61535 Closing
+[2026-11-03 16:59:37] [ERROR] [PHP ERR] [Tue Nov  3 16:59:37 2026] 127.0.0.1:61536 Accepted
+[2026-11-03 16:59:37] [ERROR] [PHP ERR] [Tue Nov  3 16:59:37 2026] 127.0.0.1:61536 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 16:59:37] [ERROR] [PHP ERR] [Tue Nov  3 16:59:37 2026] 127.0.0.1:61536 Closing
+[2026-11-03 16:59:38] [INFO] Livello tick: navigation-completed
+[2026-11-03 16:59:38] [ERROR] [PHP ERR] [Tue Nov  3 16:59:38 2026] 127.0.0.1:61537 Accepted
+[2026-11-03 16:59:38] [ERROR] [PHP ERR] [Tue Nov  3 16:59:38 2026] 127.0.0.1:61537 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 16:59:38] [ERROR] [PHP ERR] [Tue Nov  3 16:59:38 2026] 127.0.0.1:61537 Closing
+[2026-11-03 16:59:38] [ERROR] [PHP ERR] [Tue Nov  3 16:59:38 2026] 127.0.0.1:61538 Accepted
+[2026-11-03 16:59:38] [ERROR] [PHP ERR] [Tue Nov  3 16:59:38 2026] 127.0.0.1:61538 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 16:59:38] [ERROR] [PHP ERR] [Tue Nov  3 16:59:38 2026] 127.0.0.1:61538 Closing
+[2026-11-03 16:59:38] [ERROR] [PHP ERR] [Tue Nov  3 16:59:38 2026] 127.0.0.1:61539 Accepted
+[2026-11-03 16:59:38] [ERROR] [PHP ERR] [Tue Nov  3 16:59:38 2026] 127.0.0.1:61539 [200]: GET /api/data/fast-backup.php
+[2026-11-03 16:59:38] [ERROR] [PHP ERR] [Tue Nov  3 16:59:38 2026] 127.0.0.1:61539 Closing
+[2026-11-03 16:59:38] [ERROR] [PHP ERR] [Tue Nov  3 16:59:38 2026] 127.0.0.1:61540 Accepted
+[2026-11-03 16:59:38] [ERROR] [PHP ERR] [Tue Nov  3 16:59:38 2026] 127.0.0.1:61540 [200]: GET /api/data/fast-backup.php
+[2026-11-03 16:59:38] [ERROR] [PHP ERR] [Tue Nov  3 16:59:38 2026] 127.0.0.1:61540 Closing
+[2026-11-03 16:59:46] [ERROR] [PHP ERR] [Tue Nov  3 16:59:46 2026] 127.0.0.1:61542 Accepted
+[2026-11-03 16:59:46] [ERROR] [PHP ERR] [Tue Nov  3 16:59:46 2026] 127.0.0.1:61542 [500]: POST /api/data/fast-backup-config-api.php
+[2026-11-03 16:59:46] [ERROR] [PHP ERR] [Tue Nov  3 16:59:46 2026] 127.0.0.1:61542 Closing
+[2026-11-03 17:01:46] [ERROR] [PHP ERR] [Tue Nov  3 17:01:46 2026] 127.0.0.1:61554 Accepted
+[2026-11-03 17:01:46] [ERROR] [PHP ERR] [Tue Nov  3 17:01:46 2026] 127.0.0.1:61555 Accepted
+[2026-11-03 17:01:46] [ERROR] [PHP ERR] [Tue Nov  3 17:01:46 2026] 127.0.0.1:61554 [200]: GET /
+[2026-11-03 17:01:46] [ERROR] [PHP ERR] [Tue Nov  3 17:01:46 2026] 127.0.0.1:61554 Closing
+[2026-11-03 17:01:46] [ERROR] [PHP ERR] [Tue Nov  3 17:01:46 2026] 127.0.0.1:61556 Accepted
+[2026-11-03 17:01:46] [ERROR] [PHP ERR] [Tue Nov  3 17:01:46 2026] 127.0.0.1:61555 [200]: GET /assets/index-DLB3dpMR.js
+[2026-11-03 17:01:46] [ERROR] [PHP ERR] [Tue Nov  3 17:01:46 2026] 127.0.0.1:61556 [200]: GET /assets/index-Cuuos_4p.css
+[2026-11-03 17:01:46] [ERROR] [PHP ERR] [Tue Nov  3 17:01:46 2026] 127.0.0.1:61555 Closing
+[2026-11-03 17:01:46] [ERROR] [PHP ERR] [Tue Nov  3 17:01:46 2026] 127.0.0.1:61556 Closing
+[2026-11-03 17:01:46] [ERROR] [PHP ERR] [Tue Nov  3 17:01:46 2026] 127.0.0.1:61557 Accepted
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61557 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61557 Closing
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61558 Accepted
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61559 Accepted
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61558 [200]: GET /assets/fast-backup-background-CGc8LwbO.jpg
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61559 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61558 Closing
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61559 Closing
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61560 Accepted
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61560 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61560 Closing
+[2026-11-03 17:01:47] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61561 Accepted
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61561 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61561 Closing
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61562 Accepted
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61562 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61562 Closing
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61563 Accepted
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61563 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61563 Closing
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61564 Accepted
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61564 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:01:47] [ERROR] [PHP ERR] [Tue Nov  3 17:01:47 2026] 127.0.0.1:61564 Closing
+[2026-11-03 17:01:49] [ERROR] [PHP ERR] [Tue Nov  3 17:01:49 2026] 127.0.0.1:61566 Accepted
+[2026-11-03 17:01:49] [ERROR] [PHP ERR] [Tue Nov  3 17:01:49 2026] 127.0.0.1:61566 [500]: POST /api/data/fast-backup-config-api.php
+[2026-11-03 17:01:49] [ERROR] [PHP ERR] [Tue Nov  3 17:01:49 2026] 127.0.0.1:61566 Closing
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61571 Accepted
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61572 Accepted
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61571 [200]: GET /
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61571 Closing
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61573 Accepted
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61572 [200]: GET /assets/index-yTnhcQaJ.js
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61573 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61572 Closing
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61573 Closing
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61574 Accepted
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61574 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61574 Closing
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61575 Accepted
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61575 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61575 Closing
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61576 Accepted
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61576 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61576 Closing
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61577 Accepted
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61577 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61577 Closing
+[2026-11-03 17:02:56] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61578 Accepted
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61579 Accepted
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61579 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61579 Closing
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61578 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61578 Closing
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61580 Accepted
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61580 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61580 Closing
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61581 Accepted
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61581 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:02:56] [ERROR] [PHP ERR] [Tue Nov  3 17:02:56 2026] 127.0.0.1:61581 Closing
+[2026-11-03 17:03:02] [ERROR] [PHP ERR] [Tue Nov  3 17:03:02 2026] 127.0.0.1:61582 Accepted
+[2026-11-03 17:03:02] [ERROR] [PHP ERR] [Tue Nov  3 17:03:02 2026] 127.0.0.1:61582 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:03:02] [ERROR] [PHP ERR] [Tue Nov  3 17:03:02 2026] 127.0.0.1:61582 Closing
+[2026-11-03 17:03:11] [ERROR] [PHP ERR] [Tue Nov  3 17:03:11 2026] 127.0.0.1:61585 Accepted
+[2026-11-03 17:03:11] [ERROR] [PHP ERR] [Tue Nov  3 17:03:11 2026] 127.0.0.1:61585 [500]: POST /api/data/fast-backup-config-api.php
+[2026-11-03 17:03:11] [ERROR] [PHP ERR] [Tue Nov  3 17:03:11 2026] 127.0.0.1:61585 Closing
+[2026-11-03 17:04:35] [INFO] Livello tick: timer
+[2026-11-03 17:04:35] [ERROR] [PHP ERR] [Tue Nov  3 17:04:35 2026] 127.0.0.1:61591 Accepted
+[2026-11-03 17:04:35] [ERROR] [PHP ERR] [Tue Nov  3 17:04:35 2026] 127.0.0.1:61591 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:04:35] [ERROR] [PHP ERR] [Tue Nov  3 17:04:35 2026] 127.0.0.1:61591 Closing
+[2026-11-03 17:04:35] [ERROR] [PHP ERR] [Tue Nov  3 17:04:35 2026] 127.0.0.1:61592 Accepted
+[2026-11-03 17:04:35] [ERROR] [PHP ERR] [Tue Nov  3 17:04:35 2026] 127.0.0.1:61592 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:04:35] [ERROR] [PHP ERR] [Tue Nov  3 17:04:35 2026] 127.0.0.1:61592 Closing
+[2026-11-03 17:09:35] [INFO] Livello tick: timer
+[2026-11-03 17:09:35] [ERROR] [PHP ERR] [Tue Nov  3 17:09:35 2026] 127.0.0.1:61601 Accepted
+[2026-11-03 17:09:35] [ERROR] [PHP ERR] [Tue Nov  3 17:09:35 2026] 127.0.0.1:61601 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:09:35] [ERROR] [PHP ERR] [Tue Nov  3 17:09:35 2026] 127.0.0.1:61601 Closing
+[2026-11-03 17:09:35] [ERROR] [PHP ERR] [Tue Nov  3 17:09:35 2026] 127.0.0.1:61602 Accepted
+[2026-11-03 17:09:35] [ERROR] [PHP ERR] [Tue Nov  3 17:09:35 2026] 127.0.0.1:61602 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:09:35] [ERROR] [PHP ERR] [Tue Nov  3 17:09:35 2026] 127.0.0.1:61602 Closing
+[2026-11-03 17:14:35] [INFO] Livello tick: timer
+[2026-11-03 17:14:35] [ERROR] [PHP ERR] [Tue Nov  3 17:14:35 2026] 127.0.0.1:61605 Accepted
+[2026-11-03 17:14:35] [ERROR] [PHP ERR] [Tue Nov  3 17:14:35 2026] 127.0.0.1:61605 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:14:35] [ERROR] [PHP ERR] [Tue Nov  3 17:14:35 2026] 127.0.0.1:61605 Closing
+[2026-11-03 17:14:35] [ERROR] [PHP ERR] [Tue Nov  3 17:14:35 2026] 127.0.0.1:61606 Accepted
+[2026-11-03 17:14:35] [ERROR] [PHP ERR] [Tue Nov  3 17:14:35 2026] 127.0.0.1:61606 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:14:35] [ERROR] [PHP ERR] [Tue Nov  3 17:14:35 2026] 127.0.0.1:61606 Closing
+[2026-11-03 17:19:35] [INFO] Livello tick: timer
+[2026-11-03 17:19:35] [ERROR] [PHP ERR] [Tue Nov  3 17:19:35 2026] 127.0.0.1:61619 Accepted
+[2026-11-03 17:19:35] [ERROR] [PHP ERR] [Tue Nov  3 17:19:35 2026] 127.0.0.1:61619 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:19:35] [ERROR] [PHP ERR] [Tue Nov  3 17:19:35 2026] 127.0.0.1:61619 Closing
+[2026-11-03 17:19:35] [ERROR] [PHP ERR] [Tue Nov  3 17:19:35 2026] 127.0.0.1:61620 Accepted
+[2026-11-03 17:19:35] [ERROR] [PHP ERR] [Tue Nov  3 17:19:35 2026] 127.0.0.1:61620 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:19:35] [ERROR] [PHP ERR] [Tue Nov  3 17:19:35 2026] 127.0.0.1:61620 Closing
+[2026-11-03 17:24:35] [INFO] Livello tick: timer
+[2026-11-03 17:24:35] [ERROR] [PHP ERR] [Tue Nov  3 17:24:35 2026] 127.0.0.1:61660 Accepted
+[2026-11-03 17:24:35] [ERROR] [PHP ERR] [Tue Nov  3 17:24:35 2026] 127.0.0.1:61660 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:24:35] [ERROR] [PHP ERR] [Tue Nov  3 17:24:35 2026] 127.0.0.1:61660 Closing
+[2026-11-03 17:24:35] [ERROR] [PHP ERR] [Tue Nov  3 17:24:35 2026] 127.0.0.1:61661 Accepted
+[2026-11-03 17:24:35] [ERROR] [PHP ERR] [Tue Nov  3 17:24:35 2026] 127.0.0.1:61661 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:24:35] [ERROR] [PHP ERR] [Tue Nov  3 17:24:35 2026] 127.0.0.1:61661 Closing
+[2026-11-03 17:26:32] [ERROR] [PHP ERR] [Tue Nov  3 17:26:32 2026] 127.0.0.1:61693 Accepted
+[2026-11-03 17:26:32] [ERROR] [PHP ERR] [Tue Nov  3 17:26:32 2026] 127.0.0.1:61693 [500]: POST /api/data/fast-backup-config-api.php
+[2026-11-03 17:26:32] [ERROR] [PHP ERR] [Tue Nov  3 17:26:32 2026] 127.0.0.1:61693 Closing
+[2026-11-03 17:26:34] [INFO] Stopping PHP server...
+[2026-11-03 17:26:34] [INFO] PHP server stopped.
+[2026-11-03 17:26:35] [INFO] APP START
+[2026-11-03 17:26:35] [INFO] BaseDirectory: C:\Users\fasjola\Desktop\LocalBackup3\publish\
+[2026-11-03 17:26:35] [INFO] CurrentDirectory: C:\Users\fasjola\Desktop\LocalBackup3\publish
+[2026-11-03 17:26:35] [INFO] OS: Microsoft Windows NT 10.0.19045.0
+[2026-11-03 17:26:35] [INFO] PHP path: C:\Users\fasjola\Desktop\LocalBackup3\publish\php\php.exe
+[2026-11-03 17:26:35] [INFO] PHP exists: True
+[2026-11-03 17:26:35] [INFO] WWW path: C:\Users\fasjola\Desktop\LocalBackup3\publish\www
+[2026-11-03 17:26:35] [INFO] WWW exists: True
+[2026-11-03 17:26:35] [INFO] Selected port: 8899
+[2026-11-03 17:26:35] [INFO] Server URL: http://127.0.0.1:8899/
+[2026-11-03 17:26:35] [INFO] Starting PHP server...
+[2026-11-03 17:26:35] [INFO] PHP arguments: -S 127.0.0.1:8899 -t "C:\Users\fasjola\Desktop\LocalBackup3\publish\www"
+[2026-11-03 17:26:35] [INFO] PHP process started. PID: 7368
+[2026-11-03 17:26:35] [INFO] Waiting for PHP server...
+[2026-11-03 17:26:35] [INFO] Server check attempt 1: http://127.0.0.1:8899/
+[2026-11-03 17:26:35] [ERROR] [PHP ERR] [Tue Nov  3 17:26:35 2026] PHP 8.5.5 Development Server (http://127.0.0.1:8899) started
+[2026-11-03 17:26:36] [ERROR] [PHP ERR] [Tue Nov  3 17:26:36 2026] 127.0.0.1:61694 Accepted
+[2026-11-03 17:26:36] [ERROR] [PHP ERR] [Tue Nov  3 17:26:36 2026] 127.0.0.1:61694 [200]: GET /
+[2026-11-03 17:26:36] [ERROR] [PHP ERR] [Tue Nov  3 17:26:36 2026] 127.0.0.1:61694 Closing
+[2026-11-03 17:26:36] [INFO] Server response: 200 OK
+[2026-11-03 17:26:36] [INFO] PHP server responded OK.
+[2026-11-03 17:26:36] [ERROR] [PHP ERR] [Tue Nov  3 17:26:36 2026] 127.0.0.1:61695 Accepted
+[2026-11-03 17:26:36] [ERROR] [PHP ERR] [Tue Nov  3 17:26:36 2026] 127.0.0.1:61696 Accepted
+[2026-11-03 17:26:36] [ERROR] [PHP ERR] [Tue Nov  3 17:26:36 2026] 127.0.0.1:61695 [200]: GET /
+[2026-11-03 17:26:36] [ERROR] [PHP ERR] [Tue Nov  3 17:26:36 2026] 127.0.0.1:61695 Closing
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61696 [200]: GET /assets/index-yTnhcQaJ.js
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61696 Closing
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61697 Accepted
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61697 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61697 Closing
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61698 Accepted
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61698 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61698 Closing
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61699 Accepted
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61699 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61699 Closing
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61700 Accepted
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61700 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61700 Closing
+[2026-11-03 17:26:37] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61701 Accepted
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61701 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61701 Closing
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61702 Accepted
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61702 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61702 Closing
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61703 Accepted
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61703 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61703 Closing
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61704 Accepted
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61704 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61704 Closing
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61705 Accepted
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61705 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:26:37] [ERROR] [PHP ERR] [Tue Nov  3 17:26:37 2026] 127.0.0.1:61705 Closing
+[2026-11-03 17:26:43] [ERROR] [PHP ERR] [Tue Nov  3 17:26:43 2026] 127.0.0.1:61709 Accepted
+[2026-11-03 17:26:43] [ERROR] [PHP ERR] [Tue Nov  3 17:26:43 2026] 127.0.0.1:61709 [200]: POST /api/data/fast-backup-config-api.php
+[2026-11-03 17:26:43] [ERROR] [PHP ERR] [Tue Nov  3 17:26:43 2026] 127.0.0.1:61709 Closing
+[2026-11-03 17:26:43] [ERROR] [PHP ERR] [Tue Nov  3 17:26:43 2026] 127.0.0.1:61710 Accepted
+[2026-11-03 17:26:43] [ERROR] [PHP ERR] [Tue Nov  3 17:26:43 2026] 127.0.0.1:61710 [404]: GET /assets/api/data/fast-backup-background.jpg?t=1793723203 - No such file or directory
+[2026-11-03 17:26:43] [ERROR] [PHP ERR] [Tue Nov  3 17:26:43 2026] 127.0.0.1:61710 Closing
+[2026-11-03 17:26:46] [ERROR] [PHP ERR] [Tue Nov  3 17:26:46 2026] 127.0.0.1:61711 Accepted
+[2026-11-03 17:26:46] [ERROR] [PHP ERR] [Tue Nov  3 17:26:46 2026] 127.0.0.1:61711 [200]: POST /api/data/fast-backup-config-api.php
+[2026-11-03 17:26:46] [ERROR] [PHP ERR] [Tue Nov  3 17:26:46 2026] 127.0.0.1:61711 Closing
+[2026-11-03 17:26:46] [ERROR] [PHP ERR] [Tue Nov  3 17:26:46 2026] 127.0.0.1:61712 Accepted
+[2026-11-03 17:26:46] [ERROR] [PHP ERR] [Tue Nov  3 17:26:46 2026] 127.0.0.1:61712 [404]: GET /assets/api/data/fast-backup-background.jpg?t=1793723206 - No such file or directory
+[2026-11-03 17:26:46] [ERROR] [PHP ERR] [Tue Nov  3 17:26:46 2026] 127.0.0.1:61712 Closing
+[2026-11-03 17:26:51] [ERROR] [PHP ERR] [Tue Nov  3 17:26:51 2026] 127.0.0.1:61713 Accepted
+[2026-11-03 17:26:51] [ERROR] [PHP ERR] [Tue Nov  3 17:26:51 2026] 127.0.0.1:61713 [200]: POST /api/data/fast-backup-config-api.php
+[2026-11-03 17:26:51] [ERROR] [PHP ERR] [Tue Nov  3 17:26:51 2026] 127.0.0.1:61713 Closing
+[2026-11-03 17:26:51] [ERROR] [PHP ERR] [Tue Nov  3 17:26:51 2026] 127.0.0.1:61714 Accepted
+[2026-11-03 17:26:51] [ERROR] [PHP ERR] [Tue Nov  3 17:26:51 2026] 127.0.0.1:61714 [404]: GET /assets/api/data/fast-backup-background.jpg?t=1793723211 - No such file or directory
+[2026-11-03 17:26:51] [ERROR] [PHP ERR] [Tue Nov  3 17:26:51 2026] 127.0.0.1:61714 Closing
+[2026-11-03 17:27:26] [ERROR] [PHP ERR] [Tue Nov  3 17:27:26 2026] 127.0.0.1:61733 Accepted
+[2026-11-03 17:27:26] [ERROR] [PHP ERR] [Tue Nov  3 17:27:26 2026] 127.0.0.1:61733 [404]: GET /assets/api/data/fast-backup-background.jpg?t=1793723211 - No such file or directory
+[2026-11-03 17:27:26] [ERROR] [PHP ERR] [Tue Nov  3 17:27:26 2026] 127.0.0.1:61733 Closing
+[2026-11-03 17:27:28] [ERROR] [PHP ERR] [Tue Nov  3 17:27:28 2026] 127.0.0.1:61739 Accepted
+[2026-11-03 17:27:28] [ERROR] [PHP ERR] [Tue Nov  3 17:27:28 2026] 127.0.0.1:61739 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:27:28] [ERROR] [PHP ERR] [Tue Nov  3 17:27:28 2026] 127.0.0.1:61739 Closing
+[2026-11-03 17:27:28] [ERROR] [PHP ERR] [Tue Nov  3 17:27:28 2026] 127.0.0.1:61740 Accepted
+[2026-11-03 17:27:28] [ERROR] [PHP ERR] [Tue Nov  3 17:27:28 2026] 127.0.0.1:61740 [200]: GET /.well-known/appspecific/com.chrome.devtools.json
+[2026-11-03 17:27:28] [ERROR] [PHP ERR] [Tue Nov  3 17:27:28 2026] 127.0.0.1:61740 Closing
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61779 Accepted
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61780 Accepted
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61779 [200]: GET /
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61779 Closing
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61780 [200]: GET /assets/index-yTnhcQaJ.js
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61780 Closing
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61781 Accepted
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61781 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61781 Closing
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61782 Accepted
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61782 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61782 Closing
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61783 Accepted
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61783 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61783 Closing
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61784 Accepted
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61784 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61784 Closing
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61785 Accepted
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61785 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61785 Closing
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61786 Accepted
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61786 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61786 Closing
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61787 Accepted
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61787 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61787 Closing
+[2026-11-03 17:27:36] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61788 Accepted
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61788 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61788 Closing
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61789 Accepted
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61789 [200]: GET /.well-known/appspecific/com.chrome.devtools.json
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61789 Closing
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61790 Accepted
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61790 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:27:36] [ERROR] [PHP ERR] [Tue Nov  3 17:27:36 2026] 127.0.0.1:61790 Closing
+[2026-11-03 17:27:49] [ERROR] [PHP ERR] [Tue Nov  3 17:27:49 2026] 127.0.0.1:61844 Accepted
+[2026-11-03 17:27:49] [ERROR] [PHP ERR] [Tue Nov  3 17:27:49 2026] 127.0.0.1:61844 [200]: POST /api/data/fast-backup-config-api.php
+[2026-11-03 17:27:49] [ERROR] [PHP ERR] [Tue Nov  3 17:27:49 2026] 127.0.0.1:61844 Closing
+[2026-11-03 17:27:49] [ERROR] [PHP ERR] [Tue Nov  3 17:27:49 2026] 127.0.0.1:61845 Accepted
+[2026-11-03 17:27:49] [ERROR] [PHP ERR] [Tue Nov  3 17:27:49 2026] 127.0.0.1:61845 [404]: GET /assets/api/data/fast-backup-background.jpg?t=1793723269 - No such file or directory
+[2026-11-03 17:27:49] [ERROR] [PHP ERR] [Tue Nov  3 17:27:49 2026] 127.0.0.1:61845 Closing
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62043 Accepted
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62043 [404]: GET /assets/api/data/fast-backup-background.jpg?t=1793723269 - No such file or directory
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62043 Closing
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62044 Accepted
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62045 Accepted
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62044 [200]: GET /
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62044 Closing
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62046 Accepted
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62045 [200]: GET /assets/index-yTnhcQaJ.js
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62046 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62045 Closing
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62046 Closing
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62047 Accepted
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62047 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62047 Closing
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62048 Accepted
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62048 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62048 Closing
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62049 Accepted
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62049 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:28:38] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62049 Closing
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62050 Accepted
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62050 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62050 Closing
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62051 Accepted
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62051 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62051 Closing
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62052 Accepted
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62052 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62052 Closing
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62053 Accepted
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62053 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62053 Closing
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62054 Accepted
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62054 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62054 Closing
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62055 Accepted
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62055 [200]: GET /.well-known/appspecific/com.chrome.devtools.json
+[2026-11-03 17:28:38] [ERROR] [PHP ERR] [Tue Nov  3 17:28:38 2026] 127.0.0.1:62055 Closing
+[2026-11-03 17:28:48] [ERROR] [PHP ERR] [Tue Nov  3 17:28:48 2026] 127.0.0.1:62098 Accepted
+[2026-11-03 17:28:48] [ERROR] [PHP ERR] [Tue Nov  3 17:28:48 2026] 127.0.0.1:62098 [200]: POST /api/data/fast-backup-config-api.php
+[2026-11-03 17:28:48] [ERROR] [PHP ERR] [Tue Nov  3 17:28:48 2026] 127.0.0.1:62098 Closing
+[2026-11-03 17:28:48] [ERROR] [PHP ERR] [Tue Nov  3 17:28:48 2026] 127.0.0.1:62099 Accepted
+[2026-11-03 17:28:48] [ERROR] [PHP ERR] [Tue Nov  3 17:28:48 2026] 127.0.0.1:62099 [404]: GET /assets/api/data/fast-backup-background.jpg?t=1793723328 - No such file or directory
+[2026-11-03 17:28:48] [ERROR] [PHP ERR] [Tue Nov  3 17:28:48 2026] 127.0.0.1:62099 Closing
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62108 Accepted
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62108 [404]: GET /assets/api/data/fast-backup-background.jpg?t=1793723328 - No such file or directory
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62108 Closing
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62109 Accepted
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62110 Accepted
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62109 [200]: GET /
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62109 Closing
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62111 Accepted
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62110 [200]: GET /assets/index-yTnhcQaJ.js
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62111 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62110 Closing
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62111 Closing
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62112 Accepted
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62113 Accepted
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62112 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62113 [200]: GET /.well-known/appspecific/com.chrome.devtools.json
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62113 Closing
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62112 Closing
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62114 Accepted
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62114 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62114 Closing
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62115 Accepted
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62115 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62115 Closing
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62116 Accepted
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62116 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62116 Closing
+[2026-11-03 17:28:50] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62117 Accepted
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62117 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62117 Closing
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62118 Accepted
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62118 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62118 Closing
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62119 Accepted
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62119 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62119 Closing
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62120 Accepted
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62120 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:28:50] [ERROR] [PHP ERR] [Tue Nov  3 17:28:50 2026] 127.0.0.1:62120 Closing
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62193 Accepted
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62194 Accepted
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62193 [200]: GET /
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62193 Closing
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62195 Accepted
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62194 [200]: GET /assets/index-yTnhcQaJ.js
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62194 Closing
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62195 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62195 Closing
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62196 Accepted
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62196 [200]: GET /.well-known/appspecific/com.chrome.devtools.json
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62196 Closing
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62197 Accepted
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62197 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62197 Closing
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62198 Accepted
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62198 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62198 Closing
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62199 Accepted
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62199 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62199 Closing
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62200 Accepted
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62200 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62200 Closing
+[2026-11-03 17:29:08] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62201 Accepted
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62202 Accepted
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62201 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62201 Closing
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62202 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62202 Closing
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62203 Accepted
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62203 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62203 Closing
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62204 Accepted
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62204 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:08] [ERROR] [PHP ERR] [Tue Nov  3 17:29:08 2026] 127.0.0.1:62204 Closing
+[2026-11-03 17:29:09] [INFO] Stopping PHP server...
+[2026-11-03 17:29:09] [ERROR] PHP process exited. ExitCode: -1
+[2026-11-03 17:29:09] [INFO] PHP server stopped.
+[2026-11-03 17:29:15] [INFO] APP START
+[2026-11-03 17:29:15] [INFO] BaseDirectory: C:\Users\fasjola\Desktop\LocalBackup3\publish\
+[2026-11-03 17:29:15] [INFO] CurrentDirectory: C:\Users\fasjola\Desktop\LocalBackup3\publish
+[2026-11-03 17:29:15] [INFO] OS: Microsoft Windows NT 10.0.19045.0
+[2026-11-03 17:29:15] [INFO] PHP path: C:\Users\fasjola\Desktop\LocalBackup3\publish\php\php.exe
+[2026-11-03 17:29:15] [INFO] PHP exists: True
+[2026-11-03 17:29:15] [INFO] WWW path: C:\Users\fasjola\Desktop\LocalBackup3\publish\www
+[2026-11-03 17:29:15] [INFO] WWW exists: True
+[2026-11-03 17:29:15] [INFO] Selected port: 8899
+[2026-11-03 17:29:15] [INFO] Server URL: http://127.0.0.1:8899/
+[2026-11-03 17:29:15] [INFO] Starting PHP server...
+[2026-11-03 17:29:15] [INFO] PHP arguments: -S 127.0.0.1:8899 -t "C:\Users\fasjola\Desktop\LocalBackup3\publish\www"
+[2026-11-03 17:29:15] [INFO] PHP process started. PID: 5380
+[2026-11-03 17:29:15] [INFO] Waiting for PHP server...
+[2026-11-03 17:29:15] [INFO] Server check attempt 1: http://127.0.0.1:8899/
+[2026-11-03 17:29:15] [ERROR] [PHP ERR] [Tue Nov  3 17:29:15 2026] PHP 8.5.5 Development Server (http://127.0.0.1:8899) started
+[2026-11-03 17:29:16] [ERROR] [PHP ERR] [Tue Nov  3 17:29:16 2026] 127.0.0.1:62209 Accepted
+[2026-11-03 17:29:16] [ERROR] [PHP ERR] [Tue Nov  3 17:29:16 2026] 127.0.0.1:62209 [200]: GET /
+[2026-11-03 17:29:16] [ERROR] [PHP ERR] [Tue Nov  3 17:29:16 2026] 127.0.0.1:62209 Closing
+[2026-11-03 17:29:16] [INFO] Server response: 200 OK
+[2026-11-03 17:29:16] [INFO] PHP server responded OK.
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62210 Accepted
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62210 [200]: GET /
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62210 Closing
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62211 Accepted
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62211 [200]: GET /assets/index-yTnhcQaJ.js
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62211 Closing
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62214 Accepted
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62214 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62214 Closing
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62216 Accepted
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62216 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62216 Closing
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62217 Accepted
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62218 Accepted
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62217 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62218 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62218 Closing
+[2026-11-03 17:29:17] [ERROR] [PHP ERR] [Tue Nov  3 17:29:17 2026] 127.0.0.1:62217 Closing
+[2026-11-03 17:29:18] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62219 Accepted
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62219 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62219 Closing
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62220 Accepted
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62220 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62220 Closing
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62221 Accepted
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62221 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62221 Closing
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62222 Accepted
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62222 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62222 Closing
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62223 Accepted
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62223 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:18] [ERROR] [PHP ERR] [Tue Nov  3 17:29:18 2026] 127.0.0.1:62223 Closing
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62224 Accepted
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62225 Accepted
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62224 [200]: GET /
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62224 Closing
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62226 Accepted
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62225 [200]: GET /assets/index-yTnhcQaJ.js
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62226 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62225 Closing
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62226 Closing
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62227 Accepted
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62227 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62227 Closing
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62228 Accepted
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62228 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62228 Closing
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62229 Accepted
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62229 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62229 Closing
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62230 Accepted
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62230 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62230 Closing
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62231 Accepted
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62231 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62231 Closing
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62232 Accepted
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62232 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62232 Closing
+[2026-11-03 17:29:20] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62233 Accepted
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62233 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62233 Closing
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62234 Accepted
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62234 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:20] [ERROR] [PHP ERR] [Tue Nov  3 17:29:20 2026] 127.0.0.1:62234 Closing
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62235 Accepted
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62236 Accepted
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62235 [200]: GET /
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62235 Closing
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62237 Accepted
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62236 [200]: GET /assets/index-yTnhcQaJ.js
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62237 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62236 Closing
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62237 Closing
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62240 Accepted
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62240 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62240 Closing
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62241 Accepted
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62242 Accepted
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62241 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62242 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62242 Closing
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62241 Closing
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62243 Accepted
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62243 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62243 Closing
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62244 Accepted
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62244 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62244 Closing
+[2026-11-03 17:29:21] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62245 Accepted
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62245 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62245 Closing
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62246 Accepted
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62246 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62246 Closing
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62247 Accepted
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62247 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:21] [ERROR] [PHP ERR] [Tue Nov  3 17:29:21 2026] 127.0.0.1:62247 Closing
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62250 Accepted
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62251 Accepted
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62250 [200]: GET /
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62250 Closing
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62251 [200]: GET /assets/index-yTnhcQaJ.js
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62251 Closing
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62252 Accepted
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62252 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62252 Closing
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62253 Accepted
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62253 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62253 Closing
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62254 Accepted
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62254 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62254 Closing
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62255 Accepted
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62255 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62255 Closing
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62256 Accepted
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62256 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62256 Closing
+[2026-11-03 17:29:39] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62257 Accepted
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62257 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62257 Closing
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62258 Accepted
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62258 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62258 Closing
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62259 Accepted
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62260 Accepted
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62259 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62259 Closing
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62260 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:39] [ERROR] [PHP ERR] [Tue Nov  3 17:29:39 2026] 127.0.0.1:62260 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62261 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62262 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62261 [200]: GET /
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62261 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62262 [200]: GET /assets/index-yTnhcQaJ.js
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62262 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62263 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62263 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62263 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62264 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62264 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62264 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62265 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62265 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62265 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62266 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62266 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62266 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62267 Accepted
+[2026-11-03 17:29:40] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62267 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62267 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62268 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62268 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62268 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62269 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62269 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62269 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62270 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62270 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62270 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62271 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62271 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62271 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62272 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62273 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62272 [200]: GET /
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62272 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62274 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62273 [200]: GET /assets/index-yTnhcQaJ.js
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62274 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62273 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62274 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62275 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62275 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62275 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62276 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62277 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62276 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62277 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62277 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62276 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62278 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62278 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62278 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62279 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62279 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62279 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62280 Accepted
+[2026-11-03 17:29:40] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62280 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62280 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62281 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62281 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62281 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62282 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62282 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62282 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62283 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62284 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62283 [200]: GET /
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62283 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62284 [200]: GET /assets/index-yTnhcQaJ.js
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62284 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62285 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62285 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62285 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62286 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62286 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62286 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62287 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62287 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62287 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62288 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62288 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62288 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62289 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62289 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62289 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62290 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62290 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62290 Closing
+[2026-11-03 17:29:40] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62291 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62291 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62291 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62292 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62292 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62292 Closing
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62293 Accepted
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62293 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:29:40] [ERROR] [PHP ERR] [Tue Nov  3 17:29:40 2026] 127.0.0.1:62293 Closing
+[2026-11-03 17:30:20] [ERROR] [PHP ERR] [Tue Nov  3 17:30:20 2026] 127.0.0.1:62296 Accepted
+[2026-11-03 17:30:20] [ERROR] [PHP ERR] [Tue Nov  3 17:30:20 2026] 127.0.0.1:62296 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:30:20] [ERROR] [PHP ERR] [Tue Nov  3 17:30:20 2026] 127.0.0.1:62296 Closing
+[2026-11-03 17:31:03] [ERROR] [PHP ERR] [Tue Nov  3 17:31:03 2026] 127.0.0.1:62318 Accepted
+[2026-11-03 17:31:03] [ERROR] [PHP ERR] [Tue Nov  3 17:31:03 2026] 127.0.0.1:62318 [200]: GET /assets/index-vUbUjWB3.css
+[2026-11-03 17:31:03] [ERROR] [PHP ERR] [Tue Nov  3 17:31:03 2026] 127.0.0.1:62318 Closing
+[2026-11-03 17:31:03] [ERROR] [PHP ERR] [Tue Nov  3 17:31:03 2026] 127.0.0.1:62319 Accepted
+[2026-11-03 17:31:03] [ERROR] [PHP ERR] [Tue Nov  3 17:31:03 2026] 127.0.0.1:62319 [200]: GET /.well-known/appspecific/com.chrome.devtools.json
+[2026-11-03 17:31:03] [ERROR] [PHP ERR] [Tue Nov  3 17:31:03 2026] 127.0.0.1:62319 Closing
+[2026-11-03 17:34:13] [INFO] Stopping PHP server...
+[2026-11-03 17:34:13] [INFO] PHP server stopped.
+[2026-11-03 17:34:20] [INFO] APP START
+[2026-11-03 17:34:20] [INFO] BaseDirectory: C:\Users\fasjola\Desktop\LocalBackup3\publish\
+[2026-11-03 17:34:20] [INFO] CurrentDirectory: C:\Users\fasjola\Desktop\LocalBackup3\publish
+[2026-11-03 17:34:20] [INFO] OS: Microsoft Windows NT 10.0.19045.0
+[2026-11-03 17:34:20] [INFO] PHP path: C:\Users\fasjola\Desktop\LocalBackup3\publish\php\php.exe
+[2026-11-03 17:34:20] [INFO] PHP exists: True
+[2026-11-03 17:34:20] [INFO] WWW path: C:\Users\fasjola\Desktop\LocalBackup3\publish\www
+[2026-11-03 17:34:20] [INFO] WWW exists: True
+[2026-11-03 17:34:20] [INFO] Selected port: 8899
+[2026-11-03 17:34:20] [INFO] Server URL: http://127.0.0.1:8899/
+[2026-11-03 17:34:20] [INFO] Starting PHP server...
+[2026-11-03 17:34:20] [INFO] PHP arguments: -S 127.0.0.1:8899 -t "C:\Users\fasjola\Desktop\LocalBackup3\publish\www"
+[2026-11-03 17:34:20] [INFO] PHP process started. PID: 1596
+[2026-11-03 17:34:20] [INFO] Waiting for PHP server...
+[2026-11-03 17:34:20] [INFO] Server check attempt 1: http://127.0.0.1:8899/
+[2026-11-03 17:34:21] [ERROR] [PHP ERR] [Tue Nov  3 17:34:21 2026] PHP 8.5.5 Development Server (http://127.0.0.1:8899) started
+[2026-11-03 17:34:21] [ERROR] [PHP ERR] [Tue Nov  3 17:34:21 2026] 127.0.0.1:63090 Accepted
+[2026-11-03 17:34:21] [ERROR] [PHP ERR] [Tue Nov  3 17:34:21 2026] 127.0.0.1:63090 [200]: GET /
+[2026-11-03 17:34:21] [ERROR] [PHP ERR] [Tue Nov  3 17:34:21 2026] 127.0.0.1:63090 Closing
+[2026-11-03 17:34:21] [INFO] Server response: 200 OK
+[2026-11-03 17:34:21] [INFO] PHP server responded OK.
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63091 Accepted
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63092 Accepted
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63092 [200]: GET /
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63092 Closing
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63096 Accepted
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63091 [200]: GET /assets/index-BRyOkXEb.js
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63096 [200]: GET /assets/index-DvhGXXJD.css
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63091 Closing
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63096 Closing
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63097 Accepted
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63097 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63097 Closing
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63098 Accepted
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63098 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63098 Closing
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63099 Accepted
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63099 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63099 Closing
+[2026-11-03 17:34:22] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63100 Accepted
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63100 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63100 Closing
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63101 Accepted
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63101 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63101 Closing
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63102 Accepted
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63103 Accepted
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63102 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63102 Closing
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63103 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63103 Closing
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63104 Accepted
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63104 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:34:22] [ERROR] [PHP ERR] [Tue Nov  3 17:34:22 2026] 127.0.0.1:63104 Closing
+[2026-11-03 17:34:31] [ERROR] [PHP ERR] [Tue Nov  3 17:34:31 2026] 127.0.0.1:63108 Accepted
+[2026-11-03 17:34:31] [ERROR] [PHP ERR] [Tue Nov  3 17:34:31 2026] 127.0.0.1:63108 [200]: POST /api/data/fast-backup-config-api.php
+[2026-11-03 17:34:31] [ERROR] [PHP ERR] [Tue Nov  3 17:34:31 2026] 127.0.0.1:63108 Closing
+[2026-11-03 17:34:31] [ERROR] [PHP ERR] [Tue Nov  3 17:34:31 2026] 127.0.0.1:63109 Accepted
+[2026-11-03 17:34:31] [ERROR] [PHP ERR] [Tue Nov  3 17:34:31 2026] 127.0.0.1:63109 [200]: GET /api/data/fast-backup-background.jpg?t=1793723671462
+[2026-11-03 17:34:31] [ERROR] [PHP ERR] [Tue Nov  3 17:34:31 2026] 127.0.0.1:63109 Closing
+[2026-11-03 17:34:36] [ERROR] [PHP ERR] [Tue Nov  3 17:34:36 2026] 127.0.0.1:63110 Accepted
+[2026-11-03 17:34:36] [ERROR] [PHP ERR] [Tue Nov  3 17:34:36 2026] 127.0.0.1:63110 [200]: POST /api/data/fast-backup-config-api.php
+[2026-11-03 17:34:36] [ERROR] [PHP ERR] [Tue Nov  3 17:34:36 2026] 127.0.0.1:63110 Closing
+[2026-11-03 17:34:36] [ERROR] [PHP ERR] [Tue Nov  3 17:34:36 2026] 127.0.0.1:63111 Accepted
+[2026-11-03 17:34:36] [ERROR] [PHP ERR] [Tue Nov  3 17:34:36 2026] 127.0.0.1:63111 [200]: GET /api/data/fast-backup-background.jpg?t=1793723676295
+[2026-11-03 17:34:36] [ERROR] [PHP ERR] [Tue Nov  3 17:34:36 2026] 127.0.0.1:63111 Closing
+[2026-11-03 17:34:39] [ERROR] [PHP ERR] [Tue Nov  3 17:34:39 2026] 127.0.0.1:63117 Accepted
+[2026-11-03 17:34:39] [ERROR] [PHP ERR] [Tue Nov  3 17:34:39 2026] 127.0.0.1:63117 [200]: GET /assets/index-DvhGXXJD.css
+[2026-11-03 17:34:39] [ERROR] [PHP ERR] [Tue Nov  3 17:34:39 2026] 127.0.0.1:63117 Closing
+[2026-11-03 17:34:39] [ERROR] [PHP ERR] [Tue Nov  3 17:34:39 2026] 127.0.0.1:63118 Accepted
+[2026-11-03 17:34:39] [ERROR] [PHP ERR] [Tue Nov  3 17:34:39 2026] 127.0.0.1:63118 [200]: GET /.well-known/appspecific/com.chrome.devtools.json
+[2026-11-03 17:34:39] [ERROR] [PHP ERR] [Tue Nov  3 17:34:39 2026] 127.0.0.1:63118 Closing
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63141 Accepted
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63142 Accepted
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63141 [200]: GET /
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63141 Closing
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63142 [200]: GET /assets/index-BRyOkXEb.js
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63143 Accepted
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63142 Closing
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63143 [200]: GET /assets/index-DvhGXXJD.css
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63143 Closing
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63144 Accepted
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63144 [200]: GET /assets/fast-backup-background-WdB0gFOJ.jpg
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63144 Closing
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63145 Accepted
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63145 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63145 Closing
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63146 Accepted
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63146 [200]: GET /api/data/cursor-1.png
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63146 Closing
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63147 Accepted
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63147 [200]: GET /api/data/fast-backup-config-api.php?action=history
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63147 Closing
+[2026-11-03 17:34:48] [INFO] Livello tick: navigation-completed
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63148 Accepted
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63149 Accepted
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63148 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63148 Closing
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63149 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63149 Closing
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63150 Accepted
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63150 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63150 Closing
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63151 Accepted
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63151 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:34:48] [ERROR] [PHP ERR] [Tue Nov  3 17:34:48 2026] 127.0.0.1:63151 Closing
+[2026-11-03 17:39:22] [INFO] Livello tick: timer
+[2026-11-03 17:39:22] [ERROR] [PHP ERR] [Tue Nov  3 17:39:22 2026] 127.0.0.1:63247 Accepted
+[2026-11-03 17:39:22] [ERROR] [PHP ERR] [Tue Nov  3 17:39:22 2026] 127.0.0.1:63247 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:39:22] [ERROR] [PHP ERR] [Tue Nov  3 17:39:22 2026] 127.0.0.1:63247 Closing
+[2026-11-03 17:39:22] [ERROR] [PHP ERR] [Tue Nov  3 17:39:22 2026] 127.0.0.1:63248 Accepted
+[2026-11-03 17:39:22] [ERROR] [PHP ERR] [Tue Nov  3 17:39:22 2026] 127.0.0.1:63248 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:39:22] [ERROR] [PHP ERR] [Tue Nov  3 17:39:22 2026] 127.0.0.1:63248 Closing
+[2026-11-03 17:44:22] [INFO] Livello tick: timer
+[2026-11-03 17:44:22] [ERROR] [PHP ERR] [Tue Nov  3 17:44:22 2026] 127.0.0.1:63287 Accepted
+[2026-11-03 17:44:22] [ERROR] [PHP ERR] [Tue Nov  3 17:44:22 2026] 127.0.0.1:63287 [200]: GET /api/data/fast-backup-config-api.php
+[2026-11-03 17:44:22] [ERROR] [PHP ERR] [Tue Nov  3 17:44:22 2026] 127.0.0.1:63287 Closing
+[2026-11-03 17:44:22] [ERROR] [PHP ERR] [Tue Nov  3 17:44:22 2026] 127.0.0.1:63288 Accepted
+[2026-11-03 17:44:22] [ERROR] [PHP ERR] [Tue Nov  3 17:44:22 2026] 127.0.0.1:63288 [200]: GET /api/data/fast-backup.php
+[2026-11-03 17:44:22] [ERROR] [PHP ERR] [Tue Nov  3 17:44:22 2026] 127.0.0.1:63288 Closing
+[2026-11-03 17:44:44] [INFO] Stopping PHP server...
+[2026-11-03 17:44:44] [ERROR] PHP process exited. ExitCode: -1
+[2026-11-03 17:44:44] [INFO] PHP server stopped.

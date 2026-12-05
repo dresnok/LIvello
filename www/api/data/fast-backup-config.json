@@ -1,0 +1,42 @@
+{
+    "enabled": true,
+    "theme": "paper",
+    "backup_scope": "changed_only",
+    "system_paths": {
+        "backup_dir": "C:/api"
+    },
+    "paths": {
+        "scan": [
+            {
+                "id": "path_f5230db24525",
+                "path": "C:/Users/fasjola/Downloads",
+                "created_date": "2026-12-04",
+                "file_filters": {
+                    "include_extensions": "jpg, png",
+                    "exclude_extensions": "",
+                    "exclude_directories": [],
+                    "max_scan_size_enabled": false,
+                    "max_scan_size_mb": 100,
+                    "max_total_backup_size_enabled": false,
+                    "max_total_backup_size_mb": 50
+                },
+                "backup_storage_mode": "files",
+                "zip_threshold_mb": 90,
+                "backup_file_order": "small_first",
+                "enabled": true,
+                "recursive": true,
+                "label": "",
+                "mode": "daily_once",
+                "daily_once_time": "08:00",
+                "times": [
+                    "08:00",
+                    "12:00",
+                    "22:00"
+                ],
+                "every_n_days": 2,
+                "start_date": "2026-12-04",
+                "month_day": 1
+            }
+        ]
+    }
+}

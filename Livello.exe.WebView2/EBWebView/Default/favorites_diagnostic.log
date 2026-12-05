@@ -163,3 +163,162 @@
 2026-10-20 18:22:20.951: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-10-20 18:22:20.951: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-10-20 18:36:34.917: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-03 15:59:31.836: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-03 15:59:31.836: [INFO] Profiles total count: 1
+2026-11-03 15:59:31.836: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-10-20T18:27:19.113Z
+2026-11-03 15:59:31.836: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-03 15:59:31.837: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-10-20T18:27:19.113Z
+2026-11-03 15:59:31.837: [INFO] OnDoneLoading sync enabled: 0
+2026-11-03 15:59:31.837: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-03 15:59:31.837: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-03 15:59:31.837: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-03 16:26:34.254: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-03 16:26:36.833: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-03 16:26:36.833: [INFO] Profiles total count: 1
+2026-11-03 16:26:36.833: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-03T16:26:32.512Z
+2026-11-03 16:26:36.833: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-03 16:26:36.833: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-03T16:26:32.512Z
+2026-11-03 16:26:36.833: [INFO] OnDoneLoading sync enabled: 0
+2026-11-03 16:26:36.833: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-03 16:26:36.833: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-03 16:26:36.833: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-03 16:29:09.559: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-03 16:29:17.496: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-03 16:29:17.496: [INFO] Profiles total count: 1
+2026-11-03 16:29:17.496: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-03T16:29:09.490Z
+2026-11-03 16:29:17.496: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-03 16:29:17.496: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-03T16:29:09.490Z
+2026-11-03 16:29:17.496: [INFO] OnDoneLoading sync enabled: 0
+2026-11-03 16:29:17.496: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-03 16:29:17.496: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-03 16:29:17.496: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-03 16:34:13.246: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-03 16:34:22.013: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-03 16:34:22.013: [INFO] Profiles total count: 1
+2026-11-03 16:34:22.013: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-03T16:34:12.516Z
+2026-11-03 16:34:22.013: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-03 16:34:22.013: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-03T16:34:12.516Z
+2026-11-03 16:34:22.013: [INFO] OnDoneLoading sync enabled: 0
+2026-11-03 16:34:22.013: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-03 16:34:22.013: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-03 16:34:22.013: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-03 16:44:44.703: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 07:05:36.314: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 07:05:36.314: [INFO] Profiles total count: 1
+2026-11-04 07:05:36.314: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-03T16:44:41.941Z
+2026-11-04 07:05:36.314: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 07:05:36.314: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-03T16:44:41.941Z
+2026-11-04 07:05:36.314: [INFO] OnDoneLoading sync enabled: 0
+2026-11-04 07:05:36.314: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-04 07:05:36.314: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-04 07:05:36.314: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 07:05:56.366: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 08:18:47.494: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 08:18:47.494: [INFO] Profiles total count: 1
+2026-11-04 08:18:47.494: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T07:05:37.607Z
+2026-11-04 08:18:47.494: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 08:18:47.494: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T07:05:37.607Z
+2026-11-04 08:18:47.494: [INFO] OnDoneLoading sync enabled: 0
+2026-11-04 08:18:47.494: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-04 08:18:47.494: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-04 08:18:47.494: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 12:07:38.885: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 12:10:11.132: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 12:10:11.132: [INFO] Profiles total count: 1
+2026-11-04 12:10:11.132: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T08:32:34.392Z
+2026-11-04 12:10:11.132: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 12:10:11.132: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T08:32:34.392Z
+2026-11-04 12:10:11.132: [INFO] OnDoneLoading sync enabled: 0
+2026-11-04 12:10:11.132: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-04 12:10:11.132: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-04 12:10:11.132: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 12:11:09.981: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 12:11:24.689: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 12:11:24.689: [INFO] Profiles total count: 1
+2026-11-04 12:11:24.689: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T12:10:11.238Z
+2026-11-04 12:11:24.689: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 12:11:24.689: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T12:10:11.238Z
+2026-11-04 12:11:24.689: [INFO] OnDoneLoading sync enabled: 0
+2026-11-04 12:11:24.689: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-04 12:11:24.689: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-04 12:11:24.689: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 12:11:37.347: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 12:12:21.498: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 12:12:21.498: [INFO] Profiles total count: 1
+2026-11-04 12:12:21.498: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T12:11:37.309Z
+2026-11-04 12:12:21.498: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 12:12:21.498: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T12:11:37.309Z
+2026-11-04 12:12:21.498: [INFO] OnDoneLoading sync enabled: 0
+2026-11-04 12:12:21.498: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-04 12:12:21.498: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-04 12:12:21.498: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 12:27:41.608: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 12:28:30.438: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 12:28:30.438: [INFO] Profiles total count: 1
+2026-11-04 12:28:30.438: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T12:23:53.980Z
+2026-11-04 12:28:30.438: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 12:28:30.438: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T12:23:53.980Z
+2026-11-04 12:28:30.438: [INFO] OnDoneLoading sync enabled: 0
+2026-11-04 12:28:30.438: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-04 12:28:30.438: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-04 12:28:30.438: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 13:25:54.039: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 13:58:31.289: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 13:58:31.289: [INFO] Profiles total count: 1
+2026-11-04 13:58:31.289: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T13:25:53.994Z
+2026-11-04 13:58:31.289: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 13:58:31.289: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T13:25:53.994Z
+2026-11-04 13:58:31.289: [INFO] OnDoneLoading sync enabled: 0
+2026-11-04 13:58:31.289: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-04 13:58:31.289: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-04 13:58:31.289: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 14:01:46.515: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 14:23:04.138: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 14:23:04.138: [INFO] Profiles total count: 1
+2026-11-04 14:23:04.138: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T14:01:46.484Z
+2026-11-04 14:23:04.138: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-11-04 14:23:04.138: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T14:01:46.484Z
+2026-11-04 14:23:04.138: [INFO] OnDoneLoading sync enabled: 0
+2026-11-04 14:23:04.138: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-04 14:23:04.138: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-04 14:23:04.138: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-05 09:06:57.045: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 14:29:24.126: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-12-04 14:29:24.126: [INFO] Profiles total count: 1
+2026-12-04 14:29:24.126: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T14:23:04.269Z
+2026-12-04 14:29:24.126: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-12-04 14:29:24.126: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-11-04T14:23:04.269Z
+2026-12-04 14:29:24.126: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 14:29:24.126: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 14:29:24.126: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 14:29:24.126: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 14:29:47.517: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 15:32:32.554: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-12-04 15:32:32.554: [INFO] Profiles total count: 1
+2026-12-04 15:32:32.554: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-12-04T14:29:47.251Z
+2026-12-04 15:32:32.554: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-12-04 15:32:32.554: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-12-04T14:29:47.251Z
+2026-12-04 15:32:32.554: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 15:32:32.554: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 15:32:32.554: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 15:32:32.554: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 15:32:41.237: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 15:45:53.041: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-12-04 15:45:53.041: [INFO] Profiles total count: 1
+2026-12-04 15:45:53.042: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-12-04T15:32:41.212Z
+2026-12-04 15:45:53.042: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-12-04 15:45:53.042: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-12-04T15:32:41.212Z
+2026-12-04 15:45:53.042: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 15:45:53.042: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 15:45:53.042: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 15:45:53.042: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 15:49:54.114: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 15:51:15.785: [INFO] CurrentProfilePath: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-12-04 15:51:15.785: [INFO] Profiles total count: 1
+2026-12-04 15:51:15.785: [INFO] Profile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-12-04T15:48:01.665Z
+2026-12-04 15:51:15.785: [INFO] LastUsedProfileDir: C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default
+2026-12-04 15:51:15.785: [INFO] MostRecentlyActiveProfile: name=Profil 1 path=C:\Users\fasjola\Desktop\LocalBackup3\publish\Livello.exe.WebView2\EBWebView\Default lastActive=2026-12-04T15:48:01.665Z
+2026-12-04 15:51:15.785: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 15:51:15.785: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 15:51:15.785: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 15:51:15.785: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

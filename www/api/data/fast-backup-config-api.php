@@ -21,10 +21,9 @@ $defaultConfig = [
     'enabled' => true,
     'theme' => 'paper',
     'backup_scope' => 'changed_only',
-    'backup_output_mode' => 'normal',
 
     'system_paths' => [
-        'backup_dir' => 'backup',
+        'backup_dir' => 'c:/api',
     ],
 
     'paths' => [
@@ -181,188 +180,209 @@ function deleteBackupData(
     string $configPath,
     array $defaultConfig
 ): never {
-    $stored = readJson($configPath, $defaultConfig);
-    $config = is_array($stored) ? $stored : $defaultConfig;
-
-    $systemPaths = is_array($config['system_paths'] ?? null)
-        ? $config['system_paths']
-        : [];
-
-    $directory = trim(
-        str_replace(
-            '\\',
-            '/',
-            (string)($systemPaths['backup_dir'] ?? 'backup')
-        ),
-        '/'
-    );
-
-    if ($directory === '') {
-        $directory = 'backup';
+    $pathId = (string)($data['path_id'] ?? '');
+    if (!preg_match('/^path_[a-zA-Z0-9_-]{6,64}$/', $pathId)) {
+        throw new RuntimeException('Wybierz prawidłową ścieżkę backupu.');
     }
 
-    $projectRoot = dirname(__DIR__, 2);
-    $projectRoot = rtrim(
-        str_replace('\\', '/', realpath($projectRoot) ?: $projectRoot),
-        '/'
-    );
+    $targets = $data['targets'] ?? null;
+    $allowedTargets = ['locks', 'manifests', 'zips', 'history'];
+    if (!is_array($targets) || $targets === []) {
+        throw new RuntimeException('Nie wybrano elementów do usunięcia.');
+    }
+    foreach ($targets as $targetType) {
+        if (!is_string($targetType) || !in_array($targetType, $allowedTargets, true)) {
+            throw new RuntimeException('Nieprawidłowa opcja usuwania.');
+        }
+    }
+    $targets = array_values(array_unique($targets));
 
-    $backupDir = preg_match('/^[A-Za-z]:\//', $directory)
-        || str_starts_with($directory, '/')
+    $stored = readJson($configPath, $defaultConfig);
+    $config = is_array($stored) ? $stored : $defaultConfig;
+    $selectedPath = null;
+    foreach (($config['paths']['scan'] ?? []) as $item) {
+        if (is_array($item) && ($item['id'] ?? '') === $pathId) {
+            $selectedPath = $item;
+            break;
+        }
+    }
+    if ($selectedPath === null) {
+        throw new RuntimeException('Wybrana ścieżka nie istnieje w konfiguracji.');
+    }
+
+    $configuredPath = trim(str_replace('\\', '/', (string)($selectedPath['path'] ?? '')));
+    $createdDate = str_replace('-', '', (string)($selectedPath['created_date'] ?? ''));
+    if ($configuredPath === '' || !preg_match('/^\d{8}$/', $createdDate)) {
+        throw new RuntimeException('Nieprawidłowa ścieżka lub data utworzenia backupu.');
+    }
+
+    // Nazwa katalogu musi być identyczna jak w fast-backup.php (safeToken).
+    $folderName = trim((string)preg_replace(
+        '/[^a-zA-Z0-9_-]+/', '-', basename(rtrim($configuredPath, '/'))
+    ), '-');
+    if ($folderName === '') {
+        throw new RuntimeException('Nie można ustalić katalogu backupu.');
+    }
+
+    $systemPaths = is_array($config['system_paths'] ?? null) ? $config['system_paths'] : [];
+    $directory = trim(str_replace('\\', '/', (string)(
+        $systemPaths['backup_dir'] ?? $defaultConfig['system_paths']['backup_dir']
+    )));
+    if ($directory === '') {
+        $directory = (string)$defaultConfig['system_paths']['backup_dir'];
+    }
+    $projectRoot = rtrim(str_replace('\\', '/', dirname(__DIR__, 2)), '/');
+    $backupDir = preg_match('/^[A-Za-z]:\//', $directory) || str_starts_with($directory, '/')
         ? rtrim($directory, '/')
         : $projectRoot . '/' . trim($directory, '/');
 
-    $protectedDataDir = rtrim(
-        str_replace('\\', '/', realpath(__DIR__) ?: __DIR__),
-        '/'
-    );
+    // Nie pozwalamy kasować niczego przy nieprawidłowym katalogu bazowym.
+    $backupReal = realpath($backupDir);
+    if ($backupReal === false || !is_dir($backupReal)) {
+        throw new RuntimeException('Katalog bazowy backupów nie istnieje.');
+    }
+    $backupReal = rtrim(str_replace('\\', '/', $backupReal), '/');
+    $protectedDataDir = rtrim(str_replace('\\', '/', realpath(__DIR__) ?: __DIR__), '/');
 
-    $scanPaths = $config['paths']['scan'] ?? [];
-    $deleted = 0;
+    $folder = $createdDate . '-' . $folderName . '-' . $pathId;
+    $backupFolder = $backupReal . '/' . $folder;
+    $removed = [];
 
-    if (is_array($scanPaths)) {
-        foreach ($scanPaths as $item) {
-            if (!is_array($item)) {
-                continue;
-            }
-
-            $configuredPath = trim(
-                str_replace(
-                    '\\',
-                    '/',
-                    (string)($item['path'] ?? '')
-                )
-            );
-
-            if ($configuredPath === '') {
-                continue;
-            }
-
-            $createdDate = str_replace(
-                '-',
-                '',
-                (string)($item['created_date'] ?? '')
-            );
-
-            if (!preg_match('/^\d{8}$/', $createdDate)) {
-                continue;
-            }
-
-            $folderName = safeBackupFolderToken(
-                basename(rtrim($configuredPath, '/'))
-            );
-
-            if ($folderName === '') {
-                continue;
-            }
-
-            $target = rtrim($backupDir, '/')
-                . '/'
-                . $createdDate
-                . '-'
-                . $folderName;
-
-            if (!isSafeDeleteTarget($target, $backupDir, $protectedDataDir)) {
-                continue;
-            }
-
-            if (is_dir($target)) {
-                deleteDirectoryContents($target, $protectedDataDir);
-                @rmdir($target);
-                $deleted++;
-            }
+    if (is_link($backupFolder)) {
+        throw new RuntimeException('Odmowa usuwania: katalog backupu jest dowiązaniem symbolicznym.');
+    }
+    if (is_dir($backupFolder)) {
+        $folderReal = realpath($backupFolder);
+        $folderReal = $folderReal === false ? '' : rtrim(str_replace('\\', '/', $folderReal), '/');
+        if (
+            $folderReal === '' ||
+            dirname($folderReal) !== $backupReal ||
+            basename($folderReal) !== $folder ||
+            $folderReal === $protectedDataDir ||
+            str_starts_with($folderReal . '/', $protectedDataDir . '/')
+        ) {
+            throw new RuntimeException('Odmowa usuwania: niebezpieczna ścieżka katalogu backupu.');
         }
+    }
+
+    if (in_array('locks', $targets, true)) {
+        deleteBackupSubdirectory($backupFolder, 'locks');
+        $removed[] = 'blokady';
+    }
+
+    if (in_array('manifests', $targets, true)) {
+        deleteBackupSubdirectory($backupFolder, 'manifest');
+        // Zgodność ze starszą strukturą manifestów, jeśli występuje.
+        deleteBackupSubdirectory($backupFolder, 'manifests');
+        deleteBackupFile($backupFolder, 'manifest.html');
+        $removed[] = 'manifest JSON i HTML';
+    }
+
+    if (in_array('zips', $targets, true)) {
+        deleteBackupSubdirectory($backupFolder, 'zips');
+        // Przyszły format: zwykłe pliki w katalogu backups/.
+        deleteBackupSubdirectory($backupFolder, 'backups');
+        $removed[] = 'zapisane kopie';
+    }
+
+    if (in_array('history', $targets, true)) {
+        deleteBackupFile($backupFolder, 'history.html');
+        // Globalna historia JSON jest współdzielona przez wszystkie ścieżki.
+        // Usuwamy jedynie wpisy odpowiadające wybranemu path_id.
+        $historyPath = resolveHistoryPath($config);
+        $history = readJson($historyPath, []);
+        if (!is_array($history)) {
+            $history = [];
+        }
+        $filtered = array_values(array_filter(
+            $history,
+            static fn($entry): bool => !is_array($entry)
+                || (string)($entry['path_id'] ?? '') !== $pathId
+        ));
+        if (count($filtered) !== count($history)) {
+            writeJsonAtomic($historyPath, $filtered);
+        }
+        $removed[] = 'historia wybranej ścieżki';
     }
 
     respond([
         'status' => 'saved',
-        'message' => 'Usunięto katalogi backupów: ' . $deleted . '. Katalog api/data jest chroniony.',
+        'message' => 'Usunięto: ' . implode(', ', $removed) . '. Katalog główny backupu pozostał bez zmian.',
+        'path_id' => $pathId,
+        'targets' => $targets,
     ]);
 }
 
-
-function deleteDirectoryContents(
-    string $directory,
-    string $protectedDataDir
-): void {
-    $normalized = rtrim(
-        str_replace('\\', '/', realpath($directory) ?: $directory),
-        '/'
-    );
-
-    $protected = rtrim(
-        str_replace('\\', '/', realpath($protectedDataDir) ?: $protectedDataDir),
-        '/'
-    );
-
-    if (
-        $normalized === $protected
-        || str_starts_with($normalized . '/', $protected . '/')
-    ) {
+/** Usuwa wyłącznie ściśle wskazany podkatalog wewnątrz wybranego backupu. */
+function deleteBackupSubdirectory(string $backupFolder, string $name): void
+{
+    if (!in_array($name, ['locks', 'manifest', 'manifests', 'zips', 'backups'], true)) {
+        throw new RuntimeException('Niedozwolona nazwa katalogu do usunięcia.');
+    }
+    if (!is_dir($backupFolder) || is_link($backupFolder)) {
         return;
     }
-
+    $directory = $backupFolder . '/' . $name;
+    if (is_link($directory)) {
+        throw new RuntimeException('Odmowa usuwania dowiązania: ' . $name);
+    }
+    if (!file_exists($directory)) {
+        return;
+    }
     if (!is_dir($directory)) {
+        throw new RuntimeException('Oczekiwano katalogu: ' . $name);
+    }
+    deleteBackupTree($directory, $directory);
+}
+
+/** Nigdy nie podąża za dowiązaniami symbolicznymi ani junctions. */
+function deleteBackupTree(string $directory, string $root): void
+{
+    $rootReal = realpath($root);
+    $currentReal = realpath($directory);
+    if ($rootReal === false || $currentReal === false ||
+        ($currentReal !== $rootReal && !str_starts_with(
+            str_replace("\\", "/", $currentReal) . "/",
+            rtrim(str_replace("\\", "/", $rootReal), "/") . "/"
+        ))) {
+        throw new RuntimeException("Odmowa usuwania: katalog wychodzi poza zakres backupu.");
+    }
+    if (is_link($directory)) {
+        throw new RuntimeException('Odmowa usuwania dowiązania symbolicznego.');
+    }
+    $iterator = new FilesystemIterator($directory, FilesystemIterator::SKIP_DOTS);
+    foreach ($iterator as $entry) {
+        $path = $entry->getPathname();
+        if ($entry->isLink()) {
+            throw new RuntimeException('W katalogu znajduje się dowiązanie: ' . $path);
+        }
+        if ($entry->isDir()) {
+            deleteBackupTree($path, $root);
+        } elseif (!unlink($path)) {
+            throw new RuntimeException('Nie można usunąć pliku: ' . $path);
+        }
+    }
+    if (!rmdir($directory)) {
+        throw new RuntimeException('Nie można usunąć katalogu: ' . $directory);
+    }
+}
+
+function deleteBackupFile(string $backupFolder, string $name): void
+{
+    if (!in_array($name, ['manifest.html', 'history.html'], true)) {
+        throw new RuntimeException('Niedozwolona nazwa pliku do usunięcia.');
+    }
+    if (!is_dir($backupFolder) || is_link($backupFolder)) {
         return;
     }
-
-    foreach (scandir($directory) ?: [] as $name) {
-        if ($name === '.' || $name === '..') {
-            continue;
-        }
-
-        $path = $directory . '/' . $name;
-
-        $normalizedPath = rtrim(
-            str_replace('\\', '/', realpath($path) ?: $path),
-            '/'
-        );
-
-        if (
-            $normalizedPath === $protected
-            || str_starts_with($normalizedPath . '/', $protected . '/')
-        ) {
-            continue;
-        }
-
-        if (is_dir($path)) {
-            deleteDirectoryContents($path, $protected);
-            @rmdir($path);
-        } else {
-            @unlink($path);
-        }
+    $file = $backupFolder . '/' . $name;
+    if (is_link($file)) {
+        throw new RuntimeException('Odmowa usuwania dowiązania: ' . $name);
+    }
+    if (is_file($file) && !unlink($file)) {
+        throw new RuntimeException('Nie można usunąć pliku: ' . $file);
     }
 }
-
-
-function isSafeDeleteTarget(
-    string $target,
-    string $backupDir,
-    string $protectedDataDir
-): bool {
-    $target = rtrim(str_replace('\\', '/', $target), '/');
-    $backupDir = rtrim(str_replace('\\', '/', $backupDir), '/');
-    $protectedDataDir = rtrim(str_replace('\\', '/', $protectedDataDir), '/');
-
-    if ($target === '' || $backupDir === '') {
-        return false;
-    }
-
-    // Wolno kasować tylko bezpośrednie dzieci katalogu bazowego backupów.
-    if (dirname($target) !== $backupDir) {
-        return false;
-    }
-
-    if (
-        $target === $protectedDataDir
-        || str_starts_with($target . '/', $protectedDataDir . '/')
-    ) {
-        return false;
-    }
-
-    return true;
-}
-
 
 function safeBackupFolderToken(string $value): string
 {
@@ -380,7 +400,8 @@ function safeBackupFolderToken(string $value): string
 /** Wspólna z fast-backup.php lokalizacja historii po zmianie katalogu wynikowego. */
 function resolveHistoryPath(array $config): string
 {
-
+    // Endpoint znajduje się w api/data/; nie używamy backup_dir
+    // do lokalizowania technicznego pliku historii.
     return __DIR__ . '/backup_history.json';
 }
 
@@ -510,11 +531,12 @@ $itemFilters = is_array($item['file_filters'] ?? null)
     : [];
 
 $itemIncludeExtensions = trim(
-    (string)($itemFilters['include_extensions'] ?? '*')
+    (string)($itemFilters['include_extensions'] ?? '')
 );
 
-if ($itemIncludeExtensions === '') {
-    $itemIncludeExtensions = '*';
+// Puste pole oznacza wszystkie pliki; historyczne '*' normalizujemy do pustej wartości.
+if ($itemIncludeExtensions === '*') {
+    $itemIncludeExtensions = '';
 }
 
 $itemExcludeExtensions = trim(
@@ -534,6 +556,12 @@ if (is_string($itemExcludeDirectories)) {
 if (!is_array($itemExcludeDirectories)) {
     $itemExcludeDirectories = [];
 }
+
+// Limity rozmiaru (MB = 1024 * 1024 bajtów), osobno dla każdej ścieżki.
+$maxScanSizeEnabled = (bool)($itemFilters['max_scan_size_enabled'] ?? false);
+$maxScanSizeMb = clampInt($itemFilters['max_scan_size_mb'] ?? 500, 1, 4095);
+$maxTotalBackupSizeEnabled = (bool)($itemFilters['max_total_backup_size_enabled'] ?? false);
+$maxTotalBackupSizeMb = clampInt($itemFilters['max_total_backup_size_mb'] ?? 50, 1, 4095);
         $normalizedScan[] = [
             'id' => $id,
             'path' => $path,
@@ -544,7 +572,18 @@ if (!is_array($itemExcludeDirectories)) {
     'include_extensions' => $itemIncludeExtensions,
     'exclude_extensions' => $itemExcludeExtensions,
     'exclude_directories' => $itemExcludeDirectories,
+    'max_scan_size_enabled' => $maxScanSizeEnabled,
+    'max_scan_size_mb' => $maxScanSizeMb,
+    'max_total_backup_size_enabled' => $maxTotalBackupSizeEnabled,
+    'max_total_backup_size_mb' => $maxTotalBackupSizeMb,
 ],
+            'backup_storage_mode' => in_array(($item['backup_storage_mode'] ?? 'files'), ['files', 'zip', 'auto'], true)
+                ? ($item['backup_storage_mode'] ?? 'files')
+                : 'files',
+            'zip_threshold_mb' => clampInt($item['zip_threshold_mb'] ?? 90, 1, 4095),
+            'backup_file_order' => in_array(($item['backup_file_order'] ?? 'small_first'), ['small_first', 'large_first'], true)
+                ? ($item['backup_file_order'] ?? 'small_first')
+                : 'small_first',
 			'enabled' => (bool)($item['enabled'] ?? true),
             'recursive' => (bool)($item['recursive'] ?? true),
 			'label' => $label,
@@ -587,25 +626,10 @@ if (!is_array($itemExcludeDirectories)) {
         $backupScope = 'changed_only';
     }
 
-    $backupOutputMode = (string)(
-        $data['backup_output_mode']
-        ?? 'normal'
-    );
-
-    if (!in_array(
-        $backupOutputMode,
-        ['normal', 'light', 'heavy'],
-        true
-    )) {
-        $backupOutputMode = 'normal';
-    }
-
-
     return [
         'enabled' => (bool)($data['enabled'] ?? true),
         'theme' => $theme,
         'backup_scope' => $backupScope,
-        'backup_output_mode' => $backupOutputMode,
 
         'system_paths' => [
             'backup_dir' => $backupDir,
@@ -810,45 +834,31 @@ function cleanupHistory(
         );
     }
 
-    $limit = $value === 0
-        ? strtotime(date('Y-m-d') . ' +1 day')
-        : strtotime('-' . $value . ' ' . $unit);
+    // Wartość 0 oznacza wyczyszczenie wszystkich wpisów historii.
+    // Pozostałe wartości zachowują wpisy nowsze niż wskazany okres.
+    if ($value === 0) {
+        $history = [];
+    } else {
+        $limit = strtotime('-' . $value . ' ' . $unit);
 
-    $history = array_values(
-        array_filter(
+        if ($limit === false) {
+            throw new RuntimeException('Nie można obliczyć okresu historii.');
+        }
+
+        $history = array_values(array_filter(
             $history,
-            static function ($item) use (
-                $limit,
-                $value
-            ): bool {
+            static function ($item) use ($limit): bool {
                 if (!is_array($item)) {
                     return false;
                 }
 
-                $timestamp = strtotime(
-                    (string)(
-                        $item['date']
-                        ?? ''
-                    )
-                );
+                $timestamp = strtotime((string)($item['date'] ?? ''));
 
-                if ($timestamp === false) {
-                    return true;
-                }
-
-                if ($value === 0) {
-                    return
-                        $timestamp < $limit &&
-                        date(
-                            'Y-m-d',
-                            $timestamp
-                        ) !== date('Y-m-d');
-                }
-
-                return $timestamp >= $limit;
+                // Wpisy z błędną datą pozostają do ręcznego wyczyszczenia (0).
+                return $timestamp === false || $timestamp >= $limit;
             }
-        )
-    );
+        ));
+    }
 
     writeJsonAtomic(
         $historyPath,
@@ -857,7 +867,9 @@ function cleanupHistory(
 
     respond([
         'status' => 'saved',
-        'message' => 'Historia została wyczyszczona.',
+        'message' => $value === 0
+            ? 'Wyczyszczono całą historię backupu.'
+            : 'Usunięto wpisy starsze niż wybrany okres.',
         'history' => $history,
     ]);
 }
@@ -868,43 +880,47 @@ function uploadBackground(): never
         !isset($_FILES['image']) ||
         $_FILES['image']['error'] !== UPLOAD_ERR_OK
     ) {
-        throw new RuntimeException(
-            'Nie udało się przesłać obrazu.'
-        );
+        throw new RuntimeException('Nie udało się przesłać obrazu.');
     }
 
     $tmp = $_FILES['image']['tmp_name'];
+    $imageInfo = @getimagesize($tmp);
 
-    if (
-        mime_content_type($tmp)
-        !== 'image/jpeg'
-    ) {
+    $extensions = [
+        IMAGETYPE_JPEG => 'jpg',
+        IMAGETYPE_PNG => 'png',
+        IMAGETYPE_WEBP => 'webp',
+    ];
+
+    $imageType = is_array($imageInfo) ? ($imageInfo[2] ?? null) : null;
+
+    if ($imageType === null || !isset($extensions[$imageType])) {
         throw new RuntimeException(
-            'Dozwolony jest obecnie tylko JPG.'
+            'Dozwolone formaty: JPG, JPEG, JFIF, PNG, WEBP.'
         );
     }
 
-    $target =
-        __DIR__
-        . '/fast-backup-background.jpg';
+    // JPEG i JFIF korzystają z tego samego formatu obrazu.
+    $filename = 'fast-backup-background.' . $extensions[$imageType];
+    $target = __DIR__ . '/' . $filename;
 
-    if (
-        !move_uploaded_file(
-            $tmp,
-            $target
-        )
-    ) {
-        throw new RuntimeException(
-            'Nie udało się zapisać tła.'
-        );
+    if (!move_uploaded_file($tmp, $target)) {
+        throw new RuntimeException('Nie udało się zapisać tła.');
+    }
+
+    // Usuwamy stare wersje dopiero po pomyślnym zapisie nowej.
+    foreach (['jpg', 'jpeg', 'jfif', 'png', 'webp'] as $extension) {
+        $previousFile = __DIR__ . '/fast-backup-background.' . $extension;
+
+        if ($previousFile !== $target && is_file($previousFile)) {
+            @unlink($previousFile);
+        }
     }
 
     respond([
         'status' => 'saved',
         'message' => 'Tło zostało zmienione.',
-        'url' =>
-            'api/data/fast-backup-background.jpg?t='
-            . time(),
+        'url' => '/api/data/' . $filename . '?t=' . bin2hex(random_bytes(8)),
     ]);
 }
 

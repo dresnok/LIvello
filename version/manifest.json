@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.17",
+    "version":  "1.0.18",
     "files":  [
                   {
                       "path":  "Accessibility.dll",
@@ -1605,6 +1605,21 @@
                       "path":  "www/assets/index-sPs09xv5.js",
                       "size":  191976,
                       "sha256":  "d1b487cac559f88347f28bf0a2b2a5cc07db55e06b5ece7326d1249d42f70232"
+                  },
+                  {
+                      "path":  "www/default-fils/624723__erokia__alarm-clock-ambient-msfxp11-39_5-synth-loop-90-bpm.mp3",
+                      "size":  2839064,
+                      "sha256":  "9b5ae6e179d6b907cce2942a86f28b44642d65a499a4ede597330c294327b887"
+                  },
+                  {
+                      "path":  "www/default-fils/78562__joedeshon__alarm_clock_ringing_01.wav",
+                      "size":  4663312,
+                      "sha256":  "ebafbb3ad9d5446c925f3553048597ba2471e56caf26389dc799065b3cc5da12"
+                  },
+                  {
+                      "path":  "www/default-fils/Flurry.scr",
+                      "size":  571392,
+                      "sha256":  "ed0b240faafeb111e35b35e07d6532206ce24f7dfe1db14843598a471e465c34"
                   },
                   {
                       "path":  "www/default-sounds/624723__erokia__alarm-clock-ambient-msfxp11-39_5-synth-loop-90-bpm.mp3",

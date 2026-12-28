@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.15",
+    "version":  "1.0.16",
     "files":  [
                   {
                       "path":  "Accessibility.dll",
@@ -58,8 +58,8 @@
                   },
                   {
                       "path":  "Livello.dll",
-                      "size":  110592,
-                      "sha256":  "7689babc91f8f45f2640a37c0459afdf3b32019fe44aa522f83ba8eeb875b94c"
+                      "size":  111616,
+                      "sha256":  "bcc1fcb3ed48b3ca6f5460205969f7cb1abb03db85c7fcdacded0dc22fa25573"
                   },
                   {
                       "path":  "Livello.exe",
@@ -78,8 +78,8 @@
                   },
                   {
                       "path":  "Livello.Updater.exe",
-                      "size":  71565138,
-                      "sha256":  "c672a9a081131286ca0f9ab0cb8fd71cdb41b751e627885e687cfe4b14781c08"
+                      "size":  71565446,
+                      "sha256":  "92b7f61c823539233d1f0d61366a401b10ed71942a3b262f01d65f21d6332268"
                   },
                   {
                       "path":  "Microsoft.CSharp.dll",
@@ -1578,8 +1578,8 @@
                   },
                   {
                       "path":  "www/api/alarm-sounds.php",
-                      "size":  6339,
-                      "sha256":  "8cb199b12bcddb9f339e2da0fba0bbb09333860b23524485a93602c4d843a11e"
+                      "size":  6788,
+                      "sha256":  "d0f99564a13b13e3a298754425b431cd2263441e8e697982b8dda875fc73d4b2"
                   },
                   {
                       "path":  "www/api/data/fast-backup.php",
@@ -1597,14 +1597,14 @@
                       "sha256":  "c98f0c1d8282b8cd213d243974fdaf68ca194e74fedeafda843dac946a67a507"
                   },
                   {
-                      "path":  "www/assets/index-BjE9b1-T.js",
-                      "size":  190544,
-                      "sha256":  "7624ed1dbdf3a84c496cc1d0a15c20c824071d92878a04d411f7d8f9437b40b7"
+                      "path":  "www/assets/index-B0eBlIP1.css",
+                      "size":  20984,
+                      "sha256":  "47508a6aa5bf1173696cb05e70c4099992cfac2255d45d13756bf7477fd247a6"
                   },
                   {
-                      "path":  "www/assets/index-DQ7WZ9vY.css",
-                      "size":  20984,
-                      "sha256":  "be20be1375b8e89d7705082f1b7dcfeb3bf6d0254a540c9675398527e5262909"
+                      "path":  "www/assets/index-CVER3Ac4.js",
+                      "size":  191833,
+                      "sha256":  "c28794860f4c571631a536e621922e58196bf8719e9f68137cbeac32830982f6"
                   },
                   {
                       "path":  "www/default-sounds/624723__erokia__alarm-clock-ambient-msfxp11-39_5-synth-loop-90-bpm.mp3",
@@ -1614,7 +1614,7 @@
                   {
                       "path":  "www/index.html",
                       "size":  608,
-                      "sha256":  "36e5a2ee57f20aba7c2c266173bc167ac22fc55a7d6b586a4e78ebf786a6f4de"
+                      "sha256":  "9ea82ba2115ced37eeef01d572eb02ada7487cfad3d3c31234375d2136fd01dd"
                   },
                   {
                       "path":  "www/screensavers/Fliqlo.scr",

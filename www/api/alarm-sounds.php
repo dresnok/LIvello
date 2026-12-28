@@ -41,6 +41,16 @@ function directory(string $path): void {
     clearstatcache(true, $path);
     if (!is_dir($path) || !isDirect($path)) throw new RuntimeException('Niedozwolony katalog dźwięków.');
 }
+function defaultAudioFiles(string $root): array {
+    $out = [];
+    if (!is_dir($root) || !isDirect($root)) return $out;
+    foreach (scandir($root) ?: [] as $name) {
+        if (!audioName($name)) continue;
+        $file = $root . DIRECTORY_SEPARATOR . $name;
+        if (is_file($file) && isDirect($file)) $out[] = $name;
+    }
+    return $out;
+}
 function groups(string $root): array {
     $out = [];
     foreach (scandir($root) ?: [] as $group) {
@@ -104,6 +114,7 @@ try {
     if ($method === 'GET') {
         result([
             'groups' => groups($root),
+            'defaultFiles' => defaultAudioFiles($webRoot . DIRECTORY_SEPARATOR . 'default-files'),
             'media' => mediaFiles($webRoot . DIRECTORY_SEPARATOR . 'alarm-media')
         ]);
     }

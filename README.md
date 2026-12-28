@@ -1,6 +1,6 @@
 Livello — wersja Windows
 
-Więcej na stronie progra24.pl
+Więcej na stronie https://seo-web.net.pl/?selectedProgram=Livello
 
 Aplikacja przeznaczona jest dla systemu Windows.
 
@@ -18,14 +18,12 @@ Livello działa lokalnie na komputerze użytkownika i nie wymaga instalacji.
 Uruchomienie programu:
 
 1. Pobierz i rozpakuj całe archiwum ZIP.
-2. Nie uruchamiaj programu bezpośrednio z archiwum ZIP.
-3. Uruchom plik Livello.exe.
-4. Nie usuwaj katalogów php i www ani pozostałych plików znajdujących się w folderze programu.
+2. Uruchom plik Livello.exe.
+3. Katalog do którego można kopiować bezpośrednio pliki ./www/assets/
 
 Zaleca się rozpakowanie programu do katalogu, w którym użytkownik posiada pełne prawa zapisu, np.:
 C:\Livello\
 D:\Programy\Livello\
-lub do własnego folderu użytkownika.
 
 Unikaj umieszczania Livello w chronionych katalogach systemowych, takich jak:
 C:\Program Files\

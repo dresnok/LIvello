@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.7",
+    "version":  "1.0.14",
     "files":  [
                   {
                       "path":  "Accessibility.dll",
@@ -53,13 +53,13 @@
                   },
                   {
                       "path":  "Livello.deps.json",
-                      "size":  37460,
-                      "sha256":  "13e504abaa38091418e9f936399977dec2664de95998093977cdd00cb2b4d21a"
+                      "size":  38082,
+                      "sha256":  "138dfef5f597d19797133673defa41129e746bc3d3f7c922e2f10fff828be9b0"
                   },
                   {
                       "path":  "Livello.dll",
-                      "size":  96768,
-                      "sha256":  "db93860ed844d8fe597905a8115bb500373bec1ea3a4563cc75f74dde86206ae"
+                      "size":  110592,
+                      "sha256":  "7689babc91f8f45f2640a37c0459afdf3b32019fe44aa522f83ba8eeb875b94c"
                   },
                   {
                       "path":  "Livello.exe",
@@ -140,6 +140,11 @@
                       "path":  "Microsoft.Win32.SystemEvents.dll",
                       "size":  96040,
                       "sha256":  "1649a192d885852fccfca834c7ab6741aec98f26e4cffda023c926aa685c83c5"
+                  },
+                  {
+                      "path":  "Microsoft.Windows.SDK.NET.dll",
+                      "size":  23637048,
+                      "sha256":  "43b12f190d22f258039df567ef407333dc41dc95ac7b232dbf94aab069c65bbb"
                   },
                   {
                       "path":  "mscordaccore.dll",
@@ -533,8 +538,8 @@
                   },
                   {
                       "path":  "README.md",
-                      "size":  1066,
-                      "sha256":  "e5620b61635937f8fc1bfc16215ae414e48c0445eced26610c1950fc0617eeea"
+                      "size":  978,
+                      "sha256":  "5af85d62b3f3503aae0bf7f2a6c077ab062da211aa7949029773bb048808c34a"
                   },
                   {
                       "path":  "runtimes/win-x64/native/WebView2Loader.dll",
@@ -1517,9 +1522,64 @@
                       "sha256":  "638c80bba8f1b1d46dd60425fc234d3e83bb0d8eed6a5627ea3878a6c6542333"
                   },
                   {
+                      "path":  "WinRT.Runtime.dll",
+                      "size":  528944,
+                      "sha256":  "bcf3a14e8712a90837fc5c0d8c8a24696af2bd7f74e9767597ec81ededfb23db"
+                  },
+                  {
                       "path":  "wpfgfx_cor3.dll",
                       "size":  1955152,
                       "sha256":  "3f0b680f3716d90ea7ae0e077778c64fd5bc45a962697b6fc573fe035e7868f6"
+                  },
+                  {
+                      "path":  "www/alarm-sounds/Dzwieki 1/160484__koyber__casio-f-91w-alarm.wav",
+                      "size":  1764002,
+                      "sha256":  "2e13ffde49137b25374daeb081aa3ccfb3a8d2ce45f489d3f845b07dab7ad9ed"
+                  },
+                  {
+                      "path":  "www/alarm-sounds/Dzwieki 1/624723__erokia__alarm-clock-ambient-msfxp11-39_5-synth-loop-90-bpm.mp3",
+                      "size":  2839064,
+                      "sha256":  "9b5ae6e179d6b907cce2942a86f28b44642d65a499a4ede597330c294327b887"
+                  },
+                  {
+                      "path":  "www/alarm-sounds/Dzwieki 1/719547__scottyd0es__aeroce-ringtone-5.wav",
+                      "size":  5388420,
+                      "sha256":  "13613adf40fc92362e376c07446a12503b928ce6fa9ff8eeecafa2bd0093ea5f"
+                  },
+                  {
+                      "path":  "www/alarm-sounds/Dzwieki 1/78562__joedeshon__alarm_clock_ringing_01.wav",
+                      "size":  4663312,
+                      "sha256":  "ebafbb3ad9d5446c925f3553048597ba2471e56caf26389dc799065b3cc5da12"
+                  },
+                  {
+                      "path":  "www/alarm-sounds/Dzwieki 1/844252__foxfire__march-on-alarm-loop-jingle.wav",
+                      "size":  8060116,
+                      "sha256":  "5f1b6164b248548d1beb3714d8e58a786168e9e6f5710ab6d3f1c3ac98a5871c"
+                  },
+                  {
+                      "path":  "www/alarm-sounds/Dzwieki 2/328129__vumseplutten1709__romulansurveilliancraft.wav",
+                      "size":  6880302,
+                      "sha256":  "4b1e43c1973a57c791314fd486c1f0ef1aac32fd166f8fbad992ffbb42580a12"
+                  },
+                  {
+                      "path":  "www/alarm-sounds/Dzwieki 2/74206__timbre__star-trek-emergency-simulation.wav",
+                      "size":  9642156,
+                      "sha256":  "1fb9263474393094f425ce1d1bd7a1e743ad82d2728b1ed0178a9d08aa929c0a"
+                  },
+                  {
+                      "path":  "www/alarm-sounds/Dzwieki 2/744049__humanoide9000__space-fanfare-cinematic-orchestral-music-star-trek-inspired.wav",
+                      "size":  8946830,
+                      "sha256":  "ce701069cddead3d1ee7884e8c81a7ed637480baa74095a7b7676778ab5bba9a"
+                  },
+                  {
+                      "path":  "www/alarm-sounds/Dzwieki 2/876919__thebadace__star_trek_comms_whistle.mp3",
+                      "size":  19685,
+                      "sha256":  "705005d5e4723f0908381992775e95d6d02abb783b7456ac92284af2c53f1a09"
+                  },
+                  {
+                      "path":  "www/api/alarm-sounds.php",
+                      "size":  6339,
+                      "sha256":  "8cb199b12bcddb9f339e2da0fba0bbb09333860b23524485a93602c4d843a11e"
                   },
                   {
                       "path":  "www/api/data/fast-backup.php",
@@ -1532,134 +1592,54 @@
                       "sha256":  "e964e9411b7669bd22d4392e08cf012db0d14c118b9b95f097b7f492a526ae49"
                   },
                   {
-                      "path":  "www/assets/14385704_1080_1920_30fps-CZFF9LwV.mp4",
-                      "size":  21033360,
-                      "sha256":  "c3bb4da0d037745a796ba55345f96f6de0fc9e0c14e0ba7e0344f688f6463ba5"
-                  },
-                  {
-                      "path":  "www/assets/15355345_3840_2160_25fps-Bs9JSP5x.mp4",
-                      "size":  8655665,
-                      "sha256":  "f6910832786ca3ab4c3af43b632d5d7ae6809f542340b7766359f81889759ed4"
-                  },
-                  {
-                      "path":  "www/assets/160484__koyber__casio-f-91w-alarm-as2nuNG9.wav",
-                      "size":  1764002,
-                      "sha256":  "2e13ffde49137b25374daeb081aa3ccfb3a8d2ce45f489d3f845b07dab7ad9ed"
-                  },
-                  {
-                      "path":  "www/assets/328129__vumseplutten1709__romulansurveilliancraft-vtQWpYJr.wav",
-                      "size":  6880302,
-                      "sha256":  "4b1e43c1973a57c791314fd486c1f0ef1aac32fd166f8fbad992ffbb42580a12"
-                  },
-                  {
-                      "path":  "www/assets/624723__erokia__alarm-clock-ambient-msfxp11-39_5-synth-loop-90-bpm-DJA_3xH6.mp3",
-                      "size":  2839064,
-                      "sha256":  "9b5ae6e179d6b907cce2942a86f28b44642d65a499a4ede597330c294327b887"
-                  },
-                  {
-                      "path":  "www/assets/719547__scottyd0es__aeroce-ringtone-5-BNH5GOwn.wav",
-                      "size":  5388420,
-                      "sha256":  "13613adf40fc92362e376c07446a12503b928ce6fa9ff8eeecafa2bd0093ea5f"
-                  },
-                  {
-                      "path":  "www/assets/74206__timbre__star-trek-emergency-simulation-BR1JWHWp.wav",
-                      "size":  9642156,
-                      "sha256":  "1fb9263474393094f425ce1d1bd7a1e743ad82d2728b1ed0178a9d08aa929c0a"
-                  },
-                  {
-                      "path":  "www/assets/744049__humanoide9000__space-fanfare-cinematic-orchestral-music-star-trek-inspired-BxsNObdh.wav",
-                      "size":  8946830,
-                      "sha256":  "ce701069cddead3d1ee7884e8c81a7ed637480baa74095a7b7676778ab5bba9a"
-                  },
-                  {
-                      "path":  "www/assets/78562__joedeshon__alarm_clock_ringing_01-D7jzo-ch.wav",
-                      "size":  4663312,
-                      "sha256":  "ebafbb3ad9d5446c925f3553048597ba2471e56caf26389dc799065b3cc5da12"
-                  },
-                  {
-                      "path":  "www/assets/844252__foxfire__march-on-alarm-loop-jingle-Cs_uyHi8.wav",
-                      "size":  8060116,
-                      "sha256":  "5f1b6164b248548d1beb3714d8e58a786168e9e6f5710ab6d3f1c3ac98a5871c"
-                  },
-                  {
-                      "path":  "www/assets/876919__thebadace__star_trek_comms_whistle-CHs0U0mW.mp3",
-                      "size":  19685,
-                      "sha256":  "705005d5e4723f0908381992775e95d6d02abb783b7456ac92284af2c53f1a09"
-                  },
-                  {
-                      "path":  "www/assets/backup-completed-D3hKBSTC.wav",
-                      "size":  45242,
-                      "sha256":  "25b8124b1d7c0c0c5c7071a86a70b0ba311a1267752fcff8ea351231595bf758"
-                  },
-                  {
                       "path":  "www/assets/fast-backup-background-WdB0gFOJ.jpg",
                       "size":  272103,
                       "sha256":  "c98f0c1d8282b8cd213d243974fdaf68ca194e74fedeafda843dac946a67a507"
                   },
                   {
-                      "path":  "www/assets/index-BeJdMZuc.css",
-                      "size":  20492,
-                      "sha256":  "df23c053488ef684be6709a4b04fd02bbcfdb750693754cd7d5eceb3deabf758"
+                      "path":  "www/assets/index-BcSw54jJ.js",
+                      "size":  189826,
+                      "sha256":  "53240bfe88acda00c4d63d0e7f576e0a3ffe268cc23b4ab5e9cf3be42c48600c"
                   },
                   {
-                      "path":  "www/assets/index-X7lp_u8l.js",
-                      "size":  790639,
-                      "sha256":  "11b1bc49927ff8b6e0ba3eb1b0ca69fccfc5e61b942315e05b4cb9f2ebb31e9d"
+                      "path":  "www/assets/index-Di6WzToY.css",
+                      "size":  20573,
+                      "sha256":  "82356653b5489761c463c4d1567105ed871341586631b6a54afe37575806aea0"
                   },
                   {
-                      "path":  "www/assets/pexels-danieljschwarz-34229763-fV8Vp95n.jpg",
-                      "size":  3401272,
-                      "sha256":  "385f741c4aaf436c42212eee1ca82902d536362fe7c13aa37bfe4d28bc031533"
-                  },
-                  {
-                      "path":  "www/assets/pexels-mesut-cicen-924584954-40108565-KiOEvzOF.jpg",
-                      "size":  2587324,
-                      "sha256":  "efc09583776f3d7b5d13c5637a62eb495c6cb617eb89cca3861d8260dd7b2c83"
-                  },
-                  {
-                      "path":  "www/assets/pexels-misa-s-60335324-39093467-BjXEtQGf.jpg",
-                      "size":  1164721,
-                      "sha256":  "051edceca7a64139a4175fdb846453de98ca2799f29cff6352200f328edd025c"
-                  },
-                  {
-                      "path":  "www/assets/pexels-tempssauvage-39843706-xOYTqDBd.jpg",
-                      "size":  2527867,
-                      "sha256":  "e9305a3c755e07c6e81d30b5eec502a5f76dd769f091478fda08068ede4c3a57"
-                  },
-                  {
-                      "path":  "www/assets/pexels-yolyordam-29408050-fNB-rxS8.jpg",
-                      "size":  365882,
-                      "sha256":  "deec4094bec42ef75c093524ee0411d2fd3dbbb0dcc041ef996b64472201dbdf"
-                  },
-                  {
-                      "path":  "www/assets/screensavers/Fliqlo.scr",
-                      "size":  950328,
-                      "sha256":  "c2b7339da0f5dbe3c93e9a8b6dbb597238a467bc0365d63a96212627591d8fb2"
-                  },
-                  {
-                      "path":  "www/assets/screensavers/Flurry.scr",
-                      "size":  571392,
-                      "sha256":  "ed0b240faafeb111e35b35e07d6532206ce24f7dfe1db14843598a471e465c34"
-                  },
-                  {
-                      "path":  "www/assets/screensavers/Helios.scr",
-                      "size":  536064,
-                      "sha256":  "cff93460a1b584ae4156f43fb923d728912b4418c351317088987fe6ec3c94ad"
-                  },
-                  {
-                      "path":  "www/assets/screensavers/Hyperspace.scr",
-                      "size":  584192,
-                      "sha256":  "59e9681c59a9c719b6e785b326334134d5eb9ecae406271b734278b345ad7194"
-                  },
-                  {
-                      "path":  "www/assets/screensavers/matrix.scr",
-                      "size":  92214,
-                      "sha256":  "8a340e95d7638884f72044cba6a8a25566e9a02b3fa03b75fe968a9ccade0d51"
+                      "path":  "www/default-sounds/624723__erokia__alarm-clock-ambient-msfxp11-39_5-synth-loop-90-bpm.mp3",
+                      "size":  2839064,
+                      "sha256":  "9b5ae6e179d6b907cce2942a86f28b44642d65a499a4ede597330c294327b887"
                   },
                   {
                       "path":  "www/index.html",
                       "size":  608,
-                      "sha256":  "d53b9a08ebe5bc605f7fd435eb0c8485242f7750b23fbf175a8fe2b7798fd10e"
+                      "sha256":  "51ff46e25c5842cbdba959b881494ba7aeb027e20b23888d1ea5222569dbdd7d"
+                  },
+                  {
+                      "path":  "www/screensavers/Fliqlo.scr",
+                      "size":  950328,
+                      "sha256":  "c2b7339da0f5dbe3c93e9a8b6dbb597238a467bc0365d63a96212627591d8fb2"
+                  },
+                  {
+                      "path":  "www/screensavers/Flurry.scr",
+                      "size":  571392,
+                      "sha256":  "ed0b240faafeb111e35b35e07d6532206ce24f7dfe1db14843598a471e465c34"
+                  },
+                  {
+                      "path":  "www/screensavers/Helios.scr",
+                      "size":  536064,
+                      "sha256":  "cff93460a1b584ae4156f43fb923d728912b4418c351317088987fe6ec3c94ad"
+                  },
+                  {
+                      "path":  "www/screensavers/Hyperspace.scr",
+                      "size":  584192,
+                      "sha256":  "59e9681c59a9c719b6e785b326334134d5eb9ecae406271b734278b345ad7194"
+                  },
+                  {
+                      "path":  "www/screensavers/matrix.scr",
+                      "size":  92214,
+                      "sha256":  "8a340e95d7638884f72044cba6a8a25566e9a02b3fa03b75fe968a9ccade0d51"
                   }
               ]
 }

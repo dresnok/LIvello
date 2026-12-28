@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.14",
+    "version":  "1.0.15",
     "files":  [
                   {
                       "path":  "Accessibility.dll",
@@ -1597,14 +1597,14 @@
                       "sha256":  "c98f0c1d8282b8cd213d243974fdaf68ca194e74fedeafda843dac946a67a507"
                   },
                   {
-                      "path":  "www/assets/index-BcSw54jJ.js",
-                      "size":  189826,
-                      "sha256":  "53240bfe88acda00c4d63d0e7f576e0a3ffe268cc23b4ab5e9cf3be42c48600c"
+                      "path":  "www/assets/index-BjE9b1-T.js",
+                      "size":  190544,
+                      "sha256":  "7624ed1dbdf3a84c496cc1d0a15c20c824071d92878a04d411f7d8f9437b40b7"
                   },
                   {
-                      "path":  "www/assets/index-Di6WzToY.css",
-                      "size":  20573,
-                      "sha256":  "82356653b5489761c463c4d1567105ed871341586631b6a54afe37575806aea0"
+                      "path":  "www/assets/index-DQ7WZ9vY.css",
+                      "size":  20984,
+                      "sha256":  "be20be1375b8e89d7705082f1b7dcfeb3bf6d0254a540c9675398527e5262909"
                   },
                   {
                       "path":  "www/default-sounds/624723__erokia__alarm-clock-ambient-msfxp11-39_5-synth-loop-90-bpm.mp3",
@@ -1614,7 +1614,7 @@
                   {
                       "path":  "www/index.html",
                       "size":  608,
-                      "sha256":  "51ff46e25c5842cbdba959b881494ba7aeb027e20b23888d1ea5222569dbdd7d"
+                      "sha256":  "36e5a2ee57f20aba7c2c266173bc167ac22fc55a7d6b586a4e78ebf786a6f4de"
                   },
                   {
                       "path":  "www/screensavers/Fliqlo.scr",

@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.20",
+    "version":  "1.0.21",
     "files":  [
                   {
                       "path":  "Accessibility.dll",
@@ -58,8 +58,8 @@
                   },
                   {
                       "path":  "Livello.dll",
-                      "size":  111616,
-                      "sha256":  "bcc1fcb3ed48b3ca6f5460205969f7cb1abb03db85c7fcdacded0dc22fa25573"
+                      "size":  158208,
+                      "sha256":  "33e094166b71f99df543315eff41bbe082d9e578966d876dd956a7e67cc0ea4f"
                   },
                   {
                       "path":  "Livello.exe",
@@ -1597,14 +1597,34 @@
                       "sha256":  "c98f0c1d8282b8cd213d243974fdaf68ca194e74fedeafda843dac946a67a507"
                   },
                   {
-                      "path":  "www/assets/index-BX0sx_5L.css",
-                      "size":  22249,
-                      "sha256":  "c2d08be51bf9c6dab075ed5afa18e4636548d1fdeda3e98a6d51f3428a270bb8"
+                      "path":  "www/assets/index-_IeJZQ0R.js",
+                      "size":  208960,
+                      "sha256":  "f7080856128c650c89ce517273da8f5ce795f7c76ba46ef6188165b2c3566e9c"
                   },
                   {
-                      "path":  "www/assets/index-DMFkdGrn.js",
-                      "size":  194294,
-                      "sha256":  "22dee0c6678aa638eabd351b124015b831b1731b502be8012853aad19e2efb47"
+                      "path":  "www/assets/index-BxVd--by.js",
+                      "size":  208517,
+                      "sha256":  "b620362ebde1fda8090b6ebb4ad42c90f1653853e85b91bd008d19700730b0b0"
+                  },
+                  {
+                      "path":  "www/assets/index-CDByHIF3.css",
+                      "size":  24186,
+                      "sha256":  "67cce204143a717a1c70ef64c948fa2e641d7ec608d8e10854aa0d2b6e64b12a"
+                  },
+                  {
+                      "path":  "www/assets/index-CrJWSYKE.css",
+                      "size":  24131,
+                      "sha256":  "69eb7b62838343c210db55a2a9ad916e39ce5c3a8465dab6c921a0027ac3bb32"
+                  },
+                  {
+                      "path":  "www/assets/index-GL14V82A.css",
+                      "size":  24186,
+                      "sha256":  "40ee8bc754f5e6a61bc011038ac69ab4c4f332106241e7348a1fd68af38447b7"
+                  },
+                  {
+                      "path":  "www/assets/index-K3oUFcUj.js",
+                      "size":  206351,
+                      "sha256":  "85473fecbda5d61b1f96682a0b876e4c2f89a140e35635248cce32c6006745f3"
                   },
                   {
                       "path":  "www/default-files/624723__erokia__alarm-clock-ambient-msfxp11-39_5-synth-loop-90-bpm.mp3",
@@ -1624,7 +1644,7 @@
                   {
                       "path":  "www/index.html",
                       "size":  608,
-                      "sha256":  "cf797903184954ea86764bf52f833b2cc1459df69b22e1fd80c2b9c972899101"
+                      "sha256":  "fba1c9cc0a39b17fc6cd2fe7f11b081b013ca8e3afa7ef395cf8f0521281f52f"
                   },
                   {
                       "path":  "www/screensavers/Fliqlo.scr",
